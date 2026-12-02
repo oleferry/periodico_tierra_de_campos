@@ -1,5 +1,61 @@
 [
   {
+    "municipality_slug": "el-burgo-ranero",
+    "municipality_name": "El Burgo Ranero",
+    "title": "Salida cultural desde el municipio de El Burgo Ranero",
+    "source_type": "radar_local",
+    "url_original": "https://sahagundigital.com/art/17879/salida-cultural-desde-el-municipio-de-el-burgo-ranero",
+    "published_at": "2026-12-02",
+    "detected_at": "2026-12-02T02:07:01.460707+00:00",
+    "hash": "a54282775036f7e80664a49e3e040ba797b875a94ac9583db90b9b74510ae1b7",
+    "confidence": "medium",
+    "requires_review": false,
+    "estado": "publicado",
+    "metadata": {
+      "fuente": "Sahagún Digital",
+      "fuente_slug": "sahagundigital",
+      "scraper": "SCR-016"
+    },
+    "redaccion": {
+      "titular": "El Burgo Ranero organiza una excursión el 12 de diciembre con autobús gratuito",
+      "entradilla": "El Ayuntamiento lleva a los vecinos a tres enclaves de la provincia: el Museo del Botijo de Toral de los Guzmanes, el castillo de Valencia de Don Juan y el museo harinero de Gordoncillo. El viaje en autocar no cuesta nada.",
+      "cuerpo": [
+        "La salida está prevista para el sábado 12 de diciembre y la organiza el Ayuntamiento de El Burgo Ranero, según informa Sahagún Digital. La idea es dar un repaso al patrimonio de la provincia en una sola jornada: la alfarería tradicional en el Museo del Botijo de Toral de los Guzmanes, el legado medieval del castillo de Valencia de Don Juan y el pasado industrial del cereal en el Mihacale, el Museo de la Industria Harinera de Castilla y León, en Gordoncillo.",
+        "El autobús recogerá a los participantes en las distintas localidades del municipio y los dejará de vuelta en el mismo sitio al terminar. Las paradas son el edificio de usos múltiples de Calzadilla, a las 8:40; la plaza Rinconada de Villamuñío, a las 8:55; el consultorio médico de El Burgo Ranero, a las 9:10; y la parada de autobús de Las Grañeras, a las 9:20.",
+        "En cuanto al dinero, el desplazamiento es gratuito. Las entradas a los museos andan por los 4 euros y quien quiera puede apuntarse además a la comida, que cuesta 22 euros.",
+        "Las plazas se reservan en la Oficina de Turismo de El Burgo Ranero, en persona, o llamando al 987 33 00 23."
+      ]
+    }
+  },
+  {
+    "municipality_slug": "sahagun",
+    "municipality_name": "Sahagún",
+    "title": "La Biblioteca Municipal de Sahagún regala lecturas por Navidad",
+    "source_type": "radar_local",
+    "url_original": "https://sahagundigital.com/art/16192/la-biblioteca-municipal-de-sahagun-regala-lecturas-por-navidad",
+    "published_at": "2026-12-02",
+    "detected_at": "2026-12-02T02:06:47.541092+00:00",
+    "hash": "24d3a7766a9e026128e6bdc7027c6967d8d026438bf71950aa34786410b5f408",
+    "confidence": "medium",
+    "requires_review": false,
+    "estado": "publicado",
+    "metadata": {
+      "fuente": "Sahagún Digital",
+      "fuente_slug": "sahagundigital",
+      "scraper": "SCR-016"
+    },
+    "redaccion": {
+      "titular": "La Biblioteca de Sahagún repite su amigo invisible de libros estas Navidades",
+      "entradilla": "La Biblioteca Municipal de Sahagún vuelve a organizar su intercambio anónimo de libros usados. Se pueden dejar hasta el 4 de enero y los ejemplares se recogen los días 11 y 15.",
+      "cuerpo": [
+        "La idea es tan sencilla como suena: coges un libro que ya hayas leído, que te haya dejado poso y que esté en condiciones de regalarse, lo llevas a la biblioteca y ahí se queda hasta que le toque a otro lector. Luego, de forma anónima, te asignan a ti uno de los que han dejado los demás. Así lo cuenta Sahagún Digital, que ha informado de la convocatoria.",
+        "Detrás del juego hay dos intenciones claras, según la propia biblioteca: animar a leer y sacar de las estanterías libros que significaron algo para alguien y que ahora llevan tiempo cogiendo polvo.",
+        "Las fechas son fáciles de retener. Los libros se pueden depositar hasta el 4 de enero. Después, con la recogida ya cerrada y los ejemplares repartidos, los participantes podrán pasar a por el suyo los días 11 y 15 de enero.",
+        "Hay dos categorías: la infantil, hasta los 14 años, y la de adultos, a partir de los 15. La biblioteca envuelve los libros antes de entregarlos, para que la sorpresa se mantenga hasta el final. Quien quiera leer las bases completas puede consultarlas en la propia Biblioteca Municipal."
+      ]
+    }
+  },
+  {
     "municipality_slug": "sahagun",
     "municipality_name": "Sahagún",
     "title": "Cruz Roja reúne en Sahagún a más de un centenar de personas voluntarias de toda la provincia en su encuentro anual",

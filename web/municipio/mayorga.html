@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Mayorga — El Terracampino</title>
-<meta name="description" content="Ahora mismo en Mayorga, nublado y 4 grados. Hoy la máxima ronda los 6 y la mínima baja hasta 1. No se espera lluvia. Sopla viento flojo. Riesgo de hel">
+<meta name="description" content="Noticias y tiempo de Mayorga, Tierra de Campos.">
 <link rel="canonical" href="https://www.elterracampino.es/municipio/mayorga">
 
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"NewsMediaOrganization","@id":"https://www.elterracampino.es/#medio","name":"El Terracampino","url":"https://www.elterracampino.es/","logo":{"@type":"ImageObject","url":"https://www.elterracampino.es/assets/logo.png"},"sameAs":["https://www.facebook.com/profile.php?id=61592649658185","https://www.instagram.com/elterracampino/","https://t.me/elterracampino"],"ownershipFundingInfo":"https://www.elterracampino.es/aviso-legal"},{"@type":"WebSite","@id":"https://www.elterracampino.es/#web","url":"https://www.elterracampino.es/","name":"El Terracampino","inLanguage":"es-ES","publisher":{"@id":"https://www.elterracampino.es/#medio"}},{"@type":"WebPage","@id":"https://www.elterracampino.es/municipio/mayorga","url":"https://www.elterracampino.es/municipio/mayorga","name":"Mayorga — El Terracampino","inLanguage":"es-ES","isPartOf":{"@id":"https://www.elterracampino.es/#web"},"about":{"@id":"https://www.elterracampino.es/municipio/mayorga#lugar"}},{"@type":"Place","@id":"https://www.elterracampino.es/municipio/mayorga#lugar","name":"Mayorga","containedInPlace":[{"@type":"Place","name":"Tierra de Campos"},{"@type":"AdministrativeArea","name":"Provincia de Valladolid"}],"geo":{"@type":"GeoCoordinates","latitude":42.16663,"longitude":-5.2627}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Portada","item":"https://www.elterracampino.es/"},{"@type":"ListItem","position":2,"name":"Mayorga","item":"https://www.elterracampino.es/municipio/mayorga"}]}]}</script>
@@ -56,7 +56,7 @@
 <section class="tc-muni-hero"><div class="tc-wrap">
   <span class="tc-section-label">Tu pueblo</span>
   <h1>Mayorga</h1>
-  <div class="tc-muni-meta"><span>Provincia de Valladolid</span><span>1.354 habitantes</span><span>Actualizado: 30/11/2026</span></div>
+  <div class="tc-muni-meta"><span>Provincia de Valladolid</span><span>1.354 habitantes</span><span>Actualizado: 2/12/2026</span></div>
   <div class="tc-muni-hero-foto">
     <img src="../assets/fotos-libres/mayorga.jpg" alt="Mayorga" loading="lazy">
     <p class="tc-muni-hero-credito">Foto: <a href="https://commons.wikimedia.org/wiki/File:Ayuntamiento_de_Mayorga_01.jpg" target="_blank" rel="noopener">Rodelar</a>,
@@ -66,60 +66,19 @@
 
 <section class="tc-wrap"><div class="tc-card" style="border-left:5px solid #C9A227;">
   <h3 style="margin-top:0;">Avisos de AEMET en tu zona</h3>
-  <ul class="tc-links-list"><li><strong>Aviso amarillo</strong> por nieblas · desde el martes a las 00:00 hasta el martes a las 11:59</li></ul>
+  <ul class="tc-links-list"><li><strong>Aviso amarillo</strong> por nieblas · desde el martes a las 22:00 hasta el miércoles a las 11:59</li><li><strong>Aviso amarillo</strong> por nieblas · desde el miércoles a las 22:00 hasta el miércoles a las 23:59</li><li><strong>Aviso amarillo</strong> por nieblas · desde el jueves a las 00:00 hasta el jueves a las 11:59</li></ul>
   <p class="tc-item-meta">Fuente: Agencia Estatal de Meteorología (Plan Meteoalerta) ·
   <a href="https://www.aemet.es/es/eltiempo/prediccion/avisos" target="_blank" rel="noopener">ver el detalle en AEMET</a></p>
 </div></section>
 
 <div class="tc-wrap tc-muni-grid">
   <main class="tc-muni-main">
-    <h2 class="tc-block-title">A ras de tierra — El tiempo hoy en Mayorga: 4° y nublado</h2>
-    <div class="tc-weather-hero">
-    <div class="tc-weather-now">
-      <span class="tc-weather-big tc-data" id="tc-weather-big-live">4°</span>
-      <span class="tc-weather-desc" id="tc-weather-desc-live">nublado</span>
-      <span class="tc-sello tc-sello--auto" id="tc-weather-sello-live">Automático · Open-Meteo</span>
-    </div>
-    <script>
-(function() {
-  var WMO = {0:"despejado",1:"casi despejado",2:"nubes y claros",3:"nublado",45:"niebla",48:"niebla helada",
-    51:"llovizna débil",53:"llovizna",55:"llovizna intensa",61:"lluvia débil",63:"lluvia",65:"lluvia fuerte",
-    66:"lluvia helada",67:"lluvia helada fuerte",71:"nieve débil",73:"nieve",75:"nieve intensa",77:"aguanieve",
-    80:"chubascos",81:"chubascos",82:"chubascos fuertes",85:"chubascos de nieve",86:"chubascos de nieve",
-    95:"tormenta",96:"tormenta con granizo",99:"tormenta fuerte con granizo"};
-  fetch("https://api.open-meteo.com/v1/forecast?latitude=42.16663&longitude=-5.2627&current=temperature_2m,weather_code&timezone=Europe%2FMadrid")
-    .then(function(r) { return r.ok ? r.json() : null; })
-    .then(function(d) {
-      if (!d || !d.current) return;
-      var big = document.getElementById("tc-weather-big-live");
-      var desc = document.getElementById("tc-weather-desc-live");
-      var sello = document.getElementById("tc-weather-sello-live");
-      if (big) big.textContent = Math.round(d.current.temperature_2m) + "°";
-      if (desc) desc.textContent = WMO[d.current.weather_code] || "tiempo variable";
-      if (sello) sello.textContent = "En vivo · Open-Meteo";
-    })
-    .catch(function() { /* si falla, se queda el dato del build — mejor eso que nada */ });
-})();
-</script>
-    <p class="tc-weather-article">Ahora mismo en Mayorga, nublado y 4 grados. Hoy la máxima ronda los 6 y la mínima baja hasta 1. No se espera lluvia. Sopla viento flojo. Riesgo de helada de madrugada: protege los semilleros y las plantas delicadas. Mañana, nublado y hasta 5 grados.</p>
-    <span class="tc-section-label" style="color:var(--tc-azul-bop);">Los próximos días</span>
-    <div class="tc-days"><article class="tc-day">
-      <span class="tc-day-name">Martes</span>
-      <h4 class="tc-day-titular">Martes, tiempo tranquilo</h4>
-      <p class="tc-day-texto">Máxima de 5° y mínima de 4°, con nublado.</p>
-      <span class="tc-day-temp tc-data">5° <span class="tc-day-min">4°</span></span>
-    </article><article class="tc-day">
-      <span class="tc-day-name">Miércoles</span>
-      <h4 class="tc-day-titular">Miércoles, tiempo tranquilo</h4>
-      <p class="tc-day-texto">Máxima de 5° y mínima de 2°, con nublado.</p>
-      <span class="tc-day-temp tc-data">5° <span class="tc-day-min">2°</span></span>
-    </article><article class="tc-day">
-      <span class="tc-day-name">Jueves</span>
-      <h4 class="tc-day-titular">Jueves, tiempo tranquilo</h4>
-      <p class="tc-day-texto">Máxima de 5° y mínima de 2°, con nublado.</p>
-      <span class="tc-day-temp tc-data">5° <span class="tc-day-min">2°</span></span>
-    </article></div>
-  </div>
+    <h2 class="tc-block-title">A ras de tierra — Mayorga</h2>
+    <section class="tc-wrap tc-weather">
+  <span class="tc-section-label" style="color:var(--tc-azul-bop);">A ras de tierra — El tiempo hoy en Mayorga</span>
+  <p class="tc-pieza-cuerpo">Ahora mismo no podemos darte el tiempo de Mayorga: el servicio
+  meteorológico no responde. Vuelve a probar en un rato — se actualiza solo varias veces al día.</p>
+</section>
     
     <div class="tc-channel tc-channel--inline"><div class="tc-channel-inner">
       <div><h3 style="margin:0 0 4px;">Recibe las noticias de la comarca por Telegram</h3>
@@ -170,16 +129,26 @@
       <span class="tc-news-titular">Mayorga aprueba del todo el plan para los números 1, 2 y 3 del Corrillo del Templo</span>
       <span class="tc-news-entradilla">El Pleno ha dado el visto bueno definitivo al estudio de detalle de esos solares. Con la aprobación ya en firme, el documento queda listo para aplicarse.</span>
       <span class="tc-news-more">Leer en la fuente oficial →</span>
-    </a><a class="tc-news" href="https://mayorga.sedelectronica.es/preview-document/23425ae8-1fbd-44ef-a37a-b58366a1addc" target="_blank" rel="noopener">
+    </a><a class="tc-news" href="../noticia/8136a33dab2f596f.html" target="_self">
       <span class="tc-news-kicker">Acta de pleno · 2026-11-03</span>
-      <span class="tc-news-titular">Pleno extraordinario de Mayorga</span>
-      <span class="tc-news-entradilla">Pleno extraordinario de Mayorga.</span>
-      <span class="tc-news-more">Leer en la fuente oficial →</span>
-    </a><a class="tc-news" href="https://mayorga.sedelectronica.es/preview-document/3f03cc91-7c0c-46e4-8380-609d5b1554c6" target="_blank" rel="noopener">
+      <span class="tc-news-titular">Mayorga aprueba dos ayudas a la natalidad pese a no cumplirse el requisito de empadronamiento</span>
+      <span class="tc-news-entradilla">El pleno extraordinario del 31 de octubre dio luz verde por unanimidad a las dos ayudas municipales por nacimiento solicitadas en 2026, aunque en ninguno de los casos uno de los progenitores reunía los doce meses seguidos de padrón que exige la ordenanza. En la misma sesión se sortearon las mesas para las elecciones generales del 29 de noviembre.</span>
+      <span class="tc-news-more">Leer la noticia completa →</span>
+    </a><a class="tc-news" href="../noticia/ffdf2a0a429094f7.html" target="_self">
       <span class="tc-news-kicker">Acta de pleno · 2026-10-13</span>
-      <span class="tc-news-titular">Pleno municipal de Mayorga</span>
-      <span class="tc-news-entradilla">Pleno municipal de Mayorga.</span>
-      <span class="tc-news-more">Leer en la fuente oficial →</span>
+      <span class="tc-news-titular">Mayorga declara sobrante una parcela de vía pública y aprueba el estudio de detalle del Templo</span>
+      <span class="tc-news-entradilla">El pleno del 8 de octubre cerró dos expedientes urbanísticos en nueve minutos: la calificación definitiva de un terreno como parcela sobrante y la aprobación final del estudio de detalle del Corrillo del Templo 1, 2 y 3.</span>
+      <span class="tc-news-more">Leer la noticia completa →</span>
+    </a><a class="tc-news" href="../noticia/e69a8845bacccff1.html" target="_self">
+      <span class="tc-news-kicker">Acta de pleno · 2026-07-13</span>
+      <span class="tc-news-titular">Mayorga aprueba el proyecto de 157.900 euros para hacer un centro cultural en Santa María</span>
+      <span class="tc-news-entradilla">El pleno dio luz verde al proyecto de rehabilitación interior de la iglesia de Santa María para convertirla en centro cultural, una inversión incluida en el Plan Bienal 2026-2027 de la Diputación. También acordó seguir adelante con la venta de una parcela sobrante de vía pública.</span>
+      <span class="tc-news-more">Leer la noticia completa →</span>
+    </a><a class="tc-news" href="../noticia/71065580a8b2a99d.html" target="_self">
+      <span class="tc-news-kicker">Acta de pleno · 2026-06-25</span>
+      <span class="tc-news-titular">Mayorga aprueba la cuenta general de 2025 y reparte de nuevo las concejalías</span>
+      <span class="tc-news-entradilla">El pleno extraordinario del 18 de junio dio luz verde definitiva a las cuentas municipales del año pasado, que no recibieron ni una alegación, y reorganizó las áreas de gobierno: Rubén San Cirilo suma Urbanismo e Infraestructuras y Manuel Diez estrena Patrimonio y Digitalización.</span>
+      <span class="tc-news-more">Leer la noticia completa →</span>
     </a><a class="tc-news" href="../noticia/7aa3c66693c4cdea.html" target="_self">
       <span class="tc-news-kicker">Acta de pleno · 2026-03-24</span>
       <span class="tc-news-titular">Mayorga suprime el puesto de alguacil auxiliar y crea uno de alguacil que cubre temporalmente</span>
@@ -220,11 +189,11 @@
       <span class="tc-news-titular">Mayorga cede la cubierta del colegio San Francisco para placas solares de una comunidad energética</span>
       <span class="tc-news-entradilla">El pleno aprobó la concesión gratuita del tejado del colegio a la CEL Toda Valladolid y dio luz verde definitiva al presupuesto de 2025. También pedirá que la Trovada de Habaneras sea declarada fiesta de interés turístico.</span>
       <span class="tc-news-more">Leer la noticia completa →</span>
-    </a><a class="tc-news" href="https://mayorga.sedelectronica.es/preview-document/46187266-ea53-4041-a222-ab98d376c21d" target="_blank" rel="noopener">
+    </a><a class="tc-news" href="../noticia/7f1dc5b733396b99.html" target="_self">
       <span class="tc-news-kicker">Acta de pleno · 2025-07-28</span>
-      <span class="tc-news-titular">Pleno extraordinario y urgente de Mayorga</span>
-      <span class="tc-news-entradilla">Pleno extraordinario y urgente de Mayorga.</span>
-      <span class="tc-news-more">Leer en la fuente oficial →</span>
+      <span class="tc-news-titular">Mayorga cede superficie de un edificio municipal para placas solares de una comunidad energética</span>
+      <span class="tc-news-entradilla">El pleno aprobó por unanimidad ceder espacio en un inmueble del Ayuntamiento para instalar paneles fotovoltaicos y sumarse al autoconsumo de la asociación CEL Toda Valladolid. La sesión extraordinaria duró cuatro minutos.</span>
+      <span class="tc-news-more">Leer la noticia completa →</span>
     </a><a class="tc-news" href="../noticia/e83351979bf8bacd.html" target="_self">
       <span class="tc-news-kicker">Acta de pleno · 2025-07-28</span>
       <span class="tc-news-titular">Mayorga aprueba contribuciones especiales para asfaltar diez calles con un 44% a cargo de los vecinos</span>
