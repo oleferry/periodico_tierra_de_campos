@@ -2,6 +2,63 @@
   {
     "municipality_slug": "el-burgo-ranero",
     "municipality_name": "El Burgo Ranero",
+    "title": "El CRA de El Burgo Ranero recoge en Valladolid su reconocimiento a la calidad educativa",
+    "source_type": "radar_local",
+    "url_original": "https://sahagundigital.com/art/17895/el-cra-de-el-burgo-ranero-recoge-en-valladolid-su-reconocimiento-a-la-calidad-educativa",
+    "published_at": "2026-12-03",
+    "detected_at": "2026-12-03T07:01:21.039636+00:00",
+    "hash": "f68971afd233ead3243be7070b8654801e9beb43c79bd6f87f156b549ca70b7c",
+    "confidence": "medium",
+    "requires_review": false,
+    "estado": "publicado",
+    "metadata": {
+      "fuente": "Sahagún Digital",
+      "fuente_slug": "sahagundigital",
+      "scraper": "SCR-016"
+    },
+    "redaccion": {
+      "titular": "La Junta premia el Plan de Mejora del CRA de El Burgo Ranero",
+      "entradilla": "El colegio rural agrupado, que reúne cuatro escuelas, ha recibido uno de los 60 reconocimientos a experiencias de calidad que concede la Consejería de Educación, dotado con 1.000 euros.",
+      "cuerpo": [
+        "El CRA de El Burgo Ranero ya tiene el diploma en casa. Su director, José Luis Vázquez Fernández, lo recogió este miércoles en Valladolid, en un acto celebrado en la iglesia del Monasterio de Nuestra Señora del Prado al que acudieron centros y servicios educativos de las nueve provincias de la comunidad. Así lo informa Sahagún Digital.",
+        "El trabajo premiado salió de la propia autoevaluación del colegio y afecta a sus cuatro escuelas: El Burgo Ranero, Villamuñío, Santas Martas y Gordaliza del Pino. El plan se centra en algo muy de la escuela rural, las aulas con alumnado de distintos niveles, y plantea criterios metodológicos compartidos, metodologías activas, cooperativas e inclusivas, y formas comunes de evaluar.",
+        "La idea de fondo es que el profesorado se coordine mejor y que lo que se hace en un pueblo y en otro siga la misma línea. Desde el centro prevén mantener ese trabajo y que vaya quedando incorporado a la rutina del día a día.",
+        "En esta convocatoria se presentaron 132 experiencias de calidad en Castilla y León. De ellas, 102 recibieron evaluación positiva y 60 acabaron premiadas, cada una con 1.000 euros. A la provincia de León le han correspondido diez de esas distinciones, según los datos recogidos por Sahagún Digital."
+      ]
+    }
+  },
+  {
+    "municipality_slug": "sahagun",
+    "municipality_name": "Sahagún",
+    "title": "Espacio Joven de Sahagún",
+    "source_type": "radar_local",
+    "url_original": "https://sahagundigital.com/art/17892/espacio-joven-de-sahagun",
+    "published_at": "2026-12-03",
+    "detected_at": "2026-12-03T07:01:03.590032+00:00",
+    "hash": "147ac89901e03d7c20016bb02c08f6f5f000b168487a7604b4507d7b10022f2a",
+    "confidence": "medium",
+    "requires_review": false,
+    "estado": "publicado",
+    "metadata": {
+      "fuente": "Sahagún Digital",
+      "fuente_slug": "sahagundigital",
+      "scraper": "SCR-016"
+    },
+    "redaccion": {
+      "titular": "El Espacio Joven de Sahagún llena los sábados de diciembre con actividades navideñas",
+      "entradilla": "Tres tardes de sábado en el Centro Cultural San Benito, de 18:00 a 20:00, para chavales de entre 12 y 22 años: juegos de mesa, manualidades y una Nochevieja adelantada.",
+      "cuerpo": [
+        "El Espacio Joven de Sahagún ha montado una programación propia para estas fiestas, pensada como alternativa de ocio y de encuentro para los jóvenes del municipio de 12 a 22 años. Las citas son los sábados en el Centro Cultural San Benito, en el horario de siempre, de seis a ocho de la tarde, según informa Sahagún Digital.",
+        "La primera tarde es el 5 de diciembre y va de juegos de mesa. Además de echar unas partidas, ese día se hace el sorteo del amigo invisible, vinculado a la Red de Espacios.",
+        "El 12 de diciembre le toca el turno a las manos: una sesión para fabricar adornos de Navidad y, de paso, preparar el regalo que cada cual tenga que entregar en ese intercambio.",
+        "El cierre llega el sábado 19 con una Nochevieja por adelantado. Habrá campanadas, música, dinámicas en grupo y un concurso de jerséis navideños, así que conviene rebuscar en el armario la prenda más llamativa.",
+        "El Espacio Joven funciona con el apoyo del Ayuntamiento de Sahagún y de la Diputación de León, a través del programa León Sostenible."
+      ]
+    }
+  },
+  {
+    "municipality_slug": "el-burgo-ranero",
+    "municipality_name": "El Burgo Ranero",
     "title": "Salida cultural desde el municipio de El Burgo Ranero",
     "source_type": "radar_local",
     "url_original": "https://sahagundigital.com/art/17879/salida-cultural-desde-el-municipio-de-el-burgo-ranero",
