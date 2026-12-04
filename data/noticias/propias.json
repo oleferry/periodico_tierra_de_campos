@@ -1,5 +1,63 @@
 [
   {
+    "municipality_slug": "villalpando",
+    "municipality_name": "Villalpando",
+    "title": "Villalpando abre cuatro días de celebración de la Purísima con un homenaje a Andrés Vázquez",
+    "source_type": "radar_local",
+    "url_original": "https://www.lamardecampos.org/actualidad/villalpando-abre-cuatro-dias-de-celebracion-de-la-purisima-con-un-homenaje-a-andres-vazquez/",
+    "published_at": "2026-12-04",
+    "detected_at": "2026-12-04T14:42:37.901665+00:00",
+    "hash": "6823f251d2decfb8cb06cae6873d5a12a866c087489d4bfe553be8f0570d0baa",
+    "confidence": "medium",
+    "requires_review": false,
+    "estado": "publicado",
+    "metadata": {
+      "fuente": "La Mar de Campos",
+      "fuente_slug": "lamardecampos",
+      "scraper": "SCR-016"
+    },
+    "redaccion": {
+      "titular": "Villalpando inaugura el monumento a Andrés Vázquez en el arranque de las fiestas de la Purísima",
+      "entradilla": "La escultura en bronce del torero villalpandino se descubre el sábado 5 a mediodía en la plaza de San Andrés y abre cuatro días de programa que terminan el martes 8 con el Voto de la Inmaculada.",
+      "cuerpo": [
+        "El primer acto grande de la Purísima llega el sábado 5 a las 13.00 horas, en la plaza de San Andrés, junto a la Puerta Villa: allí se descubre el monumento al maestro Andrés Vázquez, con vino español después para quien se acerque. Así lo recoge el programa publicado por La Mar de Campos.",
+        "La pieza es de bronce, mide más de 1,90 metros y la firma el escultor Pedro Requejo Novoa, que trabajó cuatro meses y medio el modelado en barro a partir de fotografías y vídeos del torero. Lo representa rematando una media verónica. La fundición se hizo en Granada en dos partes, que luego hubo que unir y reforzar. El coste total ha sido de 49.853 euros, con 15.000 de la Diputación de Zamora y aportaciones del Ayuntamiento, Caja Rural de Zamora, empresas y particulares. Detrás del empeño está la Asociación Cultural Amigos de Andrés Vázquez, que lo considera una deuda pendiente del pueblo con el maestro y que ha ayudado a pagarlo con iniciativas como el libro 'Maestro'.",
+        "La misma tarde del sábado, a las 19.00, se presenta en el salón de actos del Ayuntamiento el libro 'La Semana Santa de Villalpando', de Jaime Gallego Boyano, y a las 21.00 hay gala lírica de zarzuela en ese mismo espacio.",
+        "El domingo 6 manda el toro: capea popular a las 12.00 con Diamante y Romero, comida de arroz a la zamorana en el Sindicatos y, a las 16.00, el XII Toro de la Purísima con Fandango y Cantinero. El lunes 7 estrena el I Ciclo de Conferencias 'Voto de la Inmaculada', a las 11.00 en la iglesia de San Nicolás, por el 560 aniversario de la tradición. A las 18.00, encuentro mariano para los niños e imposición de medallas a las Hijas de María; a las 21.30, entrega de antorchas a los quintos de 2026 en la Plaza Mayor; y a las 22.00, hoguera en la plaza Yeguarizo, con sopas de ajo servidas por los quintos y la charanga Los Chumachos.",
+        "El martes 8 es el día central. A las 13.00, misa solemne con la ofrenda de Villar de Fallaves, retablo inmaculista y procesión con la imagen de la Virgen. El Voto lo comparten trece pueblos: Cañizo, Cerecinos de Campos, Cotanes del Monte, Prado, Quintanilla del Monte, Quintanilla del Olmo, San Martín de Valderaduey, Tapioles, Villalpando, Villamayor de Campos, Villanueva del Campo, Villar de Fallaves y Villardiga."
+      ]
+    }
+  },
+  {
+    "municipality_slug": "sahagun",
+    "municipality_name": "Sahagún",
+    "title": "El IES de Sahagún sale en busca de las palabras perdidas que aún sobreviven en el habla rural",
+    "source_type": "radar_local",
+    "url_original": "https://sahagundigital.com/art/17897/el-ies-de-sahagun-sale-en-busca-de-las-palabras-perdidas-que-aun-sobreviven-en-el-habla-rural",
+    "published_at": "2026-12-04",
+    "detected_at": "2026-12-04T14:42:17.028987+00:00",
+    "hash": "00787a0c3a604b44312990a1a70b9b5c8500c32bf450cf7ea66e7690b82b3182",
+    "confidence": "medium",
+    "requires_review": false,
+    "estado": "publicado",
+    "metadata": {
+      "fuente": "Sahagún Digital",
+      "fuente_slug": "sahagundigital",
+      "scraper": "SCR-016"
+    },
+    "redaccion": {
+      "titular": "El IES Fernando de Castro de Sahagún trabajará este curso el habla rural a partir de la obra de Delibes",
+      "entradilla": "La Junta ha seleccionado al instituto sahagunino para el proyecto 'Delibes en el aula: el lenguaje rural de nuestra tierra', en el que el alumnado recogerá palabras y expresiones propias de la comarca. La noticia la publicó Sahagún Digital.",
+      "cuerpo": [
+        "Las palabras de toda la vida —las de la era, las del corral, las de la cocina— van a ser material de clase en el Instituto de Educación Secundaria Fernando de Castro. El centro ha sido elegido por la Junta para participar en 'Delibes en el aula: el lenguaje rural de nuestra tierra', una iniciativa de la Consejería de Educación con coordinación pedagógica de la Fundación Miguel Delibes, según informa Sahagún Digital.",
+        "La idea es sencilla y a la vez ambiciosa: leer a Delibes y, con esa lectura como punto de partida, salir a buscar el vocabulario del propio entorno. Nombres de herramientas, de tareas, de espacios, de animales y plantas, de costumbres y formas de trato. Los chavales recogerán testimonios y memoria oral y luego compararán lo que hayan reunido con el lenguaje que aparece en los libros del escritor vallisoletano.",
+        "Una palabra oída en casa o a un vecino mayor puede acabar siendo objeto de estudio: de dónde viene, cuándo se usaba, si sigue viva y qué dice de la gente que la empleaba. Con ese trabajo se prepararán después materiales digitales, audiovisuales, literarios o artísticos para que no se quede en el cajón.",
+        "El proyecto se plantea desde varias asignaturas —lengua y literatura, historia, geografía, patrimonio, competencia digital— y la Fundación Miguel Delibes acompañará al profesorado en las distintas fases y facilitará las lecturas de referencia. En el caso de Sahagún hay además un añadido propio: el Camino de Santiago, que se usará como segunda mirada sobre el lenguaje y la cultura del territorio, entendido como lugar de encuentro de lenguas y culturas y como puente hacia una dimensión europea.",
+        "La propuesta busca también que el entorno se implique: familias, personas mayores, agentes culturales e instituciones pueden ser fuente de información para una investigación pensada para que el alumnado salga del aula. La participación del centro la coordina un equipo de seis docentes."
+      ]
+    }
+  },
+  {
     "municipality_slug": "el-burgo-ranero",
     "municipality_name": "El Burgo Ranero",
     "title": "El CRA de El Burgo Ranero recoge en Valladolid su reconocimiento a la calidad educativa",
