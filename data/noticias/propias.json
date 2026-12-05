@@ -1,5 +1,62 @@
 [
   {
+    "municipality_slug": "medina-de-rioseco",
+    "municipality_name": "Medina de Rioseco",
+    "title": "Aznar reivindica la Constitución como garantía de convivencia y libertad en Medina de Rioseco",
+    "source_type": "radar_local",
+    "url_original": "https://www.lamardecampos.org/actualidad/aznar-reivindica-la-constitucion-como-garantia-de-convivencia-y-libertad-en-medina-de-rioseco/",
+    "published_at": "2026-12-04",
+    "detected_at": "2026-12-05T15:31:20.827110+00:00",
+    "hash": "63481d8d89f11745fc9a0176028947c0fed136edece1d56658496b31b5c022ee",
+    "confidence": "medium",
+    "requires_review": false,
+    "estado": "publicado",
+    "metadata": {
+      "fuente": "La Mar de Campos",
+      "fuente_slug": "lamardecampos",
+      "scraper": "SCR-016"
+    },
+    "redaccion": {
+      "titular": "Aznar y Mañueco participan en Medina de Rioseco en unas 'Conversaciones Constitucionales'",
+      "entradilla": "El Teatro Principal 'María Luisa Ponte' acogió ayer un acto sobre la vigencia de la Constitución de 1978 con el expresidente del Gobierno José María Aznar y el presidente de la Junta, Alfonso Fernández Mañueco. También intervinieron el alcalde riosecano, David Esteban, y el presidente de la Diputación, Conrado Íscar.",
+      "cuerpo": [
+        "El escenario fue el Teatro Principal 'María Luisa Ponte' y el hilo conductor, la Constitución entendida como terreno común para convivir. Moderó la periodista Montse Serrador, delegada de ABC en Castilla y León, según informa La Mar de Campos, que cubrió el encuentro.",
+        "Aznar sostuvo que los españoles no tienen un problema con la Constitución y que el problema han sido «las malas políticas». Reclamó recuperar la normalidad institucional, respetar la ley y los mecanismos democráticos, y evitar que las discrepancias políticas acaben dañando la convivencia. Entre los principios que pidió preservar citó la unidad de España, la separación de poderes y el respeto a lo que se vota en las urnas. A su juicio, el país necesita estabilidad institucional y un debate que se mantenga dentro de las reglas.",
+        "El alcalde, David Esteban, abrió el acto apelando al espíritu de la Transición y a quienes pusieron el interés general por delante del propio. Insistió en que la igualdad que proclama el texto constitucional no admite ciudadanos de primera y de segunda ni derechos que dependan de la aritmética parlamentaria, y trasladó esa idea a Tierra de Campos: la comarca, dijo, debe tener las mismas oportunidades y calidad de vida que las grandes ciudades. Aprovechó para repasar proyectos locales como la ampliación del polígono industrial, el futuro centro de salud y la promoción de vivienda pública.",
+        "Conrado Íscar, presidente de la Diputación de Valladolid, definió la Constitución como un acuerdo entre diferentes que ha permitido a España avanzar durante casi medio siglo. Valoró además que el acto se celebrara en Medina de Rioseco, como ejemplo de pueblo que conserva su identidad sin renunciar al futuro, y recordó que su abuelo era natural de Villafrechós."
+      ]
+    }
+  },
+  {
+    "municipality_slug": "palazuelo-de-vedija",
+    "municipality_name": "Palazuelo de Vedija",
+    "title": "Vecinas de Palazuelo de Vedija adornan con labores de ganchillo el nuevo árbol de Navidad",
+    "source_type": "radar_local",
+    "url_original": "https://www.elnortedecastilla.es/valladolid/provincia/vecinas-palazuelo-vedija-adornan-labores-ganchillo-nuevo-20261204215345-nt.html",
+    "published_at": "2026-12-04",
+    "detected_at": "2026-12-05T15:30:57.766959+00:00",
+    "hash": "d96bf601f74723c3da060c0edcd093b78f420cde6ae3b808334b627a892413cc",
+    "confidence": "medium",
+    "requires_review": false,
+    "estado": "publicado",
+    "metadata": {
+      "fuente": "El Norte de Castilla",
+      "fuente_slug": "elnortedecastilla-valladolid",
+      "scraper": "SCR-016"
+    },
+    "redaccion": {
+      "titular": "Palazuelo de Vedija estrena un árbol de Navidad tejido a ganchillo por quince vecinas",
+      "entradilla": "La plaza Mayor del pueblo encendió este jueves por la tarde un árbol de cuatro metros de alto y dos de ancho, forrado con labores de ganchillo hechas en un taller vecinal.",
+      "cuerpo": [
+        "El armazón lo puso el Ayuntamiento; el color, quince vecinas. Durante meses han ido tejiendo piezas de ganchillo de todas las formas y tonos hasta cubrir una estructura metálica de cuatro metros de altura por dos de anchura, rematada con una gran estrella amarilla y con luces que se encendieron en la inauguración. El árbol ha quedado plantado a pocos metros de la iglesia de Nuestra Señora de Barruelo, que luce otra estrella en la fachada.",
+        "Al acto, celebrado al caer la tarde del jueves, acudieron las autoras de las labores, el alcalde, Magín Martín, y bastantes vecinos. Al terminar hubo chocolate caliente para todos, según informa El Norte de Castilla.",
+        "Las piezas salen del taller Tejiendo en comunidad, que se reúne una vez por semana desde febrero y que puso en marcha el Centro de Desarrollo Rural El Sequillo-Coceder. Desde el CDR explican que el grupo juntó a mujeres de distintas edades por las ganas de tejer y por tener una excusa para verse, y que el resultado ha sido también una forma de estrechar lazos en el pueblo.",
+        "El taller forma parte del programa 'Comunidades inclusivas, soluciones innovadoras de cuidado y apoyo en el medio rural', que impulsa Coceder para combatir la exclusión social en el campo contando con los propios vecinos. Es una operación del Ministerio de Trabajo y Economía Social dentro del Fondo Social Europeo Plus, cofinanciada por la Unión Europea y por el Ministerio de Derechos Sociales, Consumo y Agenda 2030 con cargo al 0,7 % del IRPF.",
+        "Las tejedoras no piensan parar aquí: según recoge el mismo periódico, ya andan decidiendo cuál será su próxima creación."
+      ]
+    }
+  },
+  {
     "municipality_slug": "villalpando",
     "municipality_name": "Villalpando",
     "title": "Villalpando abre cuatro días de celebración de la Purísima con un homenaje a Andrés Vázquez",
