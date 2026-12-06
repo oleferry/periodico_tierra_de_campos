@@ -1,5 +1,63 @@
 [
   {
+    "municipality_slug": "villalpando",
+    "municipality_name": "Villalpando",
+    "title": "Ocho alumnos culminan su formación en Villalpando con tres obras de mejora para el municipio",
+    "source_type": "radar_local",
+    "url_original": "https://www.lamardecampos.org/actualidad/ocho-alumnos-culminan-su-formacion-en-villalpando-con-tres-obras-de-mejora-para-el-municipio/",
+    "published_at": "2026-12-04",
+    "detected_at": "2026-12-06T15:34:29.133705+00:00",
+    "hash": "9b6c6908825eb153a5fd05d1156fa0d5d33f25b75e0a723134b1e3fb7358530e",
+    "confidence": "medium",
+    "requires_review": false,
+    "estado": "publicado",
+    "metadata": {
+      "fuente": "La Mar de Campos",
+      "fuente_slug": "lamardecampos",
+      "scraper": "SCR-016"
+    },
+    "redaccion": {
+      "titular": "Ocho alumnos terminan en Villalpando el taller de empleo con dos certificados y tres obras hechas",
+      "entradilla": "El programa mixto de formación y empleo «Obras de Interés General en Villalpando 2026» se cerró el 1 de diciembre tras nueve meses de clases y trabajo en la calle. Todos los participantes se llevan dos certificados de profesionalidad.",
+      "cuerpo": [
+        "El balance lo publicó La Mar de Campos: entre el 1 de marzo y el 30 de noviembre, ocho alumnos trabajadores han sumado 1.350 horas entre teoría y obra real en Villalpando. El programa lo promovió el Ayuntamiento y lo financió la Junta de Castilla y León a través del ECYL.",
+        "De ese trabajo quedan tres cosas que se pueden ver y pisar. Una, el adoquinado del entorno de las piscinas del Complejo Municipal de Deportes Antonio Allende Gatero. Dos, un tramo nuevo pavimentado en la calle Real, que continúa la renovación del casco histórico. Y tres, la rehabilitación completa de un apartamento municipal de unos 45 metros cuadrados, adaptado para personas con discapacidad o movilidad reducida, que irá al programa de viviendas de alquiler social.",
+        "En lo formativo, los ocho terminan con el certificado de operaciones auxiliares de acabados rígidos y urbanización y con el de operaciones básicas de revestimientos ligeros y técnicos en construcción. Según el mismo medio, el grupo lo formaban personas de cuatro nacionalidades distintas y la convivencia fue uno de los puntos que más se ha destacado de estos nueve meses.",
+        "Las cuentas: 171.869,04 euros de subvención de la Junta para salarios del equipo docente y del alumnado y para gastos de formación y funcionamiento, más 75.000 euros que puso el Ayuntamiento de fondos propios para materiales de construcción y medios auxiliares.",
+        "La clausura fue el 1 de diciembre en el salón de actos del Ayuntamiento. El gerente provincial del ECYL en Zamora, Efrén Fernández Miguel, entregó los diplomas, se proyectó un vídeo con los trabajos y se cerró con un ágape. El Consistorio agradeció de forma expresa la implicación del coordinador del programa y del capataz."
+      ]
+    }
+  },
+  {
+    "municipality_slug": "medina-de-rioseco",
+    "municipality_name": "Medina de Rioseco",
+    "title": "Medina de Rioseco reconoce a personas, empresas e instituciones en el Acto Institucional del 48º aniversario de la Constitución",
+    "source_type": "radar_local",
+    "url_original": "https://www.lamardecampos.org/actualidad/medina-de-rioseco-reconoce-a-personas-empresas-e-instituciones-en-el-acto-institucional-del-48o-aniversario-de-la-constitucion/",
+    "published_at": "2026-12-06",
+    "detected_at": "2026-12-06T15:34:02.948181+00:00",
+    "hash": "c17768395010f63c47e8352c45da4a1660247747c5c2bf314d0c5b5f4977871e",
+    "confidence": "medium",
+    "requires_review": false,
+    "estado": "publicado",
+    "metadata": {
+      "fuente": "La Mar de Campos",
+      "fuente_slug": "lamardecampos",
+      "scraper": "SCR-016"
+    },
+    "redaccion": {
+      "titular": "Medina de Rioseco entrega sus distinciones del 48º aniversario de la Constitución",
+      "entradilla": "El Teatro Principal María Luisa Ponte acogió el acto institucional del Ayuntamiento, con menciones especiales y diplomas repartidos en seis categorías y la presencia de autoridades autonómicas y provinciales.",
+      "cuerpo": [
+        "El salón del Teatro Principal María Luisa Ponte fue el sitio elegido para el homenaje municipal a la Constitución en su 48º aniversario, bajo el lema 'Cabeza, corazón, comarca, Constitución. Medina de Rioseco en Tierra de Campos'. Según informa La Mar de Campos, el Ayuntamiento repartió diplomas y menciones especiales entre personas, empresas, colectivos e instituciones en seis apartados: Cultura, Medio Ambiente y Sostenibilidad, Solidaridad y Asociacionismo, Empresas y Emprendimiento, Educación e Institucional.",
+        "Al acto asistieron, entre otros, el viceconsejero de Sanidad y Bienestar Social de la Junta, la secretaria general de la Consejería de Medio Ambiente, el director general del ICECYL, el consejero delegado de SOMACYL, el coronel jefe de la Comandancia de la Guardia Civil de Valladolid y un diputado provincial de Palencia. La parte musical corrió a cargo de Meryland Dúo.",
+        "El alcalde, David Esteban, defendió en su intervención la Constitución como marco de convivencia y recordó que \"la concordia no consiste en pensar todos lo mismo, sino en saber convivir respetando nuestras diferencias\". Reivindicó además el papel de Rioseco como cabeza de comarca y resumió su idea en una frase: \"Vivir en un pueblo no puede significar tener menos derechos\". Habló de una Tierra de Campos que mire al futuro con proyectos, empresas, vivienda y servicios públicos, y no desde la nostalgia.",
+        "Las menciones especiales fueron para la Fundación \"la Caixa\" en Cultura, por la experiencia de realidad virtual Symphony, que entre el 30 de julio y el 7 de septiembre sumó 576 sesiones y 5.381 visitantes; para SOMACYL en Medio Ambiente, por su parte en la mejora de la red de abastecimiento, los accesos al polígono industrial y proyectos de suelo industrial y vivienda protegida; para DOWN Valladolid en Solidaridad, por el programa Territorios Inclusivos y un encuentro provincial celebrado en la ciudad con más de 190 participantes; y para LUPA Supermercados en Empresas y Emprendimiento.",
+        "En el apartado Institucional, la mención especial recayó en José María Aznar, presidente del Gobierno entre 1996 y 2004, que ya la recibió el pasado 3 de diciembre en el mismo teatro durante el encuentro \"Conversaciones Constitucionales\", coincidiendo con los 25 años de su visita institucional a Rioseco. El Ayuntamiento vinculó el reconocimiento al Proyecto Almirante, la iniciativa puesta en marcha en 1996 para recuperar el Conjunto Histórico y ligarlo al desarrollo de la ciudad. El listado completo de diplomas, con decenas de entidades, negocios y vecinos premiados, puede consultarse en La Mar de Campos, que publicó la información del acto."
+      ]
+    }
+  },
+  {
     "municipality_slug": "medina-de-rioseco",
     "municipality_name": "Medina de Rioseco",
     "title": "Aznar reivindica la Constitución como garantía de convivencia y libertad en Medina de Rioseco",
