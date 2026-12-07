@@ -1,5 +1,64 @@
 [
   {
+    "municipality_slug": "berrueces",
+    "municipality_name": "Berrueces",
+    "title": "Berrueces inicia la Navidad con una exposición de belenes artesanales",
+    "source_type": "radar_local",
+    "url_original": "https://www.elnortedecastilla.es/valladolid/provincia/berrueces-inicia-navidad-exposicion-belenes-artesanales-20261206194834-nt.html",
+    "published_at": "2026-12-06",
+    "detected_at": "2026-12-07T19:05:15.970971+00:00",
+    "hash": "d7f4cf3c253d6d57f5a0270e929730762da49e29a25251ecf33da0cc6f723803",
+    "confidence": "medium",
+    "requires_review": false,
+    "estado": "publicado",
+    "metadata": {
+      "fuente": "El Norte de Castilla",
+      "fuente_slug": "elnortedecastilla-valladolid",
+      "scraper": "SCR-016"
+    },
+    "redaccion": {
+      "titular": "Berrueces abre la Navidad con una exposición de belenes hechos con objetos reciclados",
+      "entradilla": "El Ayuntamiento acoge una treintena de pequeños nacimientos montados sobre herraduras, botijos, cajas de vino o un barril de arenques. La muestra se inauguró el domingo junto al encendido de luces y una chocolatada.",
+      "cuerpo": [
+        "La sala del Ayuntamiento de Berrueces vuelve a llenarse de belenes diminutos. Son una treintena, obra de un matrimonio con raíces en el pueblo, y se inauguraron el domingo dentro de los actos que dieron el pistoletazo de salida a la Navidad en la localidad, con encendido de luces y chocolatada incluidos. Al acto acudió el alcalde, Gabino González. Así lo contó El Norte de Castilla.",
+        "cuerpo_extra",
+        "Lo que llama la atención de quien se acerca es el material: objetos abandonados y recogidos en paseos y viajes que acaban convertidos en portales. Unas herraduras hacen de camino hacia el Belén; una cesta navideña de tres pisos es árbol por una cara y nacimiento por la otra, con más de treinta figurillas de papel; también hay una lámpara de techo puesta del revés, el interior de un barril de arenques, dos cajas de vino y un botijo de Salvatierra. Todo ello combinado con arena, algas, piedras, maderas y hojas.",
+        "Las figuras se compraban al principio, pero desde 2018 las hacen ellos mismos con papel de periódico, estaño, latón, cemento, aluminio o arpillera. Cada pieza lleva además su propio mensaje, y en algunas aparecen versos de Gerardo Diego, José Hierro, Lorca o Neruda. El lema que acompaña a toda la colección es «nace todos los días»; él lo explicaba así a El Norte de Castilla: «nace siempre que estemos dispuestos a que nazca», y subrayaba que la muestra está abierta a todos, crean o no crean.",
+        "La costumbre viene de familia: el padre de él, periodista como su hijo, rompía botijos cada Navidad para meter dentro un belén y regalarlo. El matrimonio empezó en 1985 y ha llegado al millar de nacimientos, de los que unos 400 han ido a parar a manos de otros. En 2018 comenzaron a exponerlos, la primera vez precisamente en Berrueces y en el Museo Temporal de Belenes de Medina de Rioseco.",
+        "Desde entonces han llevado piezas a Santander, Tordehumos o Carrión de los Condes, donde una docena quedaron donadas de forma permanente al Museo de la Navidad, según relató ella al mismo periódico. Estas fiestas también muestran trabajos en Torrelavega, en Espacio Difusión, y a partir del 13 de diciembre vuelven al Museo Temporal de Belenes de Rioseco, en un local de la calle San Juan."
+      ]
+    }
+  },
+  {
+    "municipality_slug": "paredes-de-nava",
+    "municipality_name": "Paredes de Nava",
+    "title": "Un proyecto permite rehabilitar los antiguos almacenes de grano del Canal de Castilla",
+    "source_type": "radar_local",
+    "url_original": "https://www.elnortedecastilla.es/palencia/programa-mixto-rehabilita-antiguos-almacenes-grano-canal-20261207094905-nt.html",
+    "published_at": "2026-12-07",
+    "detected_at": "2026-12-07T19:05:02.297907+00:00",
+    "hash": "c1eff770bf0ec956ef0f7170d439fc604aedcce800f9e78dca7b30ddd1bc0d49",
+    "confidence": "medium",
+    "requires_review": false,
+    "estado": "publicado",
+    "metadata": {
+      "fuente": "El Norte de Castilla",
+      "fuente_slug": "elnortedecastilla-palencia",
+      "scraper": "SCR-016"
+    },
+    "redaccion": {
+      "titular": "Diez alumnos terminan en Paredes de Nava el taller de albañilería que recupera los almacenes del Canal de Castilla",
+      "entradilla": "El programa mixto de formación y empleo 'Las Casas del Rey-Fase 2' cerró el 30 de noviembre tras nueve meses de trabajo en los antiguos almacenes de grano, con una aportación de 214.836 euros de la Junta.",
+      "cuerpo": [
+        "Nueve meses después de arrancar, el 1 de marzo, ha echado el cierre en Paredes de Nava el taller 'Las Casas del Rey-Fase 2'. Por él han pasado diez personas —siete hombres y tres mujeres— que han aprendido albañilería alternando las clases con la obra real, según informa El Norte de Castilla.",
+        "Y la obra real han sido los antiguos almacenes de grano del Canal de Castilla, que llevaban años cerrados. Los trabajos se han centrado en conservar, reparar y mantener esos edificios con la idea de que acaben convirtiéndose en un complejo de turismo activo, cultural y de naturaleza que acogerá un Ecomuseo del Canal de Castilla, declarado Bien de Interés Cultural en 1991.",
+        "El programa lo ha promovido el Ayuntamiento de Paredes de Nava con la colaboración de la Junta de Castilla y León a través del Servicio Público de Empleo, que ha puesto 214.836 euros para pagar la formación y los sueldos tanto de los alumnos como del equipo docente. En la clausura estuvo el delegado territorial de la Junta en Palencia, José Antonio Rubio.",
+        "El mismo día terminó otro taller gemelo en Herrera de Pisuerga, 'Horticultura Ecológica: Sembrando Futuro', con otras diez personas y la misma cuantía de la Junta. Entre los dos, veinte vecinos desempleados han completado su itinerario de formación y trabajo.",
+        "El Norte de Castilla apunta además que la Junta tiene en marcha 18 programas de este tipo en la provincia de Palencia para el periodo 2026-2027, con cerca de 200 alumnos y más de 3,7 millones de euros de financiación autonómica. Las actuaciones se extienden hasta el 31 de marzo de 2027."
+      ]
+    }
+  },
+  {
     "municipality_slug": "villalpando",
     "municipality_name": "Villalpando",
     "title": "Ocho alumnos culminan su formación en Villalpando con tres obras de mejora para el municipio",
