@@ -1,5 +1,61 @@
 [
   {
+    "municipality_slug": "becilla-de-valderaduey",
+    "municipality_name": "Becilla de Valderaduey",
+    "title": "Becilla de Valderaduey combate el frío con una castañada popular",
+    "source_type": "radar_local",
+    "url_original": "https://www.elnortedecastilla.es/valladolid/provincia/becilla-valderaduey-combate-frio-castanada-popular-20261207200929-nt.html",
+    "published_at": "2026-12-07",
+    "detected_at": "2026-12-08T18:11:21.489182+00:00",
+    "hash": "15410d7bebde18435de13fb9fd965e8dbaed57a44ad7bb00292966df18306d10",
+    "confidence": "medium",
+    "requires_review": false,
+    "estado": "publicado",
+    "metadata": {
+      "fuente": "El Norte de Castilla",
+      "fuente_slug": "elnortedecastilla-valladolid",
+      "scraper": "SCR-016"
+    },
+    "redaccion": {
+      "titular": "Becilla de Valderaduey asa 30 kilos de castañas en su séptima castañada del puente",
+      "entradilla": "La Asociación Cultural Becilla en Movimiento repitió el lunes su cita de diciembre en la plaza de Santa María, con castañas asadas, patatas y vino caliente para vecinos y visitantes.",
+      "cuerpo": [
+        "La plaza de Santa María volvió a oler a castaña asada. Según informa El Norte de Castilla, varias decenas de personas se juntaron allí a media tarde del lunes para la séptima castañada de Becilla de Valderaduey, una cita que la Asociación Cultural Becilla en Movimiento ha ido asentando en el puente de la Constitución.",
+        "Se repartieron 30 kilos de castañas, asadas en el mismo artilugio de siempre: un bombo de lavadora reciclado que un vecino montó para la primera edición. Los niños se encargaron de darle vueltas y unas voluntarias vestidas de castañera fueron sirviendo los cucuruchos de papel. Para el frío, vino caliente preparado con días de maceración —azúcar, canela, fruta fresca y fruta deshidratada— y, por cuarto año, 20 kilos de patatas asadas en un bidón, con salsas o con aceite, pimentón y sal.",
+        "El presidente de la asociación, Alberto Alonso, recordó que la idea salió de una charla en el bar del pueblo con vecinos mayores, que contaban cómo asaban castañas en invierno en sus cocinas, en sartenes castañeras. Para él es una manera de juntarse al calor del fuego y de dar vida al pueblo fuera del verano, que es lo que persigue el colectivo desde que nació en 2019.",
+        "La agenda no para ahí: en los próximos días llega el concurso de decoración navideña en ventanas, patios y balcones. A lo largo del año la asociación organiza talleres de otoño, Navidad o Halloween, paellada, campeonatos de fútbol sala y propuestas artesanales, además del arboreto del municipio, que desarrolla junto a la Asociación para la Recuperación del Bosque Autóctono de Valladolid."
+      ]
+    }
+  },
+  {
+    "municipality_slug": "ampudia",
+    "municipality_name": "Ampudia",
+    "title": "Ampudia reúne 600 representaciones artísticas del nacimiento de Jesús llegadas de todo el mundo",
+    "source_type": "radar_local",
+    "url_original": "https://www.elnortedecastilla.es/palencia/600-belenes-mundo-exponen-monasterio-alconada-20261208122309-nt.html",
+    "published_at": "2026-12-08",
+    "detected_at": "2026-12-08T18:11:04.828547+00:00",
+    "hash": "3aaa016313fc5c01b00e490354112291c08963781b2d66fd4a6c9c8f0adbd0a9",
+    "confidence": "medium",
+    "requires_review": false,
+    "estado": "publicado",
+    "metadata": {
+      "fuente": "El Norte de Castilla",
+      "fuente_slug": "elnortedecastilla-palencia",
+      "scraper": "SCR-016"
+    },
+    "redaccion": {
+      "titular": "Seiscientos belenes llenan el claustro del Monasterio de Alconada, en Ampudia",
+      "entradilla": "La muestra, que cumple dieciocho años, puede verse todas las tardes hasta el 10 de enero por dos euros.",
+      "cuerpo": [
+        "El claustro del Monasterio de Alconada, en Ampudia, vuelve a convertirse estas fechas en un recorrido de nacimientos. Son unos 600, colocados sobre mesas forradas de papel verde, y llegados de Europa, América, África y Asia. Los hay de madera, de piedra, de alabastro, de papel y hasta de lana, de todos los tamaños imaginables.",
+        "La exposición la ha contado El Norte de Castilla, que recogió el testimonio de una de las vírgenes consagradas del santuario. Según explicó, la idea nació hace dieciocho años como una forma de hacer catequesis desde el propio pueblo, en un momento en que las cruces empezaban a resultar incómodas en las escuelas. Entonces ocupaba solo un lateral del claustro; hoy lo recorre entero, porque familiares y amigos siguen trayendo piezas de los sitios que visitan.",
+        "Entre todos esos nacimientos hay alguno con historia propia, como el formado por piedras que pintó una de las hermanas en 1979 y que en la comunidad consideran especial. Los niños que pasan por allí tienen sus propias preferencias: al parecer, el belén montado sobre una Vespa se lleva bastantes votos, y el de papel, blanco y plano, también tiene sus defensores.",
+        "La muestra abre todas las tardes de 16:30 a 19:30 horas hasta el domingo 10 de enero, coincidiendo con el final de las vacaciones escolares. La entrada cuesta 2 euros. Desde el santuario señalan que, en los primeros días de apertura, la respuesta del público está siendo buena."
+      ]
+    }
+  },
+  {
     "municipality_slug": "berrueces",
     "municipality_name": "Berrueces",
     "title": "Berrueces inicia la Navidad con una exposición de belenes artesanales",
