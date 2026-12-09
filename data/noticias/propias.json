@@ -1,5 +1,61 @@
 [
   {
+    "municipality_slug": "gordaliza-del-pino",
+    "municipality_name": "Gordaliza del Pino",
+    "title": "La Navidad toma las calles de Gordaliza del Pino con una nueva edición de su concurso de fachadas",
+    "source_type": "radar_local",
+    "url_original": "https://sahagundigital.com/art/17912/la-navidad-toma-las-calles-de-gordaliza-del-pino-con-una-nueva-edicion-de-su-concurso-de-fachadas",
+    "published_at": "2026-12-09",
+    "detected_at": "2026-12-09T20:43:09.919367+00:00",
+    "hash": "5a0a1abede0ced1ad7c77631da8c83fc99fe238373f706a918d51c85f5201719",
+    "confidence": "medium",
+    "requires_review": false,
+    "estado": "publicado",
+    "metadata": {
+      "fuente": "Sahagún Digital",
+      "fuente_slug": "sahagundigital",
+      "scraper": "SCR-016"
+    },
+    "redaccion": {
+      "titular": "Gordaliza del Pino repite concurso de fachadas navideñas con premios en comercios de la zona",
+      "entradilla": "El Ayuntamiento convoca la segunda edición del certamen de decoración navideña, con inscripción gratuita del 10 al 18 de diciembre y entrega de premios el día 26 en La Panera.",
+      "cuerpo": [
+        "Vuelve el concurso de fachadas navideñas de Gordaliza del Pino. El Ayuntamiento lo convoca por segundo año para que quien quiera decore su casa y las calles del pueblo ganen algo de luz estos días, según informa Sahagún Digital.",
+        "La condición es que el montaje se vea desde la calle y que se mantenga puesto y encendido entre el 20 de diciembre y el 6 de enero. Hay tres categorías: fachada más bonita, más iluminada y más original. El jurado valorará el diseño, la iluminación y la creatividad, y mirará con buenos ojos el uso de materiales reciclados, reutilizables o naturales, además de las decoraciones que tiren de lo propio del municipio.",
+        "Los premios se quedan en casa: la fachada más bonita se lleva una cena para dos personas, y las ganadoras en originalidad e iluminación, un lote de productos de la zona cada una. El fallo y la entrega serán el sábado 26 de diciembre en el local de La Panera.",
+        "Apuntarse no cuesta nada. El plazo va del 10 al 18 de diciembre, hasta las dos de la tarde, y se puede hacer en las oficinas del Ayuntamiento o por correo electrónico a info@aytogordalizadelpino.es, indicando nombre, apellidos, teléfono y dirección de la vivienda. Las bases completas están en el tablón de anuncios del Consistorio."
+      ]
+    }
+  },
+  {
+    "municipality_slug": "sahagun",
+    "municipality_name": "Sahagún",
+    "title": "Presentaciones literarias en Sahagún",
+    "source_type": "radar_local",
+    "url_original": "https://sahagundigital.com/art/17917/presentaciones-literarias-en-sahagun",
+    "published_at": "2026-12-09",
+    "detected_at": "2026-12-09T20:42:50.008816+00:00",
+    "hash": "7ac268d1c99549583f93ad8b7bfb56618e004ad465bcf689788b10e02348a0bc",
+    "confidence": "medium",
+    "requires_review": false,
+    "estado": "publicado",
+    "metadata": {
+      "fuente": "Sahagún Digital",
+      "fuente_slug": "sahagundigital",
+      "scraper": "SCR-016"
+    },
+    "redaccion": {
+      "titular": "Dos libros sobre Alfonso VI y la reina Urraca se presentan este fin de semana en Sahagún",
+      "entradilla": "El viernes y el sábado, la villa acoge la presentación de una novela sobre Alfonso VI y de un estudio histórico sobre su hija Urraca, dos figuras muy ligadas a Sahagún.",
+      "cuerpo": [
+        "Sahagún vuelve a mirarse en su pasado medieval. Este fin de semana se presentan en la localidad dos libros dedicados a Alfonso VI y a la reina Urraca, según informa Sahagún Digital, en dos actos separados y con enfoques distintos: uno literario y otro histórico.",
+        "El primero será el viernes a las 20:00 horas en el auditorio. Allí, el escritor José Pedro Pedreira, acompañado por Héctor Escobar, dará a conocer 'Alfonso VI. Imperator', una novela histórica narrada en primera persona que recorre tanto las campañas militares y la expansión territorial del rey como su lado más personal. La obra incluye además una mirada desmitificadora sobre la figura del Cid.",
+        "El sábado el escenario cambia: a las 18:30 horas, en la iglesia del Monasterio de Santa Cruz, de las Madres Benedictinas, el historiador leonés Ricardo Chao Prieto presentará 'Historia de la reina Urraca'. Son 170 páginas que abarcan de 1080 a 1126 y que, según la información publicada, revisan las fuentes medievales con mirada crítica. En el libro pesan especialmente el papel de la corte de Alfonso VI en la villa y los conflictos derivados del matrimonio de Urraca con Alfonso I de Aragón, reconstruidos cruzando las Crónicas Anónimas de Sahagún, la Historia Compostelana, documentación de archivo de la zona, testimonios franceses y crónicas musulmanas.",
+        "Pedreira, natural de Brañuelas (León), ha trabajado la poesía, el relato, la novela, los libros de viajes y arte y el reportaje, y en los últimos años se ha centrado en recrear la vida de monarcas leoneses, con títulos como 'Alfonso VI. Vida pública y privada del rey', 'Alfonso IX, el rey demócrata' o 'Urraca emperatriz'. Chao Prieto, licenciado en Historia, diplomado en Biblioteconomía y Documentación y especialista en Archivística, es autor de 'Alfonso VI de León y su reino', 'El encargo del rey' e 'Historia de los reyes de León', este último ya en su quinta edición."
+      ]
+    }
+  },
+  {
     "municipality_slug": "becilla-de-valderaduey",
     "municipality_name": "Becilla de Valderaduey",
     "title": "Becilla de Valderaduey combate el frío con una castañada popular",
