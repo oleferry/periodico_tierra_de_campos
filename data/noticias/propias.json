@@ -1,5 +1,62 @@
 [
   {
+    "municipality_slug": "villamol",
+    "municipality_name": "Villamol",
+    "title": "Villamol recibirá 200.000 euros para pavimentar calles y mejorar las aceras de Villacalabuey y Villapeceñil",
+    "source_type": "radar_local",
+    "url_original": "https://sahagundigital.com/art/17915/villamol-recibira-200000-euros-para-pavimentar-calles-y-mejorar-las-aceras-de-villacalabuey-y-villapecenil",
+    "published_at": "2026-12-10",
+    "detected_at": "2026-12-10T22:29:07.463208+00:00",
+    "hash": "4e6b3f24e8789951489f3e121f739434a33bcb1ddd149b5e9ad154aa2fec24b9",
+    "confidence": "medium",
+    "requires_review": false,
+    "estado": "publicado",
+    "metadata": {
+      "fuente": "Sahagún Digital",
+      "fuente_slug": "sahagundigital",
+      "scraper": "SCR-016"
+    },
+    "redaccion": {
+      "titular": "Villamol recibirá 200.000 euros de la Diputación para pavimentar calles y arreglar aceras",
+      "entradilla": "El Pleno de la Diputación de León ha aprobado la segunda fase del Plan Provincial de Cooperación Municipal 2026-2027, que reparte casi cinco millones entre 15 ayuntamientos. Villamol es uno de ellos.",
+      "cuerpo": [
+        "El dinero, 200.000 euros, irá destinado a pavimentar calles en Villamol y a mejorar las aceras de Villacalabuey y Villapeceñil. La obra la paga entera la Diputación con cargo a esta segunda tanda de ayudas, según informa Sahagún Digital.",
+        "El plan provincial reparte en total 4.996.999,98 euros entre quince municipios leoneses, con actuaciones que van desde redes de abastecimiento y pavimentación hasta instalaciones deportivas, espacios públicos y edificios municipales. Para muchos ayuntamientos pequeños, esta convocatoria es la que sostiene buena parte de la inversión real del año.",
+        "En el reparto, las cantidades más altas son para La Bañeza, Bembibre y Villablino, con 572.000 euros cada uno. Cabañas Raras, Cubillos del Sil y Páramo del Sil se quedan con 372.000; Villaturiel, con 371.999,98; Burón, Pozuelo del Páramo y Prioro, con 231.000; y con los mismos 200.000 que Villamol figuran Acebedo, Arganza, Barjas y Corbillos de los Oteros.",
+        "De la comarca ya habían entrado otros dos ayuntamientos en la primera fase: Almanza, con 300.000 euros para viales y espacios deportivos, y Cea, con 231.000 para saneamiento y pavimentación en la propia localidad y en Bustillo de Cea y San Pedro de Valderaduey."
+      ]
+    }
+  },
+  {
+    "municipality_slug": "valderas",
+    "municipality_name": "Valderas",
+    "title": "Isidoro Fernández denuncia ante el Procurador del Común el presunto bloqueo de su acta de concejal en Valderas",
+    "source_type": "radar_local",
+    "url_original": "https://leonsurdigital.com/art/32660/isidoro-fernandez-acta-concejal-valderas",
+    "published_at": "2026-12-10",
+    "detected_at": "2026-12-10T22:28:46.540140+00:00",
+    "hash": "3059616dc5ac033fcdb6019ad57e3435c00e4ec104357f89f28819cb18458180",
+    "confidence": "medium",
+    "requires_review": false,
+    "estado": "publicado",
+    "metadata": {
+      "fuente": "Leonsur Digital",
+      "fuente_slug": "leonsurdigital",
+      "scraper": "SCR-016"
+    },
+    "redaccion": {
+      "titular": "Un candidato de VOX en Valderas lleva su acta de concejal al Procurador del Común",
+      "entradilla": "Isidoro Fernández Cadenas, número 2 de la lista de VOX en 2023, ha presentado una queja formal contra el Ayuntamiento por no tramitar su toma de posesión. El alcalde sostiene que el trámite le corresponde al candidato.",
+      "cuerpo": [
+        "La vacante viene de agosto, cuando el concejal José Antonio Salvador renunció a su acta. Desde entonces la Corporación de Valderas trabaja con un miembro menos y los alrededor de 160 vecinos que votaron a VOX no tienen quien les represente en el Pleno. Según el Boletín Oficial de la Provincia de León del 2 de mayo de 2023, el siguiente en la lista es Isidoro Fernández Cadenas.",
+        "Como informa Leonsur Digital, Fernández ha registrado cinco escritos en el Ayuntamiento —el 21 de agosto, el 11, el 15 y el 24 de septiembre y el 4 de diciembre— pidiendo una reunión para organizar su toma de posesión, información sobre el expediente y una contestación por escrito. Dice que no ha recibido respuesta a ninguno y que el plazo máximo de tres meses que marca la Ley de Procedimiento Administrativo ya pasó. De ahí la queja ante el Procurador del Común de Castilla y León.",
+        "El alcalde, Agustín Lobato, ha declarado públicamente que es el propio candidato quien debe solicitar su acta a la Junta Electoral, que el problema no es suyo y que VOX no acudió al último Pleno. Fernández replica que eso no se ajusta a la ley: recuerda que la Instrucción 1/2025 de la Junta Electoral Central establece que es el Pleno el que debe tomar conocimiento de la renuncia y enviar la certificación a la Junta Electoral señalando quién cubre la vacante, y que luego el Ayuntamiento tiene que avisar al interesado de que ha llegado su credencial e incluir la toma de posesión en la siguiente sesión.",
+        "\"Llevo más de cuatro meses llamando a la puerta del Ayuntamiento y la única respuesta que he recibido ha sido a través de la prensa, y para echarme la culpa\", afirma en declaraciones recogidas por Leonsur Digital. Sobre el reproche de no presentarse al Pleno, responde que nadie puede sentarse como concejal sin credencial y sin haber sido convocado para tomar posesión.",
+        "Fernández insiste en que los cinco escritos registrados desmienten que haya habido desinterés por su parte y apunta que, con un Pleno de nueve concejales, cada voto pesa. También recuerda que el mandato acaba en mayo de 2027 y que el tiempo de representación que se pierde no se recupera. Lo que pide, dice, es que se cumpla la ley y que el alcalde conteste por escrito."
+      ]
+    }
+  },
+  {
     "municipality_slug": "gordaliza-del-pino",
     "municipality_name": "Gordaliza del Pino",
     "title": "La Navidad toma las calles de Gordaliza del Pino con una nueva edición de su concurso de fachadas",
