@@ -1,5 +1,63 @@
 [
   {
+    "municipality_slug": "sahagun",
+    "municipality_name": "Sahagún",
+    "title": "Programación navideña en Sahagún",
+    "source_type": "radar_local",
+    "url_original": "https://sahagundigital.com/art/17929/programacion-navidena-en-sahagun",
+    "published_at": "2026-12-11",
+    "detected_at": "2026-12-11T23:18:51.725403+00:00",
+    "hash": "92a32c31c9eea9e257008a0faee4f407b8eb9c193213927de286233d318cef63",
+    "confidence": "medium",
+    "requires_review": false,
+    "estado": "publicado",
+    "metadata": {
+      "fuente": "Sahagún Digital",
+      "fuente_slug": "sahagundigital",
+      "scraper": "SCR-016"
+    },
+    "redaccion": {
+      "titular": "El barrio de San Juan enciende este viernes sus luces de Navidad en Sahagún",
+      "entradilla": "El encendido será a las siete de la tarde, con chocolate y sopas de ajo para los vecinos. El sábado, concierto de la Escuela Municipal de Música en el auditorio a beneficio del viaje de fin de curso del alumnado del IES Sahagún.",
+      "cuerpo": [
+        "Después del encendido en la plaza de San Lorenzo y de la presentación del ramo leonés gigante, le toca el turno al barrio de San Juan. Este viernes, sobre las siete de la tarde, se dará la luz a un montaje hecho a mano por los propios vecinos de la zona, según informa Sahagún Digital.",
+        "Una vez encendidas las calles habrá chocolate y sopas de ajo para quien se acerque, además de música para mover un poco los pies y charla vecinal, que para eso se montan estas cosas.",
+        "El sábado 12 toca mercado semanal por la mañana y, a las siete de la tarde, concierto de piano de la Escuela Municipal de Música en el auditorio. Lo recaudado irá destinado al viaje de fin de curso del alumnado del IES Sahagún.",
+        "La programación navideña sigue el viernes 18 con la compañía de baile Sámbala en la Plaza Mayor y continúa el sábado 19 con ruta de belenes, fútbol, la inauguración del Belén Municipal en el Santuario de la Virgen Peregrina, la Vieja del Monte en ese mismo barrio y el Coro Facundino en el auditorio Carmelo Gómez.",
+        "El calendario se alarga hasta enero, con papanoelada motera, visita de Papá Noel, conciertos en las residencias, San Silvestre, mercadillo navideño, cine y la Cabalgata de Reyes del 5 de enero, que saldrá a las 17:45 desde la estación."
+      ]
+    }
+  },
+  {
+    "municipality_slug": "valderas",
+    "municipality_name": "Valderas",
+    "title": "El proyecto de la fábrica de armas de Valderas sigue adelante, pendiente de trámites de la Junta",
+    "source_type": "radar_local",
+    "url_original": "https://leonsurdigital.com/art/32650/fabrica-armas-valderas-tecnesis-3000",
+    "published_at": "2026-12-11",
+    "detected_at": "2026-12-11T23:18:36.441609+00:00",
+    "hash": "51a3d15856330db7665cb9b90a0c0ffe7303f1c769341e0c1b505454fc8ffb35",
+    "confidence": "medium",
+    "requires_review": false,
+    "estado": "publicado",
+    "metadata": {
+      "fuente": "Leonsur Digital",
+      "fuente_slug": "leonsurdigital",
+      "scraper": "SCR-016"
+    },
+    "redaccion": {
+      "titular": "La fábrica de armas de Valderas sigue en pie, pendiente de los trámites de la Junta",
+      "entradilla": "El alcalde, Agustín Lobato, asegura que el proyecto de Tecnesis 3000 en la Dehesa de Trasconejos no se ha parado, pero que ahora depende de procedimientos que corresponden a la Junta de Castilla y León. Entre ellos, el estudio de impacto ambiental.",
+      "cuerpo": [
+        "El proyecto para levantar una fábrica de armas en Valderas no está parado, pero tampoco avanza al ritmo que esperaban sus promotores. El alcalde, Agustín Lobato, lo ha confirmado en declaraciones recogidas por Leonsur Digital: la iniciativa sigue en marcha y está a la espera de varios trámites que tiene que resolver la Junta de Castilla y León.",
+        "Lobato explica que se ha reunido hace poco con los impulsores para ver cómo está el asunto y qué toca ahora. Según traslada, el proyecto cuenta con el visto bueno del Ministerio de Defensa y mantiene su hoja de ruta, aunque los plazos administrativos lo están ralentizando. Desde el Ayuntamiento, dice, ya se ha tramitado todo lo que se ha pedido dentro de las competencias municipales.",
+        "La planta se ubicaría en la Dehesa de Trasconejos, de la mano de la empresa Tecnesis 3000, con una inversión prevista de más de 30 millones de euros y una estimación de unos 130 puestos de trabajo. Está destinada a fabricar armas de guerra y munición con contenido explosivo, una actividad que exige autorizaciones específicas y superar los procedimientos ambientales correspondientes. Uno de los pasos pendientes es precisamente la presentación y evaluación del estudio de impacto ambiental.",
+        "No todo el mundo lo ve con buenos ojos. Como recuerda el mismo medio, hace unos meses Ecologistas en Acción pidió que se archivara el proyecto y alegó que la fábrica se destina a la guerra y no a un uso civil, una diferencia que el colectivo considera determinante.",
+        "Por ahora, el Ayuntamiento mantiene su apoyo a la instalación y los promotores siguen con los trámites. Lo que ocurra a partir de aquí depende de otras administraciones."
+      ]
+    }
+  },
+  {
     "municipality_slug": "villamol",
     "municipality_name": "Villamol",
     "title": "Villamol recibirá 200.000 euros para pavimentar calles y mejorar las aceras de Villacalabuey y Villapeceñil",
