@@ -1,5 +1,61 @@
 [
   {
+    "municipality_slug": "aguilar-de-campos",
+    "municipality_name": "Aguilar de Campos",
+    "title": "Aguilar de Campos encenderá la Navidad este sábado con una chocolatada popular",
+    "source_type": "radar_local",
+    "url_original": "https://www.lamardecampos.org/actualidad/aguilar-de-campos-encendera-la-navidad-este-sabado-con-una-chocolatada-popular/",
+    "published_at": "2026-12-12",
+    "detected_at": "2026-12-12T22:00:37.705174+00:00",
+    "hash": "820d43abb31eeef25f49ceaa627817c702e55e1d02304fc79fa94bc3f4a624a9",
+    "confidence": "medium",
+    "requires_review": false,
+    "estado": "publicado",
+    "metadata": {
+      "fuente": "La Mar de Campos",
+      "fuente_slug": "lamardecampos",
+      "scraper": "SCR-016"
+    },
+    "redaccion": {
+      "titular": "Aguilar de Campos enciende las luces de Navidad este sábado con chocolatada en la Plaza Mayor",
+      "entradilla": "La cita es a las ocho de la tarde en la Plaza Mayor: primero el encendido navideño y, justo después, chocolate caliente para quien se acerque.",
+      "cuerpo": [
+        "Aguilar de Campos abre oficialmente la Navidad este sábado, 12 de diciembre. El punto de encuentro es la Plaza Mayor y la hora, las 20:00, según informa La Mar de Campos.",
+        "El plan es sencillo y de los que funcionan: se encienden las luces, la gente se queda un rato por el centro del pueblo y después llega la chocolatada, pensada precisamente para que el encuentro no se deshaga en cinco minutos.",
+        "La convocatoria está abierta a vecinos y visitantes de cualquier edad. Sin más complicación: acercarse a la plaza, mirar hacia arriba cuando se enciendan las luces y tomarse un chocolate."
+      ]
+    }
+  },
+  {
+    "municipality_slug": "tordehumos",
+    "municipality_name": "Tordehumos",
+    "title": "Tordehumos reforesta las laderas del castillo con la iniciativa 'apadrina una encina'",
+    "source_type": "radar_local",
+    "url_original": "https://www.elnortedecastilla.es/valladolid/provincia/tordehumos-reforesta-laderas-castillo-iniciativa-apadrina-encina-20261212175557-nt.html",
+    "published_at": "2026-12-12",
+    "detected_at": "2026-12-12T22:00:14.386141+00:00",
+    "hash": "b4784a75c76e93bbeecfb3f6439018ff18502a41bce30acca99174b1b0339dce",
+    "confidence": "medium",
+    "requires_review": false,
+    "estado": "publicado",
+    "metadata": {
+      "fuente": "El Norte de Castilla",
+      "fuente_slug": "elnortedecastilla-valladolid",
+      "scraper": "SCR-016"
+    },
+    "redaccion": {
+      "titular": "Tordehumos vuelve a sembrar bellotas en las laderas del castillo",
+      "entradilla": "La Asociación Cultural Cristo de la Vega celebró el sábado su tercera bellotada, con más de 200 bellotas germinadas de encina y quejigo y, como novedad, 20 plantones apadrinados por los participantes.",
+      "cuerpo": [
+        "El frío y la niebla se notaron en la convocatoria y acudió menos gente que en ediciones anteriores, según informa El Norte de Castilla. Aun así, a media mañana los participantes subieron a las laderas del castillo y fueron plantando más de 200 bellotas germinadas de quejigo y encina: un agujero con el bastón, la cacha o la azada, la bellota dentro y el talón de la bota para tapar. Poco más hace falta.",
+        "La novedad de este año fueron 20 plantones de encina, pensados para que cada participante apadrine el suyo y esté pendiente de cómo crece. También se aprovechó la mañana para localizar las encinas plantadas en años anteriores y rodearlas con un alcorque de piedras que las proteja.",
+        "La idea partió del tesorero de la asociación y concejal, José Miguel Mozo, que recogía bellotas de una gran encina y las hacía germinar en una cama de tierra humedecida antes de subirlas al castillo. Algunos vecinos le pidieron acompañarle y la asociación acabó incorporando la actividad a su programación anual. A esas bellotas suma otras recogidas en el monte, pese a que el verano fue, en sus palabras, de mucho calor. Ahora, dice, toca esperar que llueva en primavera y que el verano no apriete demasiado.",
+        "Por la tarde, la Asociación Aperos de Ayer mantuvo una entrevista colectiva con vecinos dentro de una investigación sobre gastronomía ancestral en la zona de Montes y Torozos. El presidente de la asociación cultural, Modesto Argüello, se mostró satisfecho con la jornada y recordó que valorar el entorno natural es uno de los fines de la entidad.",
+        "La bellotada forma parte del programa navideño, que sigue el sábado 26 de diciembre con la actividad 'café en femenino' y al día siguiente con la primera sesión del ciclo 'Delibes nuestro', con la proyección de 'La guerra de papá'."
+      ]
+    }
+  },
+  {
     "municipality_slug": "sahagun",
     "municipality_name": "Sahagún",
     "title": "Programación navideña en Sahagún",
