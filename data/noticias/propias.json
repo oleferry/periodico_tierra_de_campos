@@ -1,5 +1,61 @@
 [
   {
+    "municipality_slug": "sahagun",
+    "municipality_name": "Sahagún",
+    "title": "El PSOE reclama más de tres millones de euros para Sahagún en las cuentas de la Junta para 2027",
+    "source_type": "radar_local",
+    "url_original": "https://sahagundigital.com/art/17923/el-psoe-reclama-mas-de-tres-millones-de-euros-para-sahagun-en-las-cuentas-de-la-junta-para-2027",
+    "published_at": "2026-12-13",
+    "detected_at": "2026-12-13T21:22:20.087050+00:00",
+    "hash": "6d0aa2d846a00b2766dce0d27d08a06f578e1b060ab9018c6ca6135a3b817342",
+    "confidence": "medium",
+    "requires_review": false,
+    "estado": "publicado",
+    "metadata": {
+      "fuente": "Sahagún Digital",
+      "fuente_slug": "sahagundigital",
+      "scraper": "SCR-016"
+    },
+    "redaccion": {
+      "titular": "El PSOE pide más de tres millones para Sahagún en sus enmiendas a los presupuestos de la Junta",
+      "entradilla": "El Grupo Parlamentario Socialista ha registrado enmiendas por 36,28 millones de euros al proyecto de Presupuestos de Castilla y León para 2027, de los que más de tres millones irían a actuaciones en el municipio de Sahagún, según informa Sahagún Digital.",
+      "cuerpo": [
+        "Lo que plantean los socialistas para Sahagún son partidas concretas y repartidas en varios frentes: 250.000 euros para una Unidad Medicalizada de Emergencias, 300.000 para una Escuela Oficial de Idiomas, un millón para vivienda destinada a jóvenes, 500.000 para el polígono industrial y otros 500.000 para implantar una ITV en la villa.",
+        "La presentación corrió a cargo de Nuria Rubio, vicesecretaria general del PSOE de Castilla y León y vicepresidenta segunda de las Cortes, que defendió que el problema de la provincia de León no es la falta de oportunidades sino la de voluntad política de quienes gobiernan la comunidad desde hace décadas. Según su versión, las cuentas de la Junta vuelven a dejar a León sin respuesta.",
+        "El paquete completo de enmiendas va mucho más allá de Sahagún e incluye sanidad, educación, carreteras, vivienda, sector primario y medio ambiente en distintos puntos de la provincia. Entre las cantidades más altas figuran 2,3 millones para el Plan de Las Médulas, 1,5 millones para la autovía León-Bragança y 550.000 euros repartidos en cinco enmiendas dedicadas a la lengua leonesa.",
+        "Rubio pidió a los procuradores del PP por León que voten pensando en la provincia y no en las instrucciones de su partido. De momento son propuestas: habrá que ver qué sale del trámite parlamentario. Toda la información, en Sahagún Digital."
+      ]
+    }
+  },
+  {
+    "municipality_slug": "medina-de-rioseco",
+    "municipality_name": "Medina de Rioseco",
+    "title": "San Juan de la Cruz recorre la calle Mayor de Medina de Rioseco",
+    "source_type": "radar_local",
+    "url_original": "https://www.elnortedecastilla.es/valladolid/provincia/san-juan-cruz-recorre-calle-mayor-medina-20261213180842-nt.html",
+    "published_at": "2026-12-13",
+    "detected_at": "2026-12-13T21:22:01.825709+00:00",
+    "hash": "97e743e739c44abaf15f53601b54be829b61c4df6540f0f9cf64744b7057c6ba",
+    "confidence": "medium",
+    "requires_review": false,
+    "estado": "publicado",
+    "metadata": {
+      "fuente": "El Norte de Castilla",
+      "fuente_slug": "elnortedecastilla-valladolid",
+      "scraper": "SCR-016"
+    },
+    "redaccion": {
+      "titular": "La cofradía de San Juan de la Cruz vuelve a sacar a la calle a su titular en Medina de Rioseco",
+      "entradilla": "La hermandad riosecana celebró este domingo la festividad de su patrón con una procesión por la calle Mayor, en los últimos días del año jubilar del santo. Lo contó El Norte de Castilla.",
+      "cuerpo": [
+        "Hizo frío, pero la mañana salió adelante. La talla del siglo XVIII de San Juan de la Cruz volvió a recorrer Medina de Rioseco en una procesión que la cofradía recuperó en 2017 y que este año llega en plena conmemoración jubilar del santo nacido en Fontiveros.",
+        "Según informa El Norte de Castilla, el día arrancó temprano con el convite de dulces y orujos que ofreció el mayordomo en el bar The Irish River. Después llegaron los cohetes y la comitiva, con el párroco y una treintena de cofrades, salió de la iglesia de Santa María hacia la calle Mayor, con los bailes del Grupo de Danzas Ciudad de Medina de Rioseco por el camino. La misa se celebró en San Pedro Mártir y la imagen regresó luego a Santa María. Al mediodía, vermú y comida de hermandad en el restaurante La Rúa, con cocido castellano.",
+        "El mayordomo de este año explicó al periódico que entró en la hermandad animado por otro cofrade y que fue la poesía del santo, descubierta en el instituto, lo que le empujó a aceptar. Habla de una cofradía pequeña en número pero muy unida, y dice que asumir la mayordomía es un honor que gana sentido en 2026, año jubilar por el tercer centenario de la canonización y el primero de la proclamación del santo como doctor de la Iglesia.",
+        "La cita enlaza con una tradición carmelitana larga en Rioseco. En la ciudad hubo dos conventos de la orden: el masculino de Nuestra Señora de la Encarnación, fundado en 1588 y desaparecido con las desamortizaciones del XIX, y el de San José de Madres Carmelitas Descalzas, de 1603, que se mantuvo hasta 2004, cuando la comunidad se marchó. De aquel pasado quedan también las cofradías de la Virgen del Carmen y de Santa Teresa, además de la de San Juan de la Cruz."
+      ]
+    }
+  },
+  {
     "municipality_slug": "aguilar-de-campos",
     "municipality_name": "Aguilar de Campos",
     "title": "Aguilar de Campos encenderá la Navidad este sábado con una chocolatada popular",
