@@ -1,5 +1,61 @@
 [
   {
+    "municipality_slug": "almanza",
+    "municipality_name": "Almanza",
+    "title": "Concurso de hamburguesas navideñas en Almanza",
+    "source_type": "radar_local",
+    "url_original": "https://sahagundigital.com/art/17937/concurso-de-hamburguesas-navidenas-en-almanza",
+    "published_at": "2026-12-15",
+    "detected_at": "2026-12-15T01:25:03.178564+00:00",
+    "hash": "48ef9443da9bb3c03bf4aab18d2a9ce9fbdfd8da1b198281cc647a6ad2ab5aa7",
+    "confidence": "medium",
+    "requires_review": false,
+    "estado": "publicado",
+    "metadata": {
+      "fuente": "Sahagún Digital",
+      "fuente_slug": "sahagundigital",
+      "scraper": "SCR-016"
+    },
+    "redaccion": {
+      "titular": "Almanza reúne a cuatro food trucks en un concurso de hamburguesas navideñas del 18 al 20 de diciembre",
+      "entradilla": "La localidad del alto Cea acoge durante tres días el llamado Christmas Burger, en el que cuatro puestos presentarán una hamburguesa creada para la ocasión y el público votará a la ganadora.",
+      "cuerpo": [
+        "Almanza suma un plato poco habitual a su calendario navideño. Del 18 al 20 de diciembre, cuatro food trucks se instalarán en el pueblo con una hamburguesa pensada expresamente para estas fechas, y serán los asistentes quienes decidan cuál se lleva el premio de esta primera edición. Así lo informa Sahagún Digital.",
+        "Los participantes son Street Foodies Orígenes, Club House, CheChimi y La Pueblerina. Sus propuestas podrán probarse durante las tres jornadas, que se celebrarán en un recinto cerrado y climatizado, con música ambiente, para que el tiempo no condicione la cita.",
+        "El Ayuntamiento presenta la convocatoria como el primer Christmas Burger de España y la incluye dentro de su programación navideña, según recoge el mismo medio.",
+        "Esa programación vuelve a apoyarse en el alumbrado que cada año llena las calles de Almanza, con una novedad de gran tamaño: un cascanueces de más de siete metros que sale de una caja de música. Lo acompañan figuras colosales repartidas por el pueblo —duendes, camellos, una galleta de jengibre, el Grinch, un regalo gigante, un árbol, renos, trineos y un muñeco de nieve—, además del paseo de las piruletas, la pista de hielo, un mercadillo de artesanía y varios enclaves patrimoniales iluminados."
+      ]
+    }
+  },
+  {
+    "municipality_slug": "mayorga",
+    "municipality_name": "Mayorga",
+    "title": "Dos pueblos unidos por Santo Toribio: hermanamiento entre Mayorga y Villaquejida",
+    "source_type": "radar_local",
+    "url_original": "https://leonsurdigital.com/art/32676/mayorga-villaquejida-santo-toribio-hermanamiento",
+    "published_at": "2026-12-15",
+    "detected_at": "2026-12-15T01:24:48.780295+00:00",
+    "hash": "8bf966e5372cb4ec14ec89fe0f74319e65c09837c7e1c93c3dc26af1b71deeed",
+    "confidence": "medium",
+    "requires_review": false,
+    "estado": "publicado",
+    "metadata": {
+      "fuente": "Leonsur Digital",
+      "fuente_slug": "leonsurdigital",
+      "scraper": "SCR-016"
+    },
+    "redaccion": {
+      "titular": "Villaquejida entrega a Mayorga una placa en la clausura del Año Jubilar de Santo Toribio",
+      "entradilla": "El alcalde del municipio leonés acudió el 10 de diciembre a los actos de cierre del jubileo diocesano por el tercer centenario de la canonización del santo, con misa y procesión extraordinaria en Mayorga.",
+      "cuerpo": [
+        "Mayorga cerró el pasado jueves 10 de diciembre el Año Jubilar Diocesano por los trescientos años de la canonización de Santo Toribio de Mogrovejo, con una jornada que juntó en la villa a autoridades civiles y religiosas, vecinos y gente llegada de fuera. Entre los invitados estuvo el Ayuntamiento de Villaquejida, que participó en la eucaristía y en la procesión extraordinaria, según informa Leonsur Digital.",
+        "El alcalde de Villaquejida, David González Navarro, aprovechó el acto para entregar a su homólogo de Mayorga una placa conmemorativa como agradecimiento por la invitación. En ella figuran los escudos de los dos ayuntamientos, el logotipo del tercer centenario y la frase «Dos pueblos, una historia y un legado compartido».",
+        "El detalle tiene su explicación en la propia biografía del santo: sus raíces maternas están en Villaquejida y las paternas en Mayorga, un vínculo que ambos consistorios quisieron poner por delante durante toda la jornada. González Navarro habló de orgullo por esa historia común y de la voluntad de estrechar lazos entre las dos localidades y de transmitir ese patrimonio a las generaciones que vienen.",
+        "La conmemoración tuvo además el reconocimiento del presidente de la Junta de Castilla y León, Alfonso Fernández Mañueco, que se refirió a Santo Toribio como motivo de orgullo para la comunidad y como figura que une a España con Hispanoamérica. El regidor leonés agradeció la acogida al alcalde de Mayorga, a la corporación y a los vecinos."
+      ]
+    }
+  },
+  {
     "municipality_slug": "sahagun",
     "municipality_name": "Sahagún",
     "title": "El PSOE reclama más de tres millones de euros para Sahagún en las cuentas de la Junta para 2027",
