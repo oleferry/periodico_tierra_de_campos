@@ -1,5 +1,60 @@
 [
   {
+    "municipality_slug": "vallecillo",
+    "municipality_name": "Vallecillo",
+    "title": "Vallecillo apuesta por la magia y la música tradicional para encender el espíritu navideño",
+    "source_type": "radar_local",
+    "url_original": "https://sahagundigital.com/art/17944/vallecillo-apuesta-por-la-magia-y-la-musica-tradicional-para-encender-el-espiritu-navideno",
+    "published_at": "2026-12-15",
+    "detected_at": "2026-12-15T15:12:26.426213+00:00",
+    "hash": "f25357b73660ddf781086aac1d515721b0d7c6cbe6edd3122160e0062d19dbca",
+    "confidence": "medium",
+    "requires_review": false,
+    "estado": "publicado",
+    "metadata": {
+      "fuente": "Sahagún Digital",
+      "fuente_slug": "sahagundigital",
+      "scraper": "SCR-016"
+    },
+    "redaccion": {
+      "titular": "Vallecillo abre la Navidad con magia el sábado y dulzaina y tambor el domingo",
+      "entradilla": "La Casa de Cultura acoge el sábado 19 una parada del festival Vive la Magia, y el domingo le toma el relevo el concierto navideño de la escuela de dulzaina y tambor del pueblo.",
+      "cuerpo": [
+        "Vallecillo se mete en ambiente navideño con dos citas seguidas el mismo fin de semana. La primera es el sábado 19 de diciembre, a las ocho de la tarde, cuando el festival Vive la Magia haga parada en la Casa de Cultura.",
+        "El domingo cambia el registro: a las 18:30 actúa la escuela de dulzaina y tambor de la localidad con su concierto de Navidad. Según informa Sahagún Digital, la cita servirá también para que los alumnos de percusión enseñen lo aprendido, una especialidad que la escuela ha sumado de forma oficial este curso.",
+        "Para redondear la tarde, al concierto se suman los alumnos de la Escuela de pandereta de Calzada del Coto."
+      ]
+    }
+  },
+  {
+    "municipality_slug": "almanza",
+    "municipality_name": "Almanza",
+    "title": "Taller y espectaculo de títeres en Almanza",
+    "source_type": "radar_local",
+    "url_original": "https://sahagundigital.com/art/17945/taller-y-espectaculo-de-titeres-en-almanza",
+    "published_at": "2026-12-15",
+    "detected_at": "2026-12-15T15:12:14.960202+00:00",
+    "hash": "7447810af369c3dee8f989db22d61acc036244607c28099d98e2e41dfa9068b4",
+    "confidence": "medium",
+    "requires_review": false,
+    "estado": "publicado",
+    "metadata": {
+      "fuente": "Sahagún Digital",
+      "fuente_slug": "sahagundigital",
+      "scraper": "SCR-016"
+    },
+    "redaccion": {
+      "titular": "Almanza combina taller de títeres y teatro familiar el sábado 19",
+      "entradilla": "La Casa de la Cultura acoge esa mañana un taller para fabricar marionetas, con 20 plazas, y después la obra 'La cartera de mi pueblo', de la compañía Yheppa, con entrada libre hasta llenar el aforo.",
+      "cuerpo": [
+        "El sábado 19 de diciembre, Almanza dedica la mañana a los títeres. A las 11:00 arranca en la Casa de la Cultura un taller en el que los participantes construyen sus propios muñecos con cartón, hilo y lo que dé de sí la imaginación. Está pensado para mayores de 6 años y hay 20 plazas; quien quiera apuntarse tiene que pasar por el Ayuntamiento, según informa Sahagún Digital.",
+        "A las 12:30, cuando ya estén hechas las marionetas, le toca el turno a la compañía Yheppa con el montaje 'La cartera de mi pueblo'. La historia se sitúa en un pueblo donde el correo sigue siendo el centro de la vida vecinal y los vecinos comparten con la cartera lo que les llega al buzón.",
+        "De esas cartas salen las historias: la que Manchas Negras le mandó un día al Ratoncito Pérez o lo que cuenta la amiga de Xavier, que da clase a elefantes en África. Mezcla de ternura y humor, para público familiar.",
+        "La función es de acceso libre hasta completar aforo. La organiza el Ayuntamiento de Almanza con el apoyo del Instituto Leonés de Cultura y la Diputación de León."
+      ]
+    }
+  },
+  {
     "municipality_slug": "almanza",
     "municipality_name": "Almanza",
     "title": "Concurso de hamburguesas navideñas en Almanza",
