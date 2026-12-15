@@ -1063,6 +1063,11 @@ def footer(depth: int) -> str:
   <div class="tc-footer-links"><a href="{home}">Portada</a><a href="{up}gente.html">Gente de Campos</a><a href="{up}chivatazo.html">¿Sabes algo? Cuéntanoslo</a><a href="{up}aviso-legal.html">Aviso legal</a><span>El tiempo: Open-Meteo · Boletines: BOCyL, BOP y sedes municipales</span><span>elterracampino.es</span></div>
   <div class="tc-footer-redes">Síguenos: {redes}</div>
   <p class="tc-aviso tc-propiedad">El Terracampino es un medio propiedad de María Vega Blanco. Desarrollado por <a href="{up}aviso-legal.html">Naraya Services Cloud Consulting S.L.</a></p>
+  <a class="tc-subvencion" href="{up}subvenciones.html" aria-label="Actividad subvencionada: Fomento del autoempleo en Castilla y León 2026. Ver detalles">
+    <img src="{up}assets/ayudas/ministerio-trabajo-sepe.jpg" alt="Ministerio de Trabajo y Economía Social · SEPE" width="465" height="135" loading="lazy">
+    <img src="{up}assets/ayudas/junta-castilla-y-leon.png" alt="Junta de Castilla y León" width="214" height="119" loading="lazy">
+    <span>Actividad subvencionada · Fomento del autoempleo en Castilla y León 2026</span>
+  </a>
 </div></footer>"""
 
 
@@ -3265,6 +3270,50 @@ def render_aviso_legal() -> str:
                  desc="Titularidad de El Terracampino: propiedad de María Vega Blanco, desarrollado por Naraya Services Cloud Consulting S.L.")
 
 
+def render_subvenciones() -> str:
+    """Publicidad obligatoria de la ayuda de autoempleo (Anexo I de la convocatoria
+    de 2026). El texto del recuadro reproduce el cartel oficial tal cual. A
+    propósito NO se publica el importe (no consta en la documentación del
+    proyecto), ni el número de expediente, DNI, domicilio o cuentas, que sí
+    aparecen en los papeles de la solicitud."""
+    body = """<article class="tc-wrap tc-articulo tc-blog-articulo"><div class="tc-articulo-ancho">
+  <span class="tc-section-label" style="color:var(--tc-azul-bop);">Transparencia</span>
+  <h1>Ayudas públicas recibidas</h1>
+  <p class="tc-articulo-entradilla">El Terracampino ha recibido una subvención pública para el inicio de la actividad. Aquí explicamos cuál es, quién la concede y para qué sirve.</p>
+
+  <div class="tc-subvencion-cartel">
+    <div class="tc-subvencion-logos">
+      <img src="assets/ayudas/ministerio-trabajo-sepe.jpg" alt="Ministerio de Trabajo y Economía Social · Servicio Público de Empleo Estatal (SEPE)" width="465" height="135">
+      <img src="assets/ayudas/junta-castilla-y-leon.png" alt="Junta de Castilla y León" width="214" height="119">
+    </div>
+    <p class="tc-subvencion-anexo">Anexo I</p>
+    <p class="tc-subvencion-titulo">Fomento del autoempleo en Castilla y León, para el año 2026</p>
+    <div class="tc-subvencion-recuadro">
+      <p>Esta actividad económica ha sido subvencionada al amparo de la Orden IEM/757/2025, de 10 de julio, de la Consejería de Industria, Comercio y Empleo, por la que se establecen las bases reguladoras de las subvenciones destinadas a fomentar el autoempleo, en la Comunidad de Castilla y León.</p>
+      <p><strong><u>Objetivo</u>:</strong> Conseguir un empleo y formación de calidad.</p>
+    </div>
+  </div>
+
+  <h2 class="tc-blog-subtitulo">Qué es esta ayuda</h2>
+  <p class="tc-articulo-parrafo">Es una subvención del programa de <strong>Fomento del autoempleo en la Comunidad de Castilla y León</strong>, pensada para que personas que se dan de alta como trabajadoras autónomas puedan poner en marcha su propio negocio. La beneficiaria es la titular de El Terracampino, <strong>María Vega Blanco</strong>, por la puesta en marcha del periódico como actividad por cuenta propia.</p>
+
+  <h2 class="tc-blog-subtitulo">Quién la concede</h2>
+  <ul class="tc-links-list">
+    <li><strong>Convocatoria</strong>: Resolución de 1 de julio de 2026, del Servicio Público de Empleo de Castilla y León (ECYL), publicada en el BOCyL n.º 128, de 6 de julio de 2026.</li>
+    <li><strong>Bases reguladoras</strong>: Orden IEM/757/2025, de 10 de julio, de la Consejería de Industria, Comercio y Empleo de la Junta de Castilla y León.</li>
+    <li><strong>Financiación</strong>: Junta de Castilla y León y Ministerio de Trabajo y Economía Social, a través del Servicio Público de Empleo Estatal (SEPE).</li>
+  </ul>
+  <p class="tc-articulo-parrafo">Más información sobre el programa en la web del <a href="https://empleo.jcyl.es/" target="_blank" rel="noopener">Servicio Público de Empleo de Castilla y León</a>.</p>
+
+  <h2 class="tc-blog-subtitulo">¿Condiciona lo que publicamos?</h2>
+  <p class="tc-articulo-parrafo">No. Es una ayuda al empleo por cuenta propia, igual que la que recibe cualquier autónomo que arranca un negocio. No compra contenidos ni da a ninguna administración voz sobre la línea editorial: seguimos informando de la Junta, del Estado y de los ayuntamientos con las mismas reglas que de todo lo demás.</p>
+
+  <p class="tc-item-meta"><a href="aviso-legal.html">Aviso legal</a> · <a href="index.html">← Volver a portada</a></p>
+</div></article>"""
+    return shell("Ayudas públicas recibidas — El Terracampino", body, depth=0, ruta="subvenciones.html",
+                 desc="El Terracampino ha recibido una subvención de Fomento del autoempleo en Castilla y León 2026 (Junta de Castilla y León y SEPE).")
+
+
 def render_404() -> str:
     """Página de error 404. NO puede usar shell() (que resuelve assets con
     rutas relativas tipo '../assets/...' según la profundidad de la página):
@@ -3520,6 +3569,7 @@ def main() -> int:
     (WEB / "archivo-enviar.html").write_text(render_archivo_form(built), encoding="utf-8")
     (WEB / "gente.html").write_text(render_gente(built, blog_articulos), encoding="utf-8")
     (WEB / "aviso-legal.html").write_text(render_aviso_legal(), encoding="utf-8")
+    (WEB / "subvenciones.html").write_text(render_subvenciones(), encoding="utf-8")
     (WEB / "acompanar.html").write_text(render_acompanar(), encoding="utf-8")
     (WEB / "acompanar-hoja.html").write_text(render_acompanar_hoja(), encoding="utf-8")
     (WEB / "carteles.html").write_text(render_carteles(built), encoding="utf-8")
@@ -3531,7 +3581,7 @@ def main() -> int:
         ("leyendas.html", hoy.isoformat()), ("campo.html", hoy.isoformat()),
         ("esquelas.html", hoy.isoformat()), ("archivo.html", hoy.isoformat()),
         ("gente.html", hoy.isoformat()), ("aviso-legal.html", hoy.isoformat()),
-        ("acompanar.html", hoy.isoformat()),
+        ("acompanar.html", hoy.isoformat()), ("subvenciones.html", hoy.isoformat()),
     ]
     paginas_sitemap += [(f"blog/{a['slug']}.html", a.get("fecha", hoy.isoformat())) for a in blog_articulos]
 

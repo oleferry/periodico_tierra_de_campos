@@ -1136,3 +1136,57 @@ select, .tc-muni-select {
 @media (prefers-reduced-motion: no-preference) {
   html { scroll-behavior: smooth; }
 }
+
+/* SUBVENCIÓN AUTOEMPLEO 2026 — logos obligatorios en el pie + página /subvenciones.html */
+.tc-footer .tc-subvencion {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px 16px;
+  margin-top: var(--tc-space-2);
+  padding: 10px 12px;
+  background: #fff;
+  border: 1px solid var(--tc-linea, rgba(0,0,0,.12));
+  border-radius: var(--tc-radio-peq, 4px);
+  text-decoration: none;
+  color: var(--tc-texto-secundario);
+  font-size: .78rem;
+  max-width: 100%;
+}
+.tc-footer .tc-subvencion img { height: 40px; width: auto; display: block; }
+.tc-footer .tc-subvencion span { flex: 1 1 180px; }
+.tc-footer .tc-subvencion:hover span,
+.tc-footer .tc-subvencion:focus-visible span { text-decoration: underline; color: var(--tc-azul-bop); }
+
+.tc-subvencion-cartel {
+  margin: var(--tc-space-3) 0;
+  padding: 20px;
+  background: #fff;
+  border: 1px solid var(--tc-linea, rgba(0,0,0,.12));
+  border-radius: var(--tc-radio, 6px);
+  text-align: center;
+}
+.tc-subvencion-logos {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 18px;
+}
+.tc-subvencion-logos img { height: 56px; width: auto; }
+.tc-subvencion-anexo { font-weight: 700; margin: 0 0 8px; }
+.tc-subvencion-titulo { font-weight: 700; text-transform: uppercase; margin: 0 0 16px; font-size: .95rem; overflow-wrap: anywhere; }
+.tc-subvencion-recuadro {
+  border: 4px double #000;
+  padding: 16px 18px;
+  text-align: left;
+  font-weight: 700;
+  line-height: 1.6;
+}
+.tc-subvencion-recuadro p:first-child { text-transform: uppercase; text-align: justify; }
+.tc-subvencion-recuadro p:last-child { margin-bottom: 0; }
+@media (max-width: 520px) {
+  .tc-subvencion-logos { justify-content: center; }
+  .tc-subvencion-logos img { height: 44px; }
+}
