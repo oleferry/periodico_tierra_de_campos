@@ -1,5 +1,62 @@
 [
   {
+    "municipality_slug": "sahagun",
+    "municipality_name": "Sahagún",
+    "title": "Fin de semana de actividades navideñas en Sahagún",
+    "source_type": "radar_local",
+    "url_original": "https://sahagundigital.com/art/17936/fin-de-semana-de-actividades-navidenas-en-sahagun",
+    "published_at": "2026-12-16",
+    "detected_at": "2026-12-16T02:14:33.986860+00:00",
+    "hash": "9ba5199d23cef0537592bf4dfe8ca067dc20565bb1cd7e3eae3c1111435e5c53",
+    "confidence": "medium",
+    "requires_review": false,
+    "estado": "publicado",
+    "metadata": {
+      "fuente": "Sahagún Digital",
+      "fuente_slug": "sahagundigital",
+      "scraper": "SCR-016"
+    },
+    "redaccion": {
+      "titular": "Sahagún encadena tres días de Navidad: baile, belén, Vieja del Monte y motos con Papá Noel",
+      "entradilla": "Del viernes 18 al domingo 20 de diciembre, la villa concentra una docena de citas navideñas que van del espectáculo del grupo Sámbala en la Plaza Mayor a la Papanoelada Motera del Moto Club Garigolos.",
+      "cuerpo": [
+        "El arranque es el viernes a las siete de la tarde, con el baile navideño que el grupo Sámbala llevará a la Plaza Mayor para enseñar sus últimas coreografías. Es la primera parada de un calendario que, según informa Sahagún Digital, se estira hasta la noche del domingo.",
+        "El sábado, día de mercado, empieza pronto: a las nueve sale de la estación de tren una ruta de belenes, y a mediodía hay fútbol de los benjamines del Sahagún Promesas. A la una se inaugura el Belén Municipal, este año instalado en la recepción del Convento de San Francisco-iglesia de La Peregrina. La entrada es gratuita y podrá verse hasta el 10 de enero, de 10:00 a 14:00 y de 16:00 a 18:30.",
+        "Por la tarde, el barrio Virgen Peregrina recibe a la Vieja del Monte a partir de las seis. Los críos podrán meter sus deseos para 2027 en el saco del personaje, y la fiesta trae photocall, chocolatada, barra con sorteo, discoteca móvil, hinchable y un detalle para los más pequeños. A las ocho, el Coro Facundino pone el punto musical con su concierto de Navidad en el auditorio municipal.",
+        "El domingo lo mandan los motores. La Papanoelada Motera, organizada por el Moto Club Garigolos junto a la Asociación de Hostelería y Turismo y el Ayuntamiento, sale a las doce; después de la comida de hermandad habrá pasacalles y visita a los centros de mayores a las cinco. A las seis y media, Papá Noel recoge cartas en el barrio San Tirso con chocolate caliente y sorteo de un televisor. En paralelo, la Casa de Cultura proyecta cine infantil a las 17:30 y para adultos a las 20:00."
+      ]
+    }
+  },
+  {
+    "municipality_slug": "medina-de-rioseco",
+    "municipality_name": "Medina de Rioseco",
+    "title": "Virginia Asensio pregonará la Semana Santa de Medina de Rioseco en 2027",
+    "source_type": "radar_local",
+    "url_original": "https://www.lamardecampos.org/actualidad/virginia-asensio-pregonara-la-semana-santa-de-medina-de-rioseco-en-2027/",
+    "published_at": "2026-12-15",
+    "detected_at": "2026-12-16T02:14:11.344996+00:00",
+    "hash": "decd950f248a1742d15778f800292667bdebb6cf89574dda239ce8f569e758f0",
+    "confidence": "medium",
+    "requires_review": false,
+    "estado": "publicado",
+    "metadata": {
+      "fuente": "La Mar de Campos",
+      "fuente_slug": "lamardecampos",
+      "scraper": "SCR-016"
+    },
+    "redaccion": {
+      "titular": "Virginia Asensio será la pregonera de la Semana Santa de Medina de Rioseco en 2027",
+      "entradilla": "La Junta de Semana Santa ha elegido a la historiadora del arte e investigadora riosecana para abrir la Semana Santa de 2027, en un pregón que se leerá el 20 de marzo en Santa María de la Asunción.",
+      "cuerpo": [
+        "Ya hay nombre para el pregón de 2027. Según informa La Mar de Campos, la Junta de Semana Santa de Medina de Rioseco ha designado a Virginia Asensio Martínez, historiadora del arte e investigadora, para leer el pregón el sábado 20 de marzo de 2027 en la iglesia de Santa María de la Asunción.",
+        "Asensio nació en Rioseco en 1976, es licenciada en Historia del Arte por la Universidad de Valladolid y trabaja desde 2008 para la Diputación de Valladolid, en servicios como Turisvall y Sodeva. En la actualidad está al frente del Centro de Recepción de Visitantes del Canal de Castilla.",
+        "Lleva veinticinco años compaginando esa labor con la investigación sobre la historia, el arte y las tradiciones de la ciudad. Ha publicado artículos sobre la Semana Santa y participó en el libro 'La Semana Santa en la Tierra de Campos vallisoletana', junto a Ramón Pérez de Castro y con coordinación de José Luis Alonso Ponga. Del Canal de Castilla salió 'Un puerto de mar tierra adentro. El Canal de Castilla en Medina de Rioseco', y también ha trabajado sobre la Plaza de Toros y sobre el patrimonio fotográfico local, recogido en 'Latidos en blanco y negro, memorias de un pueblo en ventanas de papel', con el fotógrafo Fernando Fradejas de Castro. Prepara además una publicación sobre la llegada y el asentamiento de la Guardia Civil en la ciudad.",
+        "Desde la Junta de Semana Santa señalan sus méritos profesionales y personales y destacan la generosidad con la que ha ido divulgando los hallazgos históricos y documentales de sus investigaciones. Hablan de una trayectoria que representa el \"riosecanismo\" y que ayuda a entender la evolución de la ciudad y el valor de su patrimonio, con la Semana Santa como seña de identidad colectiva.",
+        "El anuncio lo hizo el presidente de la entidad, Antonio Herrera Toquero, durante la Junta General Ordinaria."
+      ]
+    }
+  },
+  {
     "municipality_slug": "vallecillo",
     "municipality_name": "Vallecillo",
     "title": "Vallecillo apuesta por la magia y la música tradicional para encender el espíritu navideño",
