@@ -1,5 +1,63 @@
 [
   {
+    "municipality_slug": "villazanzo-de-valderaduey",
+    "municipality_name": "Villazanzo de Valderaduey",
+    "title": "Villazanzo de Valderaduey ofrece 500 euros por nacimiento o adopción para ayudar a fijar familias en el municipio",
+    "source_type": "radar_local",
+    "url_original": "https://sahagundigital.com/art/17933/villazanzo-de-valderaduey-ofrece-500-euros-por-nacimiento-o-adopcion-para-ayudar-a-fijar-familias-en-el-municipio",
+    "published_at": "2026-12-16",
+    "detected_at": "2026-12-16T17:04:50.835906+00:00",
+    "hash": "43f8b842c3e06a04125f73889d08b949c841986ffb5b15d8b71f96951171c04d",
+    "confidence": "medium",
+    "requires_review": false,
+    "estado": "publicado",
+    "metadata": {
+      "fuente": "Sahagún Digital",
+      "fuente_slug": "sahagundigital",
+      "scraper": "SCR-016"
+    },
+    "redaccion": {
+      "titular": "Villazanzo vuelve a dar 500 euros por cada nacimiento o adopción",
+      "entradilla": "El Ayuntamiento ha abierto la convocatoria de 2026 de estas ayudas, que se pagan de una sola vez y exigen mantener el empadronamiento en el municipio. Hay diez días naturales para pedirlas.",
+      "cuerpo": [
+        "El consistorio de Villazanzo de Valderaduey ha reactivado su ayuda por nacimiento o adopción para este ejercicio: 500 euros por cada menor, en un pago único. Lo publicó Sahagún Digital, que detalla las condiciones recogidas en la convocatoria.",
+        "Puede solicitarla uno de los padres o adoptantes que cumpla los requisitos, siempre que esté empadronado y resida en el municipio. Uno de ellos, al menos, tiene que seguir de alta en el padrón de Villazanzo desde que nace o se adopta al menor hasta el día en que se presenta la petición.",
+        "La novedad está en lo que viene después: el niño o la niña debe estar empadronado y vivir en el pueblo sin interrupciones y, al llegar al segundo ciclo de Educación Infantil, matricularse en alguno de los colegios públicos de la zona, manteniendo el empadronamiento durante esos tres cursos y hasta que se pida la ayuda.",
+        "El plazo es de diez días naturales desde el día siguiente a la publicación de la convocatoria, que según Sahagún Digital apareció este lunes en el Boletín Oficial de la Provincia. Hay que aportar DNI de los beneficiarios, Libro de Familia, certificado de empadronamiento y los papeles de la escolarización. La ayuda es compatible con otras que concedan otras administraciones.",
+        "Desde el Ayuntamiento enmarcan la medida en el intento de favorecer la natalidad y fijar población para frenar el despoblamiento."
+      ]
+    }
+  },
+  {
+    "municipality_slug": "valderas",
+    "municipality_name": "Valderas",
+    "title": "Las quejas de dos locales dejan a los Quintos de Valderas sin fiesta de Navidad",
+    "source_type": "radar_local",
+    "url_original": "https://leonsurdigital.com/art/32686/quintos-valderas-cancelan-fiesta-navidad",
+    "published_at": "2026-12-16",
+    "detected_at": "2026-12-16T17:04:25.181067+00:00",
+    "hash": "b1b2c8b0b69c5bbf317bbbda0e35dd86628c0433b1b995be799fb8aac160c3ea",
+    "confidence": "medium",
+    "requires_review": false,
+    "estado": "publicado",
+    "metadata": {
+      "fuente": "Leonsur Digital",
+      "fuente_slug": "leonsurdigital",
+      "scraper": "SCR-016"
+    },
+    "redaccion": {
+      "titular": "Los quintos de Valderas cancelan su fiesta del 26 de diciembre al no cederles el Ayuntamiento el centro cultural",
+      "entradilla": "Los nacidos en 2009, que celebrarán su quintada en 2027, explican en un comunicado en redes que suspenden la cita después de que dos establecimientos del pueblo presentaran un escrito de queja y el Consistorio les negara el centro cultural Antonio González de Lama.",
+      "cuerpo": [
+        "La quintada de 2027 se queda sin fiesta navideña. Los quintos de Valderas, los nacidos en 2009, han anunciado que no habrá cita el 26 de diciembre: el Ayuntamiento no les cede el centro cultural Antonio González de Lama, según cuentan ellos mismos en un comunicado difundido en sus redes sociales y recogido por Leonsur Digital.",
+        "La explicación que dan los jóvenes es que, días después de la fiesta que organizaron el 4 de diciembre en ese mismo centro cultural, el Consistorio les trasladó que dos establecimientos locales habían presentado un escrito mostrando su malestar. A partir de ahí, dicen, se les comunicó que no podrían celebrar lo que ya tenían preparado para el 26, una fecha que aseguran haber elegido precisamente para no pisarse con la programación de un pub, ante el riesgo de denuncias.",
+        "El asunto, según su versión, viene de las ferias de julio. Los quintos montaron un DJ por su cuenta el día 3 al no haber acto inaugural, con los permisos tramitados y figurando después en el cartel oficial. Supieron luego de que un pub programaba DJ esa misma noche y dicen que no obtuvieron respuesta cuando intentaron hablar con el establecimiento. Las dos citas siguieron adelante y después llegaron las quejas, aunque ellos defienden haber cumplido horarios y normativa.",
+        "El comunicado añade que la denegación alcanza también a la Asociación Taurina Bendita Afición, que quería organizar una fiesta el 24 de diciembre para recaudar fondos destinados a los festejos taurinos. Los quintos relatan que fueron con miembros de la asociación a pedir explicaciones a representantes municipales, en un encuentro que describen como respetuoso, y aseguran que allí se planteó la posibilidad de denunciarles si celebraban el evento. También dicen haber intentado entenderse con una de las personas firmantes del escrito, sin acuerdo.",
+        "En su mensaje piden disculpas a los vecinos, agradecen el apoyo del DJ contratado —al que prometen volver a traer— y lamentan la escasa programación navideña del municipio frente a otros pueblos de la zona. Todo esto es el relato de los quintos; Leonsur Digital, que lo publicó primero, no recoge por el momento la versión del Ayuntamiento ni la de los establecimientos que firmaron la queja."
+      ]
+    }
+  },
+  {
     "municipality_slug": "sahagun",
     "municipality_name": "Sahagún",
     "title": "Fin de semana de actividades navideñas en Sahagún",
