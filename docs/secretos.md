@@ -19,7 +19,9 @@ en todos los sitios de la columna "Dónde se configura".
 | `DATABASE_URL` | Cadena de conexión a la base de datos (lleva credenciales) | `.env` local |
 | `AEMET_API_KEY` | Datos de AEMET | `.env` local |
 | `TELEGRAM_BOT_TOKEN` | Bot de Telegram (fotos, esquelas, chivatazos) | Railway · `.env` |
-| `MAILERLITE_API_KEY` | Alta en la newsletter | Vercel · `.env` — **anota de qué cuenta de MailerLite es** |
+| `MAILERLITE_API_KEY` | Alta en la newsletter y cifras del panel interno | Vercel · `.env` — **anota de qué cuenta de MailerLite es** |
+| `ADMIN_PASSWORD` | Contraseña del panel interno `/admin` (CRM, ver `docs/crm.md`). Mín. 12 caracteres | Vercel — **pendiente de configurar** |
+| `ADMIN_SESSION_SECRET` | Firma de la sesión del panel interno. Cadena aleatoria de 32+ caracteres | Vercel — **pendiente de configurar** |
 | `META_IG_ACCESS_TOKEN` | Publicador de Instagram (ver `docs/instagram.md`) | GitHub Actions — **sin configurar aún** |
 | `META_FB_ACCESS_TOKEN` | Publicador de Facebook (ver `docs/facebook.md`) | GitHub Actions — **sin configurar aún**. Mismo Usuario del Sistema de Meta que el de arriba, con permiso `pages_manage_posts` añadido |
 

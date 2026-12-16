@@ -1,0 +1,457 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Panel interno — El Terracampino</title>
+<!-- Panel privado (CRM). Sin datos en este fichero: todo llega de /api/admin
+     tras iniciar sesión. Ver docs/crm.md. -->
+<style>
+  :root {
+    --azul: #1F3F5C; --tinta: #131313; --sec: rgba(19,19,19,.72); --ter: rgba(19,19,19,.55);
+    --linea: rgba(19,19,19,.16); --velo: #f6f4ef; --rojo: #A93A32; --verde: #2f6b3a; --ocre: #9a6a12;
+    --radio: 6px;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; font: 15px/1.45 "Atkinson Hyperlegible", system-ui, -apple-system, "Segoe UI", sans-serif; color: var(--tinta); background: var(--velo); }
+  h1, h2, h3 { font-family: "PT Serif", Georgia, serif; margin: 0 0 .5em; }
+  button, input, select, textarea { font: inherit; }
+  button { cursor: pointer; border: 1px solid var(--azul); background: var(--azul); color: #fff; padding: 7px 14px; border-radius: var(--radio); }
+  button.sec { background: #fff; color: var(--azul); }
+  button.peligro { background: #fff; color: var(--rojo); border-color: var(--rojo); }
+  button.mini { padding: 3px 9px; font-size: .85rem; }
+  button:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible, a:focus-visible { outline: 2px solid var(--azul); outline-offset: 2px; }
+  input, select, textarea { width: 100%; padding: 7px 9px; border: 1px solid var(--linea); border-radius: 4px; background: #fff; }
+  textarea { min-height: 70px; resize: vertical; }
+  label { display: block; font-size: .8rem; color: var(--sec); }
+  label > input, label > select, label > textarea { margin-top: 3px; color: var(--tinta); }
+  .oculto { display: none !important; }
+
+  #login { max-width: 360px; margin: 12vh auto; background: #fff; padding: 28px; border-radius: var(--radio); border: 1px solid var(--linea); }
+  #login form { display: grid; gap: 12px; }
+  .error { color: var(--rojo); font-size: .9rem; min-height: 1.2em; margin: 0; }
+
+  header { background: #fff; border-bottom: 1px solid var(--linea); position: sticky; top: 0; z-index: 5; }
+  .barra { max-width: 1200px; margin: 0 auto; padding: 10px 16px; display: flex; gap: 14px; align-items: center; flex-wrap: wrap; }
+  .barra strong { font-family: "PT Serif", Georgia, serif; font-size: 1.1rem; margin-right: auto; }
+  nav[role=tablist] { display: flex; gap: 4px; }
+  nav[role=tablist] button { background: transparent; color: var(--tinta); border-color: transparent; }
+  nav[role=tablist] button[aria-selected=true] { background: var(--velo); border-color: var(--linea); font-weight: 700; }
+  main { max-width: 1200px; margin: 0 auto; padding: 18px 16px 60px; }
+
+  .kpis { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 12px; margin-bottom: 18px; }
+  .kpi { background: #fff; border: 1px solid var(--linea); border-radius: var(--radio); padding: 12px 14px; }
+  .kpi span { display: block; font-size: .78rem; color: var(--sec); text-transform: uppercase; letter-spacing: .04em; }
+  .kpi b { display: block; font-size: 1.5rem; font-variant-numeric: tabular-nums; margin-top: 2px; }
+  .kpi small { color: var(--ter); }
+  .columnas { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 14px; }
+  .caja { background: #fff; border: 1px solid var(--linea); border-radius: var(--radio); padding: 14px 16px; }
+  .caja h2 { font-size: 1.05rem; }
+  .caja ul { list-style: none; margin: 0; padding: 0; }
+  .caja li { padding: 7px 0; border-top: 1px solid var(--linea); display: flex; gap: 10px; justify-content: space-between; }
+  .caja li:first-child { border-top: 0; }
+  .vacio { color: var(--ter); font-style: italic; }
+  .tarde { color: var(--rojo); font-weight: 700; }
+
+  .herramientas { display: flex; gap: 10px; flex-wrap: wrap; align-items: end; margin-bottom: 12px; }
+  .herramientas label { min-width: 180px; }
+  .herramientas .empuja { margin-left: auto; display: flex; gap: 8px; }
+  .tabla-env { overflow-x: auto; background: #fff; border: 1px solid var(--linea); border-radius: var(--radio); }
+  table { width: 100%; border-collapse: collapse; }
+  th, td { text-align: left; padding: 9px 12px; border-bottom: 1px solid var(--linea); white-space: nowrap; }
+  th { font-size: .78rem; text-transform: uppercase; letter-spacing: .04em; color: var(--sec); background: var(--velo); }
+  td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
+  tbody tr { cursor: pointer; }
+  tbody tr:hover { background: var(--velo); }
+  .chip { display: inline-block; padding: 1px 8px; border-radius: 99px; font-size: .78rem; border: 1px solid var(--linea); background: #fff; }
+  .chip.cliente, .chip.activo, .chip.cobrado { border-color: var(--verde); color: var(--verde); }
+  .chip.propuesta, .chip.pendiente, .chip.pendiente_pago { border-color: var(--ocre); color: var(--ocre); }
+  .chip.perdido, .chip.impagado, .chip.cancelado { border-color: var(--rojo); color: var(--rojo); }
+  .nota { color: var(--sec); font-size: .88rem; margin: 0 0 12px; }
+
+  dialog { width: min(860px, 96vw); max-height: 92vh; border: 1px solid var(--linea); border-radius: var(--radio); padding: 0; }
+  dialog::backdrop { background: rgba(19,19,19,.45); }
+  .dlg-cab { position: sticky; top: 0; background: #fff; border-bottom: 1px solid var(--linea); padding: 12px 18px; display: flex; gap: 8px; align-items: center; z-index: 2; }
+  .dlg-cab h2 { margin: 0 auto 0 0; font-size: 1.15rem; }
+  .dlg-cuerpo { padding: 16px 18px 24px; }
+  .rejilla { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 10px 12px; }
+  .ancho { grid-column: 1 / -1; }
+  fieldset { border: 1px solid var(--linea); border-radius: var(--radio); margin: 14px 0 0; padding: 12px; }
+  legend { font-weight: 700; padding: 0 6px; }
+  .sub { background: var(--velo); border-radius: 4px; padding: 10px; margin-top: 10px; }
+  .fila-cobro { display: grid; grid-template-columns: 2fr 1fr 1fr 1fr 1fr 1fr auto; gap: 6px; align-items: end; margin-top: 6px; }
+  .actividad li { display: block; }
+  .actividad small { color: var(--ter); }
+  @media (max-width: 640px) {
+    .fila-cobro { grid-template-columns: 1fr 1fr; }
+    .dlg-cab { flex-wrap: wrap; }
+    .dlg-cab h2 { flex: 1 0 100%; }
+  }
+</style>
+</head>
+<body>
+
+<section id="login" class="oculto" aria-labelledby="t-login">
+  <h1 id="t-login">Panel interno</h1>
+  <p class="nota">El Terracampino · acceso solo para administración.</p>
+  <form id="f-login">
+    <label>Contraseña<input type="password" name="password" autocomplete="current-password" required></label>
+    <button type="submit">Entrar</button>
+    <p class="error" id="e-login" role="alert"></p>
+  </form>
+</section>
+
+<div id="app" class="oculto">
+  <header><div class="barra">
+    <strong>El Terracampino · Panel</strong>
+    <nav role="tablist" aria-label="Secciones">
+      <button role="tab" data-tab="resumen" aria-selected="true">Resumen</button>
+      <button role="tab" data-tab="empresas" aria-selected="false">Empresas</button>
+      <button role="tab" data-tab="suscriptores" aria-selected="false">Particulares</button>
+    </nav>
+    <button class="sec mini" id="b-salir">Salir</button>
+  </div></header>
+  <main>
+    <p class="error" id="e-app" role="alert"></p>
+    <section data-panel="resumen"></section>
+    <section data-panel="empresas" class="oculto"></section>
+    <section data-panel="suscriptores" class="oculto"></section>
+  </main>
+</div>
+
+<dialog id="dlg" aria-labelledby="dlg-t"></dialog>
+
+<script>
+(function () {
+  "use strict";
+  // ---------- constantes (deben coincidir con web/api/admin.js) ----------
+  var ETAPAS = ["prospecto", "contactado", "propuesta", "cliente", "pausado", "perdido"];
+  var PRODUCTOS = { patrocinio_pueblo: "Patrocinio de pueblo", patrocinio_seccion: "Patrocinio de sección", banner_newsletter: "Banner en newsletter", anuncio_web: "Anuncio en la web", otro: "Otro" };
+  var PERIODOS = ["mensual", "trimestral", "anual", "puntual"];
+  var EST_CONTRATO = ["borrador", "activo", "vencido", "cancelado"];
+  var EST_COBRO = ["pendiente", "cobrado", "impagado"];
+  var TIPOS_ACT = ["llamada", "visita", "email", "whatsapp", "nota"];
+  var EST_SUSC = ["activo", "pendiente_pago", "impagado", "cancelado"];
+
+  var datos = { empresas: [], suscriptores: [], newsletter: null, hoy: new Date().toISOString().slice(0, 10) };
+  var filtro = { empresas: { q: "", etapa: "" }, suscriptores: { q: "", estado: "" } };
+  var editor = null; // { col, borrador }
+
+  // ---------- utilidades ----------
+  function esc(s) { return String(s == null ? "" : s).replace(/[&<>"']/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]; }); }
+  function $(sel, el) { return (el || document).querySelector(sel); }
+  function eur(n) { return (Number(n) || 0).toLocaleString("es-ES", { style: "currency", currency: "EUR", maximumFractionDigits: 0 }); }
+  function eur2(n) { return (Number(n) || 0).toLocaleString("es-ES", { style: "currency", currency: "EUR" }); }
+  function fmtFecha(f) { if (!f) return ""; var p = f.split("-"); return p[2] + "/" + p[1] + "/" + p[0]; }
+  function sumaDias(f, d) { var x = new Date(f + "T12:00:00"); x.setDate(x.getDate() + d); return x.toISOString().slice(0, 10); }
+  function bonito(s) { return String(s || "").replace(/_/g, " "); }
+  function mensual(importe, per) { var n = Number(importe) || 0; return per === "mensual" ? n : per === "trimestral" ? n / 3 : per === "anual" ? n / 12 : 0; }
+  function contratoVivo(k) { var h = datos.hoy; return k.estado === "activo" && (!k.desde || k.desde <= h) && (!k.hasta || k.hasta >= h); }
+  function mrrEmpresa(e) { return (e.contratos || []).filter(contratoVivo).reduce(function (s, k) { return s + mensual(k.importe, k.periodicidad); }, 0); }
+  function pendienteDe(cobros) { return (cobros || []).filter(function (c) { return c.estado !== "cobrado"; }).reduce(function (s, c) { return s + (Number(c.importe) || 0); }, 0); }
+  function clon(o) { return JSON.parse(JSON.stringify(o)); }
+  function get(o, ruta) { return ruta.split(".").reduce(function (a, k) { return a == null ? a : a[k]; }, o); }
+  function set(o, ruta, v) { var ks = ruta.split("."), u = ks.pop(); var a = ks.reduce(function (a, k) { return a[k]; }, o); a[u] = v; }
+
+  function api(accion, extra) {
+    var cuerpo = Object.assign({ accion: accion }, extra || {});
+    return fetch("/api/admin", {
+      method: "POST", credentials: "same-origin",
+      headers: { "Content-Type": "application/json", "x-tc-admin": "1" },
+      body: JSON.stringify(cuerpo)
+    }).then(function (r) {
+      return r.json().catch(function () { return {}; }).then(function (j) {
+        if (r.status === 401 && accion !== "login") { mostrarLogin(j.error); throw new Error(j.error || "Sesión caducada"); }
+        if (!r.ok) throw new Error(j.error || ("Error " + r.status));
+        return j;
+      });
+    });
+  }
+
+  // ---------- login ----------
+  function mostrarLogin(msg) {
+    $("#app").classList.add("oculto"); $("#login").classList.remove("oculto");
+    $("#e-login").textContent = msg || "";
+    $("#f-login [name=password]").focus();
+  }
+  $("#f-login").addEventListener("submit", function (ev) {
+    ev.preventDefault();
+    var pw = this.password.value;
+    $("#e-login").textContent = "Comprobando…";
+    api("login", { password: pw }).then(function () { $("#f-login").reset(); $("#e-login").textContent = ""; cargar(); })
+      .catch(function (e) { $("#e-login").textContent = e.message; });
+  });
+  $("#b-salir").addEventListener("click", function () { api("logout").finally(function () { mostrarLogin(""); }); });
+
+  function cargar() {
+    $("#e-app").textContent = "";
+    return api("estado").then(function (j) {
+      datos = j;
+      $("#login").classList.add("oculto"); $("#app").classList.remove("oculto");
+      pintar();
+    }).catch(function (e) { if (!$("#app").classList.contains("oculto")) $("#e-app").textContent = e.message; });
+  }
+
+  // ---------- pestañas ----------
+  document.querySelectorAll("[role=tab]").forEach(function (b) {
+    b.addEventListener("click", function () {
+      document.querySelectorAll("[role=tab]").forEach(function (x) { x.setAttribute("aria-selected", x === b ? "true" : "false"); });
+      document.querySelectorAll("[data-panel]").forEach(function (p) { p.classList.toggle("oculto", p.dataset.panel !== b.dataset.tab); });
+    });
+  });
+
+  function pintar() { pintarResumen(); pintarEmpresas(); pintarSuscriptores(); }
+
+  // ---------- resumen ----------
+  function pintarResumen() {
+    var h = datos.hoy, en7 = sumaDias(h, 7), en30 = sumaDias(h, 30);
+    var emp = datos.empresas, sus = datos.suscriptores;
+    var mrrE = emp.reduce(function (s, e) { return s + mrrEmpresa(e); }, 0);
+    var activosS = sus.filter(function (s) { return s.estado === "activo"; });
+    var mrrS = activosS.reduce(function (s, x) { return s + mensual(x.importe, x.periodicidad); }, 0);
+    var pend = emp.reduce(function (s, e) { return s + (e.contratos || []).reduce(function (t, k) { return t + pendienteDe(k.cobros); }, 0); }, 0)
+             + sus.reduce(function (s, x) { return s + pendienteDe(x.cobros); }, 0);
+    var clientes = emp.filter(function (e) { return (e.contratos || []).some(contratoVivo); }).length;
+    var abiertos = emp.filter(function (e) { return ["prospecto", "contactado", "propuesta"].indexOf(e.etapa) >= 0; }).length;
+
+    var pasos = emp.filter(function (e) { return e.proximo_fecha && e.proximo_fecha <= en7 && e.etapa !== "perdido"; })
+      .sort(function (a, b) { return a.proximo_fecha < b.proximo_fecha ? -1 : 1; });
+    var vencen = [];
+    emp.forEach(function (e) { (e.contratos || []).forEach(function (k) { if (contratoVivo(k) && k.hasta && k.hasta <= en30) vencen.push({ e: e, k: k }); }); });
+    vencen.sort(function (a, b) { return a.k.hasta < b.k.hasta ? -1 : 1; });
+
+    var nl = datos.newsletter;
+    var nlTxt = !nl ? '<p class="vacio">MailerLite no está configurado en este entorno.</p>'
+      : nl.error ? '<p class="error">' + esc(nl.error) + '</p>'
+      : '<ul><li><span>Suscriptores activos</span><b>' + esc(nl.activos) + '</b></li>' +
+        '<li><span>Sin confirmar el correo</span><b>' + esc(nl.sin_confirmar) + '</b></li>' +
+        '<li><span>Bajas</span><b>' + esc(nl.bajas) + '</b></li>' +
+        (nl.aperturas ? '<li><span>Tasa de apertura</span><b>' + esc(nl.aperturas) + '</b></li>' : '') + '</ul>';
+
+    var embudo = ETAPAS.map(function (et) {
+      var n = emp.filter(function (e) { return e.etapa === et; }).length;
+      return '<li><span><span class="chip ' + et + '">' + esc(bonito(et)) + '</span></span><b>' + n + '</b></li>';
+    }).join("");
+
+    $("[data-panel=resumen]").innerHTML =
+      '<div class="kpis">' +
+        kpi("Ingresos recurrentes / mes", eur(mrrE + mrrS), "empresas " + eur(mrrE) + " · particulares " + eur(mrrS)) +
+        kpi("Cobros pendientes", eur(pend), "facturado y sin cobrar") +
+        kpi("Clientes con contrato vivo", clientes, abiertos + " oportunidades abiertas") +
+        kpi("Suscriptores de pago", activosS.length, sus.length + " en total") +
+        kpi("Newsletter gratuita", nl && !nl.error && nl.activos != null ? nl.activos : "—", "suscriptores activos") +
+      '</div>' +
+      '<div class="columnas">' +
+        caja("Próximos pasos (7 días)", pasos.length ? '<ul>' + pasos.map(function (e) {
+          var tarde = e.proximo_fecha < h;
+          return '<li><span><a href="#" data-abrir="empresas:' + esc(e.id) + '">' + esc(e.nombre) + '</a> — ' + esc(e.proximo_paso || "sin detallar") + '</span><span class="' + (tarde ? "tarde" : "") + '">' + fmtFecha(e.proximo_fecha) + '</span></li>';
+        }).join("") + '</ul>' : '<p class="vacio">Nada pendiente esta semana.</p>') +
+        caja("Contratos que vencen en 30 días", vencen.length ? '<ul>' + vencen.map(function (v) {
+          return '<li><span><a href="#" data-abrir="empresas:' + esc(v.e.id) + '">' + esc(v.e.nombre) + '</a> · ' + esc(PRODUCTOS[v.k.producto]) + (v.k.ambito ? " (" + esc(v.k.ambito) + ")" : "") + '</span><span>' + fmtFecha(v.k.hasta) + '</span></li>';
+        }).join("") + '</ul>' : '<p class="vacio">Ninguno.</p>') +
+        caja("Embudo de empresas", '<ul>' + embudo + '</ul>') +
+        caja("Newsletter (MailerLite, en vivo)", nlTxt) +
+      '</div>';
+  }
+  function kpi(t, v, s) { return '<div class="kpi"><span>' + esc(t) + '</span><b>' + esc(v) + '</b><small>' + esc(s) + '</small></div>'; }
+  function caja(t, html) { return '<div class="caja"><h2>' + esc(t) + '</h2>' + html + '</div>'; }
+
+  document.addEventListener("click", function (ev) {
+    var a = ev.target.closest("[data-abrir]");
+    if (!a) return;
+    ev.preventDefault();
+    var p = a.getAttribute("data-abrir").split(":");
+    var item = datos[p[0]].filter(function (x) { return x.id === p[1]; })[0];
+    if (item) abrir(p[0], item);
+  });
+
+  // ---------- empresas ----------
+  function pintarEmpresas() {
+    var f = filtro.empresas, q = f.q.toLowerCase();
+    var filas = datos.empresas.filter(function (e) {
+      return (!f.etapa || e.etapa === f.etapa) &&
+        (!q || [e.nombre, e.pueblo, e.sector, e.contacto].join(" ").toLowerCase().indexOf(q) >= 0);
+    }).sort(function (a, b) { return a.nombre.localeCompare(b.nombre, "es"); });
+    var h = datos.hoy;
+    $("[data-panel=empresas]").innerHTML =
+      '<div class="herramientas">' +
+        '<label>Buscar<input type="search" id="q-emp" value="' + esc(f.q) + '" placeholder="nombre, pueblo, sector…"></label>' +
+        '<label>Etapa<select id="et-emp"><option value="">Todas</option>' + ETAPAS.map(function (x) { return '<option' + (x === f.etapa ? " selected" : "") + ' value="' + x + '">' + bonito(x) + '</option>'; }).join("") + '</select></label>' +
+        '<div class="empuja"><button class="sec" id="csv-emp">Exportar CSV</button><button id="nueva-emp">+ Nueva empresa</button></div>' +
+      '</div>' +
+      '<div class="tabla-env"><table><thead><tr><th>Empresa</th><th>Pueblo</th><th>Etapa</th><th>Próximo paso</th><th class="num">€ / mes vivo</th><th class="num">Pendiente</th></tr></thead><tbody>' +
+      (filas.length ? filas.map(function (e) {
+        var pend = (e.contratos || []).reduce(function (t, k) { return t + pendienteDe(k.cobros); }, 0);
+        return '<tr data-abrir="empresas:' + esc(e.id) + '"><td><b>' + esc(e.nombre) + '</b>' + (e.sector ? '<br><small>' + esc(e.sector) + '</small>' : '') + '</td><td>' + esc(e.pueblo) + '</td>' +
+          '<td><span class="chip ' + esc(e.etapa) + '">' + esc(bonito(e.etapa)) + '</span></td>' +
+          '<td>' + (e.proximo_fecha ? '<span class="' + (e.proximo_fecha < h ? "tarde" : "") + '">' + fmtFecha(e.proximo_fecha) + '</span> ' : '') + esc(e.proximo_paso) + '</td>' +
+          '<td class="num">' + eur(mrrEmpresa(e)) + '</td><td class="num">' + (pend ? eur(pend) : "") + '</td></tr>';
+      }).join("") : '<tr><td colspan="6" class="vacio">No hay empresas con ese filtro.</td></tr>') +
+      '</tbody></table></div>';
+    $("#q-emp").addEventListener("input", function () { f.q = this.value; pintarEmpresas(); $("#q-emp").focus(); var v = $("#q-emp").value; $("#q-emp").setSelectionRange(v.length, v.length); });
+    $("#et-emp").addEventListener("change", function () { f.etapa = this.value; pintarEmpresas(); });
+    $("#nueva-emp").addEventListener("click", function () { abrir("empresas", { nombre: "", etapa: "prospecto", contratos: [], actividad: [] }); });
+    $("#csv-emp").addEventListener("click", function () {
+      descargarCSV("empresas.csv", ["Empresa", "Pueblo", "Sector", "Contacto", "Teléfono", "Email", "Web", "Etapa", "Próximo paso", "Fecha", "€/mes vivo"],
+        datos.empresas.map(function (e) { return [e.nombre, e.pueblo, e.sector, e.contacto, e.telefono, e.email, e.web, e.etapa, e.proximo_paso, e.proximo_fecha, mrrEmpresa(e).toFixed(2).replace(".", ",")]; }));
+    });
+  }
+
+  // ---------- particulares ----------
+  function pintarSuscriptores() {
+    var f = filtro.suscriptores, q = f.q.toLowerCase();
+    var filas = datos.suscriptores.filter(function (s) {
+      return (!f.estado || s.estado === f.estado) && (!q || [s.nombre, s.email, s.pueblo, s.plan].join(" ").toLowerCase().indexOf(q) >= 0);
+    }).sort(function (a, b) { return a.nombre.localeCompare(b.nombre, "es"); });
+    $("[data-panel=suscriptores]").innerHTML =
+      '<p class="nota">Suscripciones de pago de lectores. El cobro con tarjeta todavía no está conectado: de momento las altas y los cobros se apuntan a mano. La newsletter gratuita se gestiona en MailerLite (cifras en Resumen).</p>' +
+      '<div class="herramientas">' +
+        '<label>Buscar<input type="search" id="q-sus" value="' + esc(f.q) + '" placeholder="nombre, correo, pueblo…"></label>' +
+        '<label>Estado<select id="es-sus"><option value="">Todos</option>' + EST_SUSC.map(function (x) { return '<option' + (x === f.estado ? " selected" : "") + ' value="' + x + '">' + bonito(x) + '</option>'; }).join("") + '</select></label>' +
+        '<div class="empuja"><button class="sec" id="csv-sus">Exportar CSV</button><button id="nuevo-sus">+ Nuevo suscriptor</button></div>' +
+      '</div>' +
+      '<div class="tabla-env"><table><thead><tr><th>Nombre</th><th>Pueblo</th><th>Plan</th><th>Estado</th><th>Alta</th><th class="num">Cuota</th><th class="num">Pendiente</th></tr></thead><tbody>' +
+      (filas.length ? filas.map(function (s) {
+        var pend = pendienteDe(s.cobros);
+        return '<tr data-abrir="suscriptores:' + esc(s.id) + '"><td><b>' + esc(s.nombre) + '</b>' + (s.email ? '<br><small>' + esc(s.email) + '</small>' : '') + '</td><td>' + esc(s.pueblo) + '</td><td>' + esc(s.plan) + '</td>' +
+          '<td><span class="chip ' + esc(s.estado) + '">' + esc(bonito(s.estado)) + '</span></td><td>' + fmtFecha(s.alta) + '</td>' +
+          '<td class="num">' + (s.importe ? eur2(s.importe) + " / " + esc(s.periodicidad) : "") + '</td><td class="num">' + (pend ? eur(pend) : "") + '</td></tr>';
+      }).join("") : '<tr><td colspan="7" class="vacio">Todavía no hay suscriptores de pago.</td></tr>') +
+      '</tbody></table></div>';
+    $("#q-sus").addEventListener("input", function () { f.q = this.value; pintarSuscriptores(); var i = $("#q-sus"); i.focus(); i.setSelectionRange(i.value.length, i.value.length); });
+    $("#es-sus").addEventListener("change", function () { f.estado = this.value; pintarSuscriptores(); });
+    $("#nuevo-sus").addEventListener("click", function () { abrir("suscriptores", { nombre: "", estado: "activo", periodicidad: "mensual", alta: datos.hoy, cobros: [] }); });
+    $("#csv-sus").addEventListener("click", function () {
+      descargarCSV("suscriptores.csv", ["Nombre", "Email", "Teléfono", "Pueblo", "Plan", "Cuota", "Periodicidad", "Estado", "Alta", "Baja"],
+        datos.suscriptores.map(function (s) { return [s.nombre, s.email, s.telefono, s.pueblo, s.plan, String(s.importe || 0).replace(".", ","), s.periodicidad, s.estado, s.alta, s.baja]; }));
+    });
+  }
+
+  function descargarCSV(nombre, cab, filas) {
+    var c = function (v) { v = String(v == null ? "" : v); return /[";\n]/.test(v) ? '"' + v.replace(/"/g, '""') + '"' : v; };
+    var csv = "﻿" + [cab].concat(filas).map(function (f) { return f.map(c).join(";"); }).join("\r\n");
+    var a = document.createElement("a");
+    a.href = URL.createObjectURL(new Blob([csv], { type: "text/csv;charset=utf-8" }));
+    a.download = nombre; a.click(); setTimeout(function () { URL.revokeObjectURL(a.href); }, 1000);
+  }
+
+  // ---------- editor (diálogo) ----------
+  var dlg = $("#dlg");
+  function abrir(col, item) { editor = { col: col, borrador: clon(item) }; pintarEditor(); if (!dlg.open) dlg.showModal(); }
+
+  function campo(etq, ruta, tipo, opts, clase) {
+    var v = get(editor.borrador, ruta);
+    var attr = ' data-ruta="' + ruta + '"';
+    var ctrl;
+    if (tipo === "select") ctrl = '<select' + attr + '>' + opts.map(function (o) { var val = Array.isArray(o) ? o[0] : o, txt = Array.isArray(o) ? o[1] : bonito(o); return '<option value="' + esc(val) + '"' + (val === v ? " selected" : "") + '>' + esc(txt) + '</option>'; }).join("") + '</select>';
+    else if (tipo === "textarea") ctrl = '<textarea' + attr + '>' + esc(v) + '</textarea>';
+    else ctrl = '<input type="' + (tipo || "text") + '"' + attr + (tipo === "number" ? ' step="0.01" min="0" data-num="1"' : '') + ' value="' + esc(v == null ? "" : v) + '">';
+    return '<label' + (clase ? ' class="' + clase + '"' : '') + '>' + esc(etq) + ctrl + '</label>';
+  }
+
+  function bloqueCobros(base, cobros) {
+    var pre = base ? base + "." : "";
+    return '<div class="sub"><b>Cobros</b>' + (cobros || []).map(function (c, j) {
+      var r = pre + "cobros." + j + ".";
+      return '<div class="fila-cobro">' + campo("Concepto", r + "concepto") + campo("Importe €", r + "importe", "number") +
+        campo("Emitido", r + "emitido", "date") + campo("Cobrado", r + "cobrado", "date") + campo("Estado", r + "estado", "select", EST_COBRO) +
+        campo("Nº factura", r + "factura") + '<button type="button" class="peligro mini" data-quitar="' + pre + 'cobros.' + j + '" aria-label="Quitar cobro">×</button></div>';
+    }).join("") + '<p><button type="button" class="sec mini" data-anadir="' + pre + 'cobros">+ cobro</button></p></div>';
+  }
+
+  function pintarEditor() {
+    var b = editor.borrador, esEmp = editor.col === "empresas";
+    var html = '<div class="dlg-cab"><h2 id="dlg-t">' + esc(b.nombre || (esEmp ? "Nueva empresa" : "Nuevo suscriptor")) + '</h2>' +
+      (b.id ? '<button type="button" class="peligro" id="d-borrar">Borrar</button>' : '') +
+      '<button type="button" class="sec" id="d-cerrar">Cerrar</button><button type="button" id="d-guardar">Guardar</button></div>' +
+      '<div class="dlg-cuerpo"><p class="error" id="e-dlg" role="alert"></p>';
+    if (esEmp) {
+      html += '<div class="rejilla">' + campo("Nombre *", "nombre") + campo("Pueblo", "pueblo") + campo("Sector", "sector") +
+        campo("Etapa", "etapa", "select", ETAPAS) + campo("Persona de contacto", "contacto") + campo("Teléfono", "telefono", "tel") +
+        campo("Email", "email", "email") + campo("Web", "web", "url") + campo("Origen (cómo llegó)", "origen") +
+        campo("Próximo paso", "proximo_paso") + campo("Fecha del próximo paso", "proximo_fecha", "date") +
+        campo("Slug en anunciantes.json", "slug_anunciante") + campo("Notas", "notas", "textarea", null, "ancho") + '</div>';
+      html += '<fieldset><legend>Contratos</legend>' + (b.contratos || []).map(function (k, i) {
+        var r = "contratos." + i + ".";
+        return '<div class="sub"><div class="rejilla">' + campo("Producto", r + "producto", "select", Object.keys(PRODUCTOS).map(function (p) { return [p, PRODUCTOS[p]]; })) +
+          campo("Ámbito (pueblo / sección)", r + "ambito") + campo("Importe € (sin IVA)", r + "importe", "number") +
+          campo("Periodicidad", r + "periodicidad", "select", PERIODOS) + campo("Desde", r + "desde", "date") + campo("Hasta", r + "hasta", "date") +
+          campo("Estado", r + "estado", "select", EST_CONTRATO) + campo("Notas", r + "notas") + '</div>' +
+          bloqueCobros("contratos." + i, k.cobros) +
+          '<p><button type="button" class="peligro mini" data-quitar="contratos.' + i + '">Quitar contrato</button></p></div>';
+      }).join("") + '<p><button type="button" class="sec mini" data-anadir="contratos">+ contrato</button></p></fieldset>';
+      html += '<fieldset><legend>Historial de contactos</legend><div class="rejilla">' +
+        '<label>Fecha<input type="date" id="act-fecha" value="' + datos.hoy + '"></label>' +
+        '<label>Tipo<select id="act-tipo">' + TIPOS_ACT.map(function (t) { return '<option>' + t + '</option>'; }).join("") + '</select></label>' +
+        '<label class="ancho">Qué pasó<textarea id="act-texto" placeholder="Llamada: le interesa el patrocinio del tiempo de su pueblo, quiere precio por escrito…"></textarea></label></div>' +
+        '<p><button type="button" class="sec mini" id="act-anadir">Apuntar</button></p><ul class="actividad">' +
+        (b.actividad || []).slice().sort(function (x, y) { return x.fecha < y.fecha ? 1 : -1; }).map(function (a) {
+          return '<li><small>' + fmtFecha(a.fecha) + ' · ' + esc(a.tipo) + '</small><br>' + esc(a.texto) + '</li>';
+        }).join("") + '</ul></fieldset>';
+    } else {
+      html += '<div class="rejilla">' + campo("Nombre *", "nombre") + campo("Email", "email", "email") + campo("Teléfono", "telefono", "tel") +
+        campo("Pueblo", "pueblo") + campo("Plan", "plan") + campo("Cuota € (IVA incl.)", "importe", "number") +
+        campo("Periodicidad", "periodicidad", "select", PERIODOS) + campo("Estado", "estado", "select", EST_SUSC) +
+        campo("Alta", "alta", "date") + campo("Baja", "baja", "date") + campo("Origen", "origen") +
+        campo("Notas", "notas", "textarea", null, "ancho") + '</div>' +
+        '<fieldset><legend>Pagos</legend>' + bloqueCobros("", b.cobros) + '</fieldset>';
+    }
+    dlg.innerHTML = html + '</div>';
+
+    dlg.querySelectorAll("[data-ruta]").forEach(function (el) {
+      el.addEventListener(el.tagName === "SELECT" ? "change" : "input", function () {
+        set(editor.borrador, el.dataset.ruta, el.dataset.num ? (el.value === "" ? 0 : Number(el.value)) : el.value);
+        if (el.dataset.ruta === "nombre") $("#dlg-t").textContent = el.value || "Sin nombre";
+      });
+    });
+    dlg.querySelectorAll("[data-anadir]").forEach(function (bt) {
+      bt.addEventListener("click", function () {
+        var ruta = bt.dataset.anadir, arr = get(editor.borrador, ruta);
+        if (!arr) { set(editor.borrador, ruta, []); arr = get(editor.borrador, ruta); }
+        arr.push(/cobros$/.test(ruta) ? { concepto: "", importe: 0, emitido: datos.hoy, estado: "pendiente" }
+          : { producto: "patrocinio_pueblo", importe: 0, periodicidad: "mensual", desde: datos.hoy, estado: "borrador", cobros: [] });
+        pintarEditor();
+      });
+    });
+    dlg.querySelectorAll("[data-quitar]").forEach(function (bt) {
+      bt.addEventListener("click", function () {
+        var ks = bt.dataset.quitar.split("."), i = Number(ks.pop());
+        get(editor.borrador, ks.join(".")).splice(i, 1);
+        pintarEditor();
+      });
+    });
+    var actB = $("#act-anadir", dlg);
+    if (actB) actB.addEventListener("click", function () {
+      var t = $("#act-texto", dlg).value.trim();
+      if (!t) return;
+      (editor.borrador.actividad = editor.borrador.actividad || []).push({ fecha: $("#act-fecha", dlg).value || datos.hoy, tipo: $("#act-tipo", dlg).value, texto: t });
+      pintarEditor();
+    });
+    $("#d-cerrar", dlg).addEventListener("click", function () { dlg.close(); });
+    $("#d-guardar", dlg).addEventListener("click", guardar);
+    var bb = $("#d-borrar", dlg);
+    if (bb) bb.addEventListener("click", function () {
+      if (!confirm("¿Borrar «" + (editor.borrador.nombre || "") + "» y todo su historial? No se puede deshacer.")) return;
+      api("borrar", { coleccion: editor.col, id: editor.borrador.id }).then(function () { dlg.close(); return cargar(); })
+        .catch(function (e) { $("#e-dlg").textContent = e.message; });
+    });
+  }
+
+  function guardar() {
+    var bt = $("#d-guardar", dlg);
+    if (!String(editor.borrador.nombre || "").trim()) { $("#e-dlg").textContent = "Pon al menos el nombre."; return; }
+    bt.disabled = true; bt.textContent = "Guardando…";
+    api("guardar", { coleccion: editor.col, item: editor.borrador }).then(function (j) {
+      var lista = datos[editor.col], i = lista.findIndex(function (x) { return x.id === j.item.id; });
+      if (i >= 0) lista[i] = j.item; else lista.push(j.item);
+      editor.borrador = clon(j.item);
+      dlg.close(); pintar();
+    }).catch(function (e) { $("#e-dlg").textContent = e.message; bt.disabled = false; bt.textContent = "Guardar"; });
+  }
+
+  cargar();
+})();
+</script>
+</body>
+</html>

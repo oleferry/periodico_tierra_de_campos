@@ -6,6 +6,13 @@
       "runtimeExecutable": "node",
       "runtimeArgs": ["scripts/serve.mjs", "4321"],
       "port": 4321
+    },
+    {
+      "name": "panel",
+      "runtimeExecutable": "node",
+      "runtimeArgs": ["scripts/panel_local.mjs", "4390"],
+      "port": 4390,
+      "autoPort": false
     }
   ]
 }

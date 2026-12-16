@@ -2036,7 +2036,8 @@ def render_sitemap(paginas: list[tuple[str, str]]) -> str:
 
 
 def render_robots_txt() -> str:
-    return f"User-agent: *\nAllow: /\n\nSitemap: {SITIO_BASE}/sitemap.xml\n"
+    # /admin es el panel interno (CRM) y /api las funciones: nada que indexar.
+    return f"User-agent: *\nAllow: /\nDisallow: /admin\nDisallow: /api/\n\nSitemap: {SITIO_BASE}/sitemap.xml\n"
 
 
 GUIA_HUERTA_MESES = [
