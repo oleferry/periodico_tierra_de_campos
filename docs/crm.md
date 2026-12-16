@@ -82,7 +82,18 @@ online hace falta, por este orden:
 
 ## Subvención
 
-La factura de este desarrollo **no entra en la ayuda de autoempleo 2026**: sus
-bases no admiten gastos posteriores a la fecha de solicitud (14/08/2026). El
-Kit Digital, que sí cubría CRM, está cerrado sin fecha de reapertura. Queda
-pendiente identificar la convocatoria a la que se presentará.
+- **Autoempleo 2026: no.** Sus bases no admiten gastos posteriores a la fecha
+  de solicitud (14/08/2026). El Kit Digital está cerrado.
+- **Candidata: digitalización básica de microempresas (ICECYL)**, bases Orden
+  EYH/575/2026 (BOCyL 22/06/2026), convocatoria BOCyL 28/10/2026, BDNS 937837.
+  Admite autónomos y "software, incluyendo SaaS" de gestión interna (un CRM
+  encaja). Condiciones que mandan:
+  - gasto **facturado y pagado entre el 1/1 y el 31/12/2026**; la solicitud,
+    después del pago y hasta el 15/02/2027, por orden de llegada;
+  - mínimo 1.500 € de base imponible; ayuda fija de 1.200 / 1.500 / 1.800 €
+    según tramo (< 2.000, < 2.500, ≥ 2.500 €);
+  - **no se subvenciona lo contratado con entidades vinculadas** al
+    beneficiario (art. 68.2 RD 887/2006);
+  - hay CNAE excluidos (62.00, 63.10, 63.90…), mirar con la gestoría si
+    alguna actividad dada de alta se asimila;
+  - mantener la inversión 3 años; incompatible con otra ayuda para lo mismo.
