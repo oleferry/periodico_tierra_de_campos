@@ -1,5 +1,61 @@
 [
   {
+    "municipality_slug": "almanza",
+    "municipality_name": "Almanza",
+    "title": "Las familias de Almanza se suben al escenario para representar su propio Belén viviente",
+    "source_type": "radar_local",
+    "url_original": "https://sahagundigital.com/art/17957/las-familias-de-almanza-se-suben-al-escenario-para-representar-su-propio-belen-viviente",
+    "published_at": "2026-12-17",
+    "detected_at": "2026-12-17T12:53:28.086490+00:00",
+    "hash": "656c142463c2391c15cda425173923fee94dab7baf4846bb70e4cdbf45e0d11d",
+    "confidence": "medium",
+    "requires_review": false,
+    "estado": "publicado",
+    "metadata": {
+      "fuente": "Sahagún Digital",
+      "fuente_slug": "sahagundigital",
+      "scraper": "SCR-016"
+    },
+    "redaccion": {
+      "titular": "Almanza monta su Belén viviente con vecinos del pueblo este sábado",
+      "entradilla": "La Casa de la Cultura acoge el sábado 19 de diciembre, a las 18:00, una representación del Nacimiento interpretada por familias de la localidad. El público puede acudir disfrazado y sumarse a la escena.",
+      "cuerpo": [
+        "Aquí no hay castings ni compañías de fuera. Quienes se suben al escenario son los de siempre: familias de los niños y niñas del colegio y gente vinculada a la parroquia, que llevan días ensayando para sacar adelante el Belén viviente de Almanza. Lo cuenta Sahagún Digital, que ha adelantado los detalles de la cita.",
+        "La obra se titula 'De luces y sombras' y parte de una readaptación de las visiones de la beata Ana Catalina Emmerick. En la organización participa también la Comisión Administradora de Bienes de Almanza.",
+        "Es de esas cosas que en los pueblos salen entre todos: unos preparan, otros actúan y el resto se acerca a pasar la tarde. De hecho, quien quiera puede ir disfrazado de alguno de los personajes del Belén y meterse en la representación.",
+        "La cita es el sábado 19 de diciembre, a las seis de la tarde, en la Casa de la Cultura de Almanza."
+      ]
+    }
+  },
+  {
+    "municipality_slug": "el-burgo-ranero",
+    "municipality_name": "El Burgo Ranero",
+    "title": "El CRA El Burgo Ranero despide el trimestre haciendo comunidad",
+    "source_type": "radar_local",
+    "url_original": "https://sahagundigital.com/art/17956/el-cra-el-burgo-ranero-despide-el-trimestre-haciendo-comunidad",
+    "published_at": "2026-12-17",
+    "detected_at": "2026-12-17T12:53:13.149629+00:00",
+    "hash": "76951c73dbb0a8513766cba5b8629baab0c3d0ca7a43aaf06503a493280aac03",
+    "confidence": "medium",
+    "requires_review": false,
+    "estado": "publicado",
+    "metadata": {
+      "fuente": "Sahagún Digital",
+      "fuente_slug": "sahagundigital",
+      "scraper": "SCR-016"
+    },
+    "redaccion": {
+      "titular": "El CRA de El Burgo Ranero despide el trimestre con su Convivencia de Navidad el día 22",
+      "entradilla": "La cita será el martes 22 de diciembre, de 10:30 a 12:45 horas, en la sala de la Junta Vecinal, con canciones, cuentacuentos, magia, premios y chocolate para alumnos, maestros y familias.",
+      "cuerpo": [
+        "El Colegio Rural Agrupado de El Burgo Ranero cierra el trimestre como manda la tradición: juntando a escolares, profesorado y familias en la sala de la Junta Vecinal para su Convivencia de Navidad. Será el martes 22 de diciembre por la mañana, según informa Sahagún Digital.",
+        "El programa arranca a las 10:30 horas con una canción que interpretan juntos alumnado y maestros, 'Mamma mia, ¡es Navidad!'. A las 11:00 llega el turno del cuentacuentos 'Angie vive la magia' y, media hora más tarde, el espectáculo 'Dulce Navidad', a cargo del ilusionista Alfonso.",
+        "A las 12:30 horas se entregan los premios del concurso de postales navideñas. La AMPA también participa en la jornada con un detalle personalizado para cada estudiante.",
+        "El punto final, a las 12:45, será el chocolate, el momento de quedarse un rato más antes de que empiecen las vacaciones de invierno."
+      ]
+    }
+  },
+  {
     "municipality_slug": "villazanzo-de-valderaduey",
     "municipality_name": "Villazanzo de Valderaduey",
     "title": "Villazanzo de Valderaduey ofrece 500 euros por nacimiento o adopción para ayudar a fijar familias en el municipio",
