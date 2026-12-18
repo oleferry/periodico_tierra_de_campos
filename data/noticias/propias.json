@@ -1,5 +1,61 @@
 [
   {
+    "municipality_slug": "ampudia",
+    "municipality_name": "Ampudia",
+    "title": "Castora Herz funde el paloteo de Ampudia con reguetón y ritmos electrónicos",
+    "source_type": "radar_local",
+    "url_original": "https://www.elnortedecastilla.es/palencia/castora-herz-funde-paloteo-ampudia-regueton-ritmos-20261218074432-nt.html",
+    "published_at": "2026-12-18",
+    "detected_at": "2026-12-18T12:33:19.092649+00:00",
+    "hash": "414f9f3fe896c3ef43e92fab37856d49ea3710d9493f5a34eee447cfe8e1957c",
+    "confidence": "medium",
+    "requires_review": false,
+    "estado": "publicado",
+    "metadata": {
+      "fuente": "El Norte de Castilla",
+      "fuente_slug": "elnortedecastilla-palencia",
+      "scraper": "SCR-016"
+    },
+    "redaccion": {
+      "titular": "Ampudia presenta 'Ampudian Beats', el EP que lleva el paloteo a la pista de baile",
+      "entradilla": "La oficina de turismo acoge este viernes, a las 19:30, la presentación del nuevo trabajo de Castora Herz, que remezcla dos piezas del Grupo de Paloteo y Danza Villa de Ampudia con reguetón y electrónica. También se verá el videoclip.",
+      "cuerpo": [
+        "La cita es este viernes a las siete y media de la tarde en la oficina de turismo, según informa El Norte de Castilla. Allí se dará a conocer 'Ampudian Beats', un EP con dos canciones del repertorio del Grupo de Paloteo y Danza Villa de Ampudia pasadas por el filtro del dj y productor palentino Castora Herz (Villamediana, 1978), que lleva viviendo en el pueblo desde 2020. Reguetón, tech-house y drum and bass conviviendo con las dulzainas y los golpes de palo. En el mismo acto se proyectará el videoclip de estas jotas actualizadas, firmado por el realizador palentino Cucho Ramírez.",
+        "El disco se grabó entre los estudios Eldana, en Dueñas, y Samain, en Ampudia. De la mezcla se encargó Sergio García Pérez y del máster Tom Woodhead, mientras que la portada la ha diseñado la palentina Noelia Maeso. La edición corre a cargo de Samain Music, el sello que el propio Castora Herz fundó en 2019, cuando vivía en Berlín.",
+        "El trabajo da continuidad a un proyecto que el músico cerró con el Ayuntamiento de Ampudia y con el grupo de danzantes, y que empezó con 'Golpes de tradición': 21 piezas que recogían el repertorio que interpreta hoy la agrupación, incluidas las coplas que usan para ensayar cuando no hay dulzaineros, de un patrimonio que se transmite de generación en generación desde 1613.",
+        "El productor insiste en que las nuevas versiones se pueden bailar igual que las de siempre, porque se ha respetado la estructura y el ritmo original, lo que permitiría llevarlas también al directo. \"El patrimonio musical tradicional da mucho de sí porque su riqueza reside en que son ritmos variados y melodías extraordinarias\", señala en declaraciones recogidas por El Norte de Castilla. Con este lanzamiento cierra un año en el que publicó su primer LP, 'Cien años de Castora', presentado el 10 de abril como homenaje a su abuela, que en 2025 habría cumplido cien años."
+      ]
+    }
+  },
+  {
+    "municipality_slug": "el-burgo-ranero",
+    "municipality_name": "El Burgo Ranero",
+    "title": "Ruta navideña por el municipio de El Burgo Ranero",
+    "source_type": "radar_local",
+    "url_original": "https://sahagundigital.com/art/17968/ruta-navidena-por-el-municipio-de-el-burgo-ranero",
+    "published_at": "2026-12-18",
+    "detected_at": "2026-12-18T12:32:50.774010+00:00",
+    "hash": "f75a392e1dee7629e54d6ab9d4965da9af5ef216e49b1c7b1a32423b176d3e7b",
+    "confidence": "medium",
+    "requires_review": false,
+    "estado": "publicado",
+    "metadata": {
+      "fuente": "Sahagún Digital",
+      "fuente_slug": "sahagundigital",
+      "scraper": "SCR-016"
+    },
+    "redaccion": {
+      "titular": "El Burgo Ranero organiza este sábado una excursión gratuita por el patrimonio del municipio",
+      "entradilla": "El Ayuntamiento ha preparado para el sábado 19 de diciembre una ruta en autobús por iglesias, ermitas y otros lugares de interés de las localidades del municipio, con parada en el belén artesano de Villamuñío. Es gratuita, pero las plazas están limitadas.",
+      "cuerpo": [
+        "La idea, según informa Sahagún Digital, es recorrer en una mañana lo que muchas veces se tiene al lado y no se mira: templos, ermitas y puntos con historia repartidos por los pueblos del municipio, esta vez con la Navidad de fondo.",
+        "La parada más esperada es el belén artesano de la familia Velasco, en Villamuñío. Son más de 200 figuras en movimiento que, además del Nacimiento, recrean oficios, costumbres y escenas de la vida en el campo. La familia empezó con él hace más de medio siglo y lo ha ido ampliando a mano desde entonces.",
+        "Para moverse entre localidades habrá autobús. Sale a las 10:00 de Villamuñío (Plaza de la Rinconada), a las 10:10 de Calzadilla de los Hermanillos (edificio de usos múltiples), a las 10:25 de El Burgo Ranero (Consultorio Médico) y a las 10:30 de Las Grañeras, en la parada de autobús. Al terminar, el viaje de vuelta deja a cada uno en su pueblo.",
+        "El cierre será en la Casa de la Villa de Villamuñío, donde el Ayuntamiento repartirá chocolate y bizcochos. La actividad no cuesta nada, pero hay que reservar: en el teléfono 987 330 023 o en la Oficina de Turismo de El Burgo Ranero."
+      ]
+    }
+  },
+  {
     "municipality_slug": "almanza",
     "municipality_name": "Almanza",
     "title": "Las familias de Almanza se suben al escenario para representar su propio Belén viviente",
