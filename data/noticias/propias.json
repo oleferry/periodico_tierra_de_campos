@@ -1,5 +1,63 @@
 [
   {
+    "municipality_slug": "sahagun",
+    "municipality_name": "Sahagún",
+    "title": "UPL Sahagún denuncia la supresión de la mitad de los trenes regionales entre León, Palencia y Valladolid",
+    "source_type": "radar_local",
+    "url_original": "https://sahagundigital.com/art/17971/upl-sahagun-denuncia-la-supresion-de-la-mitad-de-los-trenes-regionales-entre-leon-palencia-y-valladolid",
+    "published_at": "2026-12-19",
+    "detected_at": "2026-12-19T11:55:48.097840+00:00",
+    "hash": "2cdc6e44f7f6f968da903d975da5739a9d84ac03c2e6fbb819faa340c5534b6b",
+    "confidence": "medium",
+    "requires_review": false,
+    "estado": "publicado",
+    "metadata": {
+      "fuente": "Sahagún Digital",
+      "fuente_slug": "sahagundigital",
+      "scraper": "SCR-016"
+    },
+    "redaccion": {
+      "titular": "UPL denuncia la supresión de cuatro de los ocho regionales entre León, Palencia y Valladolid",
+      "entradilla": "La agrupación leonesista en Sahagún asegura que este viernes se quedaron sin circular la mitad de las frecuencias previstas en la línea, justo cuando arrancaban los viajes de Navidad.",
+      "cuerpo": [
+        "La jornada de este viernes dejó a medias el servicio regional entre León, Palencia y Valladolid: de las ocho frecuencias programadas, cuatro no llegaron a salir. Lo denuncia UPL en Sahagún y lo recoge Sahagún Digital, que apunta que los más perjudicados han sido los viajeros de las estaciones y apeaderos de pueblo, los que menos alternativas tienen.",
+        "Según cuenta la formación leonesista, el primer aviso llegó a primera hora: el regional Valladolid-Gijón pasó de largo por El Burgo Ranero sin parar. El tren estaba suprimido en origen y la venta de billetes, bloqueada, así que quien esperaba en el andén se quedó allí. UPL sostiene que hubo usuarios que perdieron citas médicas y otros que no pudieron llegar a clase.",
+        "Durante el día cayeron también el León-Palencia y el Palencia-León, dos servicios que, siempre según UPL, han sufrido varias supresiones este mes. Como los cubre la misma unidad, cuando falla uno se cae el otro, y son precisamente los que paran en todas las localidades del trayecto. Por la tarde se sumó el regreso hacia Valladolid, después de que el tren no hubiera llegado a Gijón.",
+        "La explicación que da UPL es la falta de material: una de las unidades de la serie 470 asignadas al depósito de León lleva más de una semana averiada en Ponferrada y la 470.005 está en Málaga para una revisión por kilometraje. La formación añade que Renfe no ha traído trenes de otros depósitos para tapar los huecos. También critica que, cuando se ha ofrecido taxi o autocar, quienes viajaban con bicicleta o con mascota no han podido usarlos, pese a que en el tren sí están permitidos.",
+        "Con todo eso encima de la mesa, UPL en Sahagún pide a Renfe que mueva unidades de otros depósitos, repare el tren averiado y avise con tiempo de las supresiones. Y que, si hay transporte alternativo, sea en las mismas condiciones que el tren."
+      ]
+    }
+  },
+  {
+    "municipality_slug": "valderas",
+    "municipality_name": "Valderas",
+    "title": "Valderas vuelve a encender las alarmas económicas: cerca de medio millón de euros de deuda y menos de 100.000 euros en caja",
+    "source_type": "radar_local",
+    "url_original": "https://leonsurdigital.com/art/32703/deuda-ayuntamiento-valderas-situacion-economica",
+    "published_at": "2026-12-19",
+    "detected_at": "2026-12-19T11:55:28.890304+00:00",
+    "hash": "9c3f9510d5b7a82d6fd085aadc879628c9041574646adfb45b695f1e302df9b6",
+    "confidence": "medium",
+    "requires_review": false,
+    "estado": "publicado",
+    "metadata": {
+      "fuente": "Leonsur Digital",
+      "fuente_slug": "leonsurdigital",
+      "scraper": "SCR-016"
+    },
+    "redaccion": {
+      "titular": "Valderas afronta unas 500.000 euros en obligaciones pendientes con menos de 100.000 en caja",
+      "entradilla": "El pleno ordinario del viernes dejó al descubierto la situación financiera del Ayuntamiento, que estudia pedir un crédito de entre 300.000 y 500.000 euros. En la misma sesión se aprobó inicialmente el presupuesto de 2027.",
+      "cuerpo": [
+        "Las cuentas de Valderas volvieron a ser protagonistas en el pleno ordinario del viernes 18 de diciembre. Según informa Leonsur Digital, de los datos puestos sobre la mesa en la sesión se desprende que el Consistorio arrastra en torno a medio millón de euros en obligaciones pendientes: unos 257.000 euros con acreedores y, además, la devolución de varias subvenciones que no llegaron a ejecutarse.",
+        "Enfrente, poco margen. La liquidez disponible en las arcas municipales no llega a los 100.000 euros, de ahí que se haya puesto sobre la mesa la opción de pedir un crédito de entre 300.000 y 500.000 euros para hacer frente a esos pagos.",
+        "Desde la oposición, el Partido Popular trasladó su preocupación y admitió la existencia de la deuda, según su propio argumento, para que los proveedores puedan cobrar. Los ediles populares advirtieron de que una eventual intervención del Ayuntamiento retrasaría esos pagos a quienes esperan el dinero, muchos de ellos vecinos y empresas de Valderas, y recordaron que cuando dejaron el gobierno municipal había cerca de 500.000 euros en caja y deuda cero.",
+        "No es la primera vez que las cuentas del municipio dan que hablar. Un informe del Consejo de Cuentas de Castilla y León publicado en 2014 situaba el endeudamiento en 2.639.537 euros a junio de 2013. En enero de 2018, como publicó en su momento Leonsur Digital, el Ayuntamiento saldó una deuda de 243.000 euros con Caja Rural y evitó el riesgo de embargo de la Dehesa Trasconejo. En mayo de 2019 el Consistorio cifró su deuda en 400.000 euros.",
+        "En la misma sesión salió adelante la aprobación inicial del presupuesto municipal para 2027, que supera los 2,1 millones de euros, y se aprobó la apertura de expediente a la anterior interventora por omisión de deber."
+      ]
+    }
+  },
+  {
     "municipality_slug": "ampudia",
     "municipality_name": "Ampudia",
     "title": "Castora Herz funde el paloteo de Ampudia con reguetón y ritmos electrónicos",
