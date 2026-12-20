@@ -1,5 +1,62 @@
 [
   {
+    "municipality_slug": "medina-de-rioseco",
+    "municipality_name": "Medina de Rioseco",
+    "title": "El Museo Temporal de Belenes da paso a nuevas citas de la Navidad en Medina de Rioseco",
+    "source_type": "radar_local",
+    "url_original": "https://www.lamardecampos.org/uncategorized/el-museo-temporal-de-belenes-da-paso-a-nuevas-citas-de-la-navidad-en-medina-de-rioseco/",
+    "published_at": "2026-12-14",
+    "detected_at": "2026-12-20T18:08:06.604388+00:00",
+    "hash": "e7d03e74dfa493ac9c5b4e3170236256460cd9cc4a0a40f53588acc7a4886174",
+    "confidence": "medium",
+    "requires_review": false,
+    "estado": "publicado",
+    "metadata": {
+      "fuente": "La Mar de Campos",
+      "fuente_slug": "lamardecampos",
+      "scraper": "SCR-016"
+    },
+    "redaccion": {
+      "titular": "Rioseco abre el Museo Temporal de Belenes y arranca la Navidad",
+      "entradilla": "La exposición, instalada en un local de la calle San Juan, se inauguró el domingo y podrá verse hasta el 6 de enero. Es la primera cita de una programación navideña que se alarga hasta la cabalgata de Reyes.",
+      "cuerpo": [
+        "Medina de Rioseco ya está en modo Navidad. El Museo Temporal de Belenes abrió sus puertas este domingo en un local de la calle San Juan con una selección de nacimientos cedidos por la Asociación de Belenistas de la ciudad y por familias y particulares del municipio, según informa La Mar de Campos. Se puede visitar hasta el 6 de enero de 2027, todos los días de 18.00 a 20.00 horas.",
+        "La agenda sigue sin respiro esta semana. El martes 15, a las 11.00, el colegio San Vicente de Paúl canta villancicos en la residencia Sancti Spiritus y Santa Ana, y a esa misma hora el Ayuntamiento pone en marcha el Árbol de los Deseos en la plaza de la Solidaridad, con la colaboración de los centros educativos y los talleres de la ciudad. El miércoles 16 será el turno del CRA Campos Góticos en la residencia y el jueves 17, a las 10.00, el del IES Campos y Torozos. Esa misma tarde, a las 19.00, la Biblioteca Municipal estrena su club de lectura navideño.",
+        "El viernes 18 se inaugura la pista de hielo en la plaza Mayor, a 2 euros la media hora y abierta a todas las edades durante las fiestas. El sábado 19 llegan el Mercado Navideño de la Ciudad Europea de la Navidad, organizado por Aempryc, y la primera Papanoelada motera Cocorio, que recorrerá las calles riosecanas.",
+        "A partir de ahí, el calendario encadena actividades infantiles, cine, conciertos, talleres, propuestas deportivas y los clásicos de siempre, hasta la llegada de los Reyes Magos y la cabalgata del 5 de enero. El programa completo, con horarios y lugares, lo publicó La Mar de Campos."
+      ]
+    }
+  },
+  {
+    "municipality_slug": "villalpando",
+    "municipality_name": "Villalpando",
+    "title": "El programa territorial de Tierra de Campos impulsa 151 proyectos empresariales y prevé 200 empleos",
+    "source_type": "radar_local",
+    "url_original": "https://www.lamardecampos.org/actualidad/el-programa-territorial-de-tierra-de-campos-impulsa-151-proyectos-empresariales-y-preve-200-empleos/",
+    "published_at": "2026-12-14",
+    "detected_at": "2026-12-20T18:07:43.542646+00:00",
+    "hash": "1c50e515dcd9b1e251c995fc6af90d4e0225199e0a14e953cc50c9b948e6bcd5",
+    "confidence": "medium",
+    "requires_review": false,
+    "estado": "publicado",
+    "metadata": {
+      "fuente": "La Mar de Campos",
+      "fuente_slug": "lamardecampos",
+      "scraper": "SCR-016"
+    },
+    "redaccion": {
+      "titular": "Villalpando acoge la comisión de seguimiento del Programa Territorial de Tierra de Campos",
+      "entradilla": "El consejero de Economía y Hacienda, Carlos Fernández Carriedo, presidió este lunes en Villalpando la reunión de seguimiento del plan 2024-2031, que abarca a 206 municipios de León, Palencia, Valladolid y Zamora.",
+      "cuerpo": [
+        "La cita, de la que informa La Mar de Campos, reunió en la villa a responsables de las diputaciones provinciales, al alcalde de Villalpando, a agentes económicos y sociales, a la Fundación para el Anclaje Empresarial y para la Formación para el Empleo y a cargos de las consejerías de Economía y Hacienda e Industria, Universidades, Empleo y Comercio. El objetivo declarado del programa es empujar el desarrollo económico de la comarca.",
+        "En el capítulo de emprendimiento, la Junta cifra en 1.410.000 euros lo movilizado hasta ahora. En las dos primeras convocatorias se han repartido ayudas de 15.000 euros a 94 emprendedores de 47 municipios, con un plazo medio de resolución y pago de mes y medio. Los negocios que más se repiten son hostelería y restauración, comercio minorista, instalaciones y construcción, agricultura, ganadería y actividades forestales, y consultoría, asesoría e ingeniería. El ICECYL mantiene además cuatro Oficinas Tierra de Campos abiertas en Sahagún, Villada, Medina de Rioseco y Villalpando.",
+        "El balance empresarial que se presentó incluye 1.251.924 euros en ayudas a fondo perdido a 40 empresas, sobre una inversión aprobada de 3.447.507 euros; 115 proyectos financiados por la Plataforma Financiera con 31.230.500 euros, que según los datos facilitados han inducido 36,1 millones de inversión y 173 empleos creados o mantenidos; y 87 proyectos más a través de Sodical e Iberaval por 25,3 millones. Hay ocho proyectos de captación de inversiones en marcha —tres ya implantados y cinco activos— que suman 88,1 millones y una previsión de 200 puestos de trabajo en sectores como defensa, agroalimentario, automoción o metal. A eso se añaden 9,2 millones en infraestructuras industriales y accesos a polígonos y la bonificación del 50 % del suelo industrial del ICECYL.",
+        "En vivienda, la cifra movilizada asciende a 28.937.000 euros para promover 386 viviendas protegidas a través de Somacyl en doce localidades de la comarca, además de catorce convenios con ayuntamientos para sumar más de veinte inmuebles al parque público de alquiler. El Banco de Proyectos Innovadores cuenta con 1.200.000 euros asignados a la Asociación de Centros Tecnológicos: de más de 40 oportunidades detectadas, 25 proyectos están terminados y 12 en ejecución, sobre todo en transformación agroalimentaria y agricultura y ganadería.",
+        "Turismo, cultura y deporte acumulan 4.538.110 euros. Ahí entran 15.000 euros para diseñar la Estrategia Turística, 500.000 para la Oficina Técnica de Coordinación Turística y el plan de marketing hasta 2029, y 300.000 para la primera fase del proyecto cicloturístico Campos Cycling, dentro de un plan global de más de 2,4 millones. La Fundación Patrimonio Natural ejecuta nueve actuaciones por 2.625.000 euros en La Nava y las Lagunas de Villafáfila. En comunicación, el programa destina 356.810 euros, de los que 90.000 corresponden a la web tierradecampos.info y el resto a tres campañas institucionales entre 2024 y 2026."
+      ]
+    }
+  },
+  {
     "municipality_slug": "sahagun",
     "municipality_name": "Sahagún",
     "title": "El Ministerio de Cultura incorpora a Sahagún a su red de cine rural",
