@@ -2,6 +2,64 @@
   {
     "municipality_slug": "sahagun",
     "municipality_name": "Sahagún",
+    "title": "El Ministerio de Cultura incorpora a Sahagún a su red de cine rural",
+    "source_type": "radar_local",
+    "url_original": "https://sahagundigital.com/art/17935/el-ministerio-de-cultura-incorpora-a-sahagun-a-su-red-de-cine-rural",
+    "published_at": "2026-12-20",
+    "detected_at": "2026-12-20T12:02:00.152045+00:00",
+    "hash": "41abad99943a40657ab7f01760bdacdc5f1b4012981c699084a1904cab593556",
+    "confidence": "medium",
+    "requires_review": false,
+    "estado": "publicado",
+    "metadata": {
+      "fuente": "Sahagún Digital",
+      "fuente_slug": "sahagundigital",
+      "scraper": "SCR-016"
+    },
+    "redaccion": {
+      "titular": "Sahagún entra en Cine Vecino, el programa del Ministerio para llevar películas a los pueblos",
+      "entradilla": "La villa es uno de los 215 municipios de toda España seleccionados por el Ministerio de Cultura para acceder durante dos años a un catálogo de cine que podrá proyectar libremente. En León hay siete localidades dentro del programa.",
+      "cuerpo": [
+        "Habrá cine en Sahagún con sello del Ministerio de Cultura. Según informa Sahagún Digital, la Dirección General de Derechos Culturales ha incluido a la localidad en Cine Vecino, una iniciativa pensada para municipios de menos de 10.000 habitantes y zonas rurales o despobladas que quedan lejos de cualquier sala comercial.",
+        "En la provincia de León comparten programa con Sahagún otras seis localidades: Benuza, Fabero, Gordoncillo, San Emiliano, Villagatón y Riaño. En el conjunto de Castilla y León son 33 las entidades seleccionadas, y 215 en toda España.",
+        "El funcionamiento es sencillo sobre el papel. Durante los 24 meses que dura el proyecto, los municipios adheridos podrán entrar a través de la plataforma pública Platfo —con un módulo propio dentro del ICAA— a un catálogo de 100 películas por semestre, 400 títulos en total, y programar lo que quieran mientras sigan dentro. Hay largometrajes, cortos, documentales, cine experimental, autor, animación y propuestas familiares, con un 40 % de cine español, un 30 % europeo, un 15 % latinoamericano y otro 15 % del resto del mundo, en versión original subtitulada al castellano. Entre lo disponible aparecen títulos como 'Alcarràs', 'O corno', 'Las niñas', 'Drive my car', 'Cerrar los ojos' o 'La novia'.",
+        "No hay un formato cerrado: serán los ayuntamientos, las asociaciones y los grupos locales quienes decidan dónde, cuándo y qué proyectar, adaptándolo a los espacios y al público de cada sitio.",
+        "El Ministerio destina más de 745.000 euros al catálogo y a la gestión del programa en esos dos años. Cine Vecino forma parte del Plan de Derechos Culturales 2025-2030 y se plantea, según la información publicada por Sahagún Digital, como una herramienta de descentralización cultural y de acceso al cine independiente en los pueblos."
+      ]
+    }
+  },
+  {
+    "municipality_slug": "tordehumos",
+    "municipality_name": "Tordehumos",
+    "title": "Concentración en Tordehumos contra de la instalación de una planta de biometano",
+    "source_type": "radar_local",
+    "url_original": "https://www.elnortedecastilla.es/valladolid/provincia/concentracion-tordehumos-instalacion-planta-biometano-20261219191809-nt.html",
+    "published_at": "2026-12-19",
+    "detected_at": "2026-12-20T12:01:11.974065+00:00",
+    "hash": "3a603a4dc673046edec45f010a96b1081b7583746de4c898976da612816ffc19",
+    "confidence": "medium",
+    "requires_review": false,
+    "estado": "publicado",
+    "metadata": {
+      "fuente": "El Norte de Castilla",
+      "fuente_slug": "elnortedecastilla-valladolid",
+      "scraper": "SCR-016"
+    },
+    "redaccion": {
+      "titular": "Vecinos de Tordehumos se concentran contra la planta de biometano mientras el pleno deja la moción sobre la mesa",
+      "entradilla": "Un grupo de vecinos se manifestó este viernes en Tordehumos coincidiendo con el pleno ordinario de diciembre para rechazar la planta de biometano prevista en el término municipal. La moción que pedía al Ayuntamiento frenarla quedó aplazada a la espera de un informe de la Diputación.",
+      "cuerpo": [
+        "La concentración la convocó la Asociación Salvemos Tierra de Campos y se hizo coincidir a propósito con el pleno. En la pancarta se leía \"ni en tu pueblo ni en el mío\", y entre los carteles había mensajes como \"su negocio, nuestra ruina\" o \"se vende Tierra de Campos\". Buena parte de los concentrados entró después al salón de plenos. Así lo cuenta El Norte de Castilla, que informó de la jornada.",
+        "La planta se proyecta en el término de Tordehumos, en una zona próxima a Pozuelo de la Orden, Cotanes del Monte y Cabreros del Monte. El texto de la moción lo promovió la propia asociación y acabó presentándolo el grupo socialista: según explicaron desde el colectivo, se ofreció a los dos grupos municipales para que saliera por unanimidad, pero el PP no respondió. La concejala socialista Sara Castrillo defendió en el pleno que la iniciativa no es de ningún partido, sino una propuesta ciudadana.",
+        "El contenido va más allá del no a la planta. Pide al Ayuntamiento arrancar ya la redacción de unas Normas Urbanísticas Municipales que fijen distancias mínimas al casco urbano teniendo en cuenta los vientos dominantes, protejan como suelo rústico las tierras fértiles, limiten las construcciones de gran volumen que rompan la silueta del pueblo y las llanuras de Tierra de Campos, y cuiden el patrimonio, las vías pecuarias, los caminos rurales frente al tráfico pesado y los recursos hídricos. También plantea suspender de forma cautelar licencias y autorizaciones de uso excepcional en suelo rústico ligadas a instalaciones industriales de gestión de residuos.",
+        "La moción sostiene que el proyecto todavía no tiene Declaración de Impacto Ambiental, ni Autorización Ambiental Integrada, ni la autorización de uso excepcional en suelo rústico que debe resolver la Comisión Territorial de Medio Ambiente y Urbanismo, y que por eso el Ayuntamiento está a tiempo de ejercer su potestad de planeamiento.",
+        "Preguntado por Castrillo, el equipo de gobierno reconoció que no había pedido a la Diputación la subvención para financiar la revisión del planeamiento urbanístico. La moción quedó finalmente sobre la mesa hasta que llegue un informe de la Diputación. Desde la asociación aseguraron que siguen buscando vías para lograr su objetivo."
+      ]
+    }
+  },
+  {
+    "municipality_slug": "sahagun",
+    "municipality_name": "Sahagún",
     "title": "UPL Sahagún denuncia la supresión de la mitad de los trenes regionales entre León, Palencia y Valladolid",
     "source_type": "radar_local",
     "url_original": "https://sahagundigital.com/art/17971/upl-sahagun-denuncia-la-supresion-de-la-mitad-de-los-trenes-regionales-entre-leon-palencia-y-valladolid",
