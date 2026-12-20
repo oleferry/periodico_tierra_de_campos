@@ -392,7 +392,12 @@ def render_blog_articulo(slug: str, art: dict, *, tema: str, tiene_imagen: bool,
         for s in art["secciones"]
     )
     imagen_html = (
-        f'<img class="tc-blog-imagen" src="../assets/blog/{E(slug)}.jpg" alt="{E(art["titular"])}">'
+        # Las imágenes las genera OpenAI (sitegen/imagenes.py): se dice debajo
+        # para que nadie las tome por fotos (ver render_como_lo_hacemos).
+        f'<figure class="tc-blog-figura"><img class="tc-blog-imagen" src="../assets/blog/{E(slug)}.jpg" '
+        f'alt="Ilustración generada con IA para el reportaje: {E(art["titular"])}">'
+        f'<figcaption class="tc-blog-pie">Ilustración generada con inteligencia artificial. '
+        f'<a href="../como-lo-hacemos.html">Cómo lo hacemos</a></figcaption></figure>'
         if tiene_imagen else ""
     )
     fuentes_html = "".join(f"<li>{E(f)}</li>" for f in art.get("fuentes_usadas", []))
@@ -1060,7 +1065,7 @@ def footer(depth: int) -> str:
     redes = "".join(f'<a href="{url}" target="_blank" rel="noopener">{nombre}</a>' for nombre, url in REDES)
     return f"""<footer class="tc-footer"><div class="tc-wrap">
   <p class="tc-aviso">Este medio resume información pública procedente de fuentes oficiales y abiertas. Los resúmenes no sustituyen al documento original. Ante cualquier trámite, plazo, ayuda o acuerdo municipal, consulta siempre la fuente oficial enlazada.</p>
-  <div class="tc-footer-links"><a href="{home}">Portada</a><a href="{up}gente.html">Gente de Campos</a><a href="{up}chivatazo.html">¿Sabes algo? Cuéntanoslo</a><a href="{up}aviso-legal.html">Aviso legal</a><span>El tiempo: Open-Meteo · Boletines: BOCyL, BOP y sedes municipales</span><span>elterracampino.es</span></div>
+  <div class="tc-footer-links"><a href="{home}">Portada</a><a href="{up}gente.html">Gente de Campos</a><a href="{up}chivatazo.html">¿Sabes algo? Cuéntanoslo</a><a href="{up}como-lo-hacemos.html">Cómo lo hacemos</a><a href="{up}aviso-legal.html">Aviso legal</a><span>El tiempo: Open-Meteo · Boletines: BOCyL, BOP y sedes municipales</span><span>elterracampino.es</span></div>
   <div class="tc-footer-redes">Síguenos: {redes}</div>
   <p class="tc-aviso tc-propiedad">El Terracampino es un medio propiedad de María Vega Blanco. Desarrollado por <a href="{up}aviso-legal.html">Naraya Services Cloud Consulting S.L.</a></p>
   <a class="tc-subvencion" href="{up}subvenciones.html" aria-label="Actividad subvencionada: Fomento del autoempleo en Castilla y León 2026. Ver detalles">
@@ -3319,6 +3324,72 @@ def render_subvenciones() -> str:
                  desc="El Terracampino ha recibido una subvención de Fomento del autoempleo en Castilla y León 2026 (Junta de Castilla y León y SEPE).")
 
 
+def render_como_lo_hacemos() -> str:
+    """Cómo se hace el periódico: fuentes, qué hace la IA, qué se publica sin
+    que nadie lo lea y qué revisa siempre una persona.
+
+    Existe por dos motivos. Uno, que es lo primero que pregunta un vecino o un
+    periodista. Dos, el Reglamento europeo de IA (art. 50.4, aplicable desde el
+    2/8/2026): quien publica texto generado con IA para informar sobre asuntos
+    de interés público debe decirlo, salvo que lo revise una persona con
+    responsabilidad editorial, y aquí buena parte se publica sin revisión.
+
+    Cada afirmación describe lo que hace el código de verdad. Si cambia el
+    circuito (qué se publica solo, qué se revisa), hay que cambiar esta página."""
+    body = """<article class="tc-wrap tc-articulo tc-blog-articulo"><div class="tc-articulo-ancho">
+  <span class="tc-section-label" style="color:var(--tc-azul-bop);">Transparencia</span>
+  <h1>Cómo hacemos El Terracampino</h1>
+  <p class="tc-articulo-entradilla">El Terracampino se escribe con ayuda de inteligencia artificial a partir de documentos públicos. Aquí contamos de dónde sale la información, qué hace la IA, qué revisa una persona y cómo avisarnos de un error.</p>
+
+  <h2 class="tc-blog-subtitulo">De dónde sale la información</h2>
+  <ul class="tc-links-list">
+    <li><strong>Boletines oficiales</strong>: el de Castilla y León (BOCyL) y el de la provincia de Valladolid.</li>
+    <li><strong>Ayudas y subvenciones</strong>: la Base de Datos Nacional de Subvenciones.</li>
+    <li><strong>Ayuntamientos</strong>: sus webs y, cuando el ayuntamiento nos da permiso, las actas de pleno de su sede electrónica.</li>
+    <li><strong>El tiempo</strong>: la previsión de Open-Meteo y los avisos de la AEMET.</li>
+    <li><strong>Campo y datos</strong>: los precios de la Lonja de Valladolid y Palencia, el estado de los embalses y el paro registrado del SEPE.</li>
+    <li><strong>Fútbol</strong>: resultados y clasificaciones de las ligas regionales.</li>
+    <li><strong>Otros medios</strong>: cuando un medio publica algo de un pueblo de la comarca, podemos contarlo con nuestras palabras, citando y enlazando a quien lo publicó primero. No copiamos su texto.</li>
+    <li><strong>Los vecinos</strong>: los avisos, las fotos y las esquelas que nos mandáis.</li>
+  </ul>
+  <p class="tc-articulo-parrafo">Cada pieza enlaza el documento original. Nuestro resumen no lo sustituye: ante un plazo, un trámite o una ayuda, lo que vale es el documento oficial.</p>
+
+  <h2 class="tc-blog-subtitulo">Qué hace la inteligencia artificial</h2>
+  <p class="tc-articulo-parrafo">Usamos modelos de IA (Claude, de la empresa Anthropic) para convertir esos documentos en texto que se entienda: resumir un pleno, explicar una ayuda, contar el parte del tiempo o redactar reportajes con datos públicos. Trabajan con reglas fijas:</p>
+  <ul class="tc-links-list">
+    <li>No inventar personas, declaraciones ni datos. Si un dato no es fiable, se deja fuera.</li>
+    <li>Citar siempre la fuente y enlazar el original.</li>
+    <li>Si la IA no está disponible, el texto sale de plantillas a partir de los datos, sin redacción libre.</li>
+  </ul>
+  <p class="tc-articulo-parrafo">Las ilustraciones de los reportajes también están hechas con IA (de la empresa OpenAI) y así se indica debajo de cada una: no son fotografías. Las fotos de vecinos y del archivo sí son reales.</p>
+
+  <h2 class="tc-blog-subtitulo">Qué se publica solo y qué revisa una persona</h2>
+  <p class="tc-articulo-parrafo">Para contar lo de 63 pueblos cada día, buena parte se publica de forma automática, sin que nadie lo lea antes:</p>
+  <ul class="tc-links-list">
+    <li>el tiempo, los resúmenes de boletines, ayudas y plenos, el fútbol y los precios del campo;</li>
+    <li>hasta dos noticias al día a partir de lo que publican otros medios. Nunca de sucesos, fallecimientos, menores ni personas vulnerables: un filtro las descarta antes, y si el filtro falla, no se publica nada;</li>
+    <li>los reportajes de investigación que prepara el sistema cada semana esperan 48 horas antes de salir, para que podamos revisarlos o pararlos.</li>
+  </ul>
+  <p class="tc-articulo-parrafo">Lo que <strong>siempre</strong> revisa una persona, uno a uno, antes de publicarlo:</p>
+  <ul class="tc-links-list">
+    <li>las esquelas;</li>
+    <li>las fotos y documentos que nos mandáis para el archivo;</li>
+    <li>los avisos que nos hacéis llegar.</li>
+  </ul>
+  <p class="tc-articulo-parrafo">Los comentarios los filtra una IA; si no puede evaluar uno, no se publica. Y hay cosas que no publicamos nunca, ni a mano ni de forma automática: que una persona concreta vive sola, o listas de mayores que viven solos.</p>
+
+  <h2 class="tc-blog-subtitulo">Si ves un error</h2>
+  <p class="tc-articulo-parrafo">La IA se equivoca, y nosotros también. Si algo está mal, escríbenos desde <a href="chivatazo.html">¿Sabes algo? Cuéntanoslo</a> con el enlace a la página. Lo revisamos y, si hay un error, lo corregimos.</p>
+
+  <h2 class="tc-blog-subtitulo">Quién está detrás</h2>
+  <p class="tc-articulo-parrafo">El Terracampino es un medio propiedad de María Vega Blanco. Los patrocinios van marcados como «Publicidad» y no deciden qué se cuenta. Las ayudas públicas que hemos recibido están en <a href="subvenciones.html">Ayudas públicas recibidas</a>.</p>
+
+  <p class="tc-item-meta"><a href="aviso-legal.html">Aviso legal</a> · <a href="index.html">← Volver a portada</a></p>
+</div></article>"""
+    return shell("Cómo hacemos El Terracampino", body, depth=0, ruta="como-lo-hacemos.html",
+                 desc="De dónde sale la información de El Terracampino, qué hace la inteligencia artificial, qué revisa una persona y cómo avisar de un error.")
+
+
 def render_404() -> str:
     """Página de error 404. NO puede usar shell() (que resuelve assets con
     rutas relativas tipo '../assets/...' según la profundidad de la página):
@@ -3575,6 +3646,7 @@ def main() -> int:
     (WEB / "gente.html").write_text(render_gente(built, blog_articulos), encoding="utf-8")
     (WEB / "aviso-legal.html").write_text(render_aviso_legal(), encoding="utf-8")
     (WEB / "subvenciones.html").write_text(render_subvenciones(), encoding="utf-8")
+    (WEB / "como-lo-hacemos.html").write_text(render_como_lo_hacemos(), encoding="utf-8")
     (WEB / "acompanar.html").write_text(render_acompanar(), encoding="utf-8")
     (WEB / "acompanar-hoja.html").write_text(render_acompanar_hoja(), encoding="utf-8")
     (WEB / "carteles.html").write_text(render_carteles(built), encoding="utf-8")
@@ -3587,6 +3659,7 @@ def main() -> int:
         ("esquelas.html", hoy.isoformat()), ("archivo.html", hoy.isoformat()),
         ("gente.html", hoy.isoformat()), ("aviso-legal.html", hoy.isoformat()),
         ("acompanar.html", hoy.isoformat()), ("subvenciones.html", hoy.isoformat()),
+        ("como-lo-hacemos.html", hoy.isoformat()),
     ]
     paginas_sitemap += [(f"blog/{a['slug']}.html", a.get("fecha", hoy.isoformat())) for a in blog_articulos]
 

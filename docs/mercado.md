@@ -132,8 +132,10 @@ anunciante por pueblo.
 ## Lanzamiento de Navidad (20/12/2026 – 10/01/2027)
 
 Revisión del 2026-12-20. El plan de cuatro semanas de arriba no llegó a
-arrancar: el canal de Telegram tiene **4 suscriptores**, Vercel Analytics sigue
-**apagado** y el canal de WhatsApp no existe. Se reordena para aprovechar la
+arrancar: el canal de Telegram tiene **4 suscriptores** y el canal de WhatsApp
+no existe. Vercel Analytics **sí está activo** (desde el 18/08/2026, el script
+se sirve en todas las páginas): lo que falla es leerlo por API desde aquí, así
+que las cifras se miran en el panel de Vercel → proyecto → Analytics. Se reordena para aprovechar la
 Navidad, que es cuando más gente hay en los pueblos: vuelven los que se fueron,
 que son justo el público que sigue el pueblo desde fuera el resto del año.
 
@@ -145,15 +147,12 @@ funcionan a medio gas del 24 al 6.
 
 ### Antes del miércoles 23 (cosas de una tarde)
 
-1. **Encender Vercel Analytics** (sin esto no se sabrá qué ha funcionado).
-2. **Aviso de cómo se hace el periódico**: hoy la web no dice en ningún sitio
-   que se redacta con IA a partir de fuentes oficiales. Una página corta
-   ("Cómo hacemos El Terracampino": fuentes oficiales, IA, revisión humana de
-   esquelas y archivo, cómo corregir un error) antes de que lo pregunte un
-   vecino o un periodista. Además, el Reglamento de IA (art. 50) obliga desde
-   agosto de 2026 a avisar del texto generado con IA que informa sobre asuntos
-   de interés público, salvo que lo revise una persona con responsabilidad
-   editorial; las pistas automáticas no las revisa nadie.
+1. ~~Encender Vercel Analytics~~: ya lo estaba.
+2. ~~Aviso de cómo se hace el periódico~~: hecho, `/como-lo-hacemos` (enlazada en el pie).
+   Motivo: el Reglamento de IA (art. 50) obliga desde agosto de 2026 a
+   avisar del texto generado con IA que informa sobre asuntos de interés
+   público, salvo revisión humana con responsabilidad editorial, y las
+   pistas automáticas no las revisa nadie.
 3. **Imprimir los carteles de los 12 pilotos**, dos por pueblo (bar y
    farmacia o tienda): 24 hojas A4 en blanco y negro. El QR ya lleva
    `utm_source=cartel` y el pueblo, así que se verá qué pueblo responde.

@@ -1190,3 +1190,8 @@ select, .tc-muni-select {
   .tc-subvencion-logos { justify-content: center; }
   .tc-subvencion-logos img { height: 44px; }
 }
+
+/* ===== PIE DE ILUSTRACIÓN IA (reportajes) ===== */
+.tc-blog-figura { margin: 0 0 1.2rem; }
+.tc-blog-figura .tc-blog-imagen { margin-bottom: .35rem; }
+.tc-blog-pie { font-family: var(--tc-font-data); font-size: .8rem; color: var(--tc-texto-secundario); }
