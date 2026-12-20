@@ -128,3 +128,75 @@ anunciante por pueblo.
   comarcas, diputaciones y grupos de acción local (LEADER). El argumento no
   es la tecnología: es "información pública de cada pueblo, contada claro,
   sin redacción".
+
+## Lanzamiento de Navidad (20/12/2026 – 10/01/2027)
+
+Revisión del 2026-12-20. El plan de cuatro semanas de arriba no llegó a
+arrancar: el canal de Telegram tiene **4 suscriptores**, Vercel Analytics sigue
+**apagado** y el canal de WhatsApp no existe. Se reordena para aprovechar la
+Navidad, que es cuando más gente hay en los pueblos: vuelven los que se fueron,
+que son justo el público que sigue el pueblo desde fuera el resto del año.
+
+Calendario comprobado: lunes 21, martes 22 (Lotería de Navidad), jueves 24
+(Nochebuena), viernes 25 (festivo), jueves 31 (Nochevieja), viernes 1 de enero
+(festivo), martes 5 (cabalgatas), miércoles 6 de enero (Reyes, festivo) y
+jueves 7 (vuelta a la normalidad). Copisterías, ayuntamientos y redacciones
+funcionan a medio gas del 24 al 6.
+
+### Antes del miércoles 23 (cosas de una tarde)
+
+1. **Encender Vercel Analytics** (sin esto no se sabrá qué ha funcionado).
+2. **Aviso de cómo se hace el periódico**: hoy la web no dice en ningún sitio
+   que se redacta con IA a partir de fuentes oficiales. Una página corta
+   ("Cómo hacemos El Terracampino": fuentes oficiales, IA, revisión humana de
+   esquelas y archivo, cómo corregir un error) antes de que lo pregunte un
+   vecino o un periodista. Además, el Reglamento de IA (art. 50) obliga desde
+   agosto de 2026 a avisar del texto generado con IA que informa sobre asuntos
+   de interés público, salvo que lo revise una persona con responsabilidad
+   editorial; las pistas automáticas no las revisa nadie.
+3. **Imprimir los carteles de los 12 pilotos**, dos por pueblo (bar y
+   farmacia o tienda): 24 hojas A4 en blanco y negro. El QR ya lleva
+   `utm_source=cartel` y el pueblo, así que se verá qué pueblo responde.
+   Mayorga, Villalón, Villada, Medina de Rioseco, Sahagún, Valderas, Paredes
+   de Nava, Becerril, Carrión, Villalpando, Fuentes de Nava y Villarramiel.
+
+### Del 23 al 6 de enero: estar donde está la gente
+
+- **Colgar los carteles** pidiendo permiso, del 23 al 26, antes de que se
+  llenen los bares.
+- **"Esta Navidad, saca el álbum"**: con la familia reunida salen las fotos
+  antiguas. Un mensaje por grupo de pueblo pidiendo fotos para el archivo (se
+  revisan una a una antes de publicar, como siempre). Es la mejor manera de
+  llenar el Archivo, que hoy está vacío, y da motivo para volver a la web.
+- **Un mensaje por grupo de Facebook de cada pueblo piloto**, publicado desde
+  el perfil personal (muchos grupos no dejan publicar a páginas), con el
+  enlace a la ficha del pueblo. Mejor pedir antes permiso al administrador del
+  grupo: muchos lo exigen y es un aliado para después. Repartirlos en días
+  distintos, nunca el mismo texto en todos a la vez.
+- **Las investigaciones, en los grupos del pueblo del que hablan**: la de
+  Villarramiel en Villarramiel, la de Villada en Villada, la de Becerril en
+  Becerril. Es lo que más se reenvía por WhatsApp.
+- **Lotería del 22**: si cae un premio grande en un pueblo de la comarca, es
+  la noticia más compartida del año. Contarla solo con el listado oficial de
+  Loterías delante, nunca de oídas.
+
+### Del 7 al 10 de enero: ayuntamientos y prensa
+
+- **Carta a los 12 ayuntamientos** (texto más arriba), cuando reabren.
+- **Nota de prensa a los medios provinciales** (diarios, radios y la
+  televisión autonómica de Palencia, Valladolid, León y Zamora). El gancho:
+  un periódico para 63 pueblos de Tierra de Campos que cuenta los plenos, las
+  ayudas y los boletines de cada pueblo con el documento original enlazado,
+  lanzado por una autónoma con la ayuda de autoempleo. Tener lista la página
+  del punto 2: es lo primero que preguntarán.
+- **Primera medición** con Analytics: visitas por pueblo, cuántas vienen del
+  cartel (`utmSource = cartel`), de Facebook y de Telegram.
+
+### Pendiente de decidir
+
+- **Canal de WhatsApp**: es lo que más usan los mayores, pero no se puede
+  publicar en él de forma automática; alguien tendría que copiar a mano el
+  mensaje diario. Solo merece la pena si hay quien lo haga. Mientras no exista,
+  los carteles no lo mencionan.
+- **Publicidad pagada en Facebook** (prueba de unos 50 € segmentada por la
+  comarca): solo después de ver qué funciona gratis, no antes.

@@ -3139,6 +3139,10 @@ def render_cartel(m: dict) -> str:
     en estos pueblos mucha gente no busca un periódico en internet, pero sí
     apunta el móvil a un cartel que lleva el nombre de su pueblo.
 
+    El QR lleva utm_source=cartel y el pueblo en utm_campaign: así Vercel
+    Analytics distingue quién entra por el cartel de cada pueblo. La URL impresa
+    va sin ellos, para que se pueda teclear.
+
     Página autónoma, sin shell(): está pensada para imprimirse limpia."""
     url = url_publica(f"municipio/{m['slug']}.html")
     url_corta = url.replace("https://www.", "")
@@ -3182,13 +3186,13 @@ def render_cartel(m: dict) -> str:
   <h1>Lo que pasa en <span class="pueblo">{nombre}</span>, cada día</h1>
   <p class="sub">El tiempo, los plenos del ayuntamiento, las ayudas, las fiestas y las noticias del pueblo. Gratis y sin registrarse.</p>
   <div class="qr">
-    {_qr_svg(url)}
+    {_qr_svg(url + "?utm_source=cartel&utm_medium=qr&utm_campaign=" + m["slug"])}
     <div class="qr-txt"><strong>Apunta aquí con la cámara del móvil</strong>
     Se abre sola la página de {nombre}.
     <span class="url">{E(url_corta).replace("/", "/<wbr>")}</span></div>
   </div>
   {_patrocinio_cartel(m)}
-  <p class="pie">También en Telegram y WhatsApp: busca <strong>El Terracampino</strong>. ¿Sabes algo que debería contarse? Escríbenos desde la web.</p>
+  <p class="pie">También en Facebook, Instagram y Telegram: busca <strong>El Terracampino</strong>. ¿Sabes algo que debería contarse? Escríbenos desde la web.</p>
 </div>
 </body>
 </html>
