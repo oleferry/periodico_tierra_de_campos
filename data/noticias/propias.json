@@ -1,5 +1,62 @@
 [
   {
+    "municipality_slug": "villacarralon",
+    "municipality_name": "Villacarralón",
+    "title": "Villacarralón celebra con éxito la primera Feria del Juego Antiguo y la Memoria",
+    "source_type": "radar_local",
+    "url_original": "https://www.elnortedecastilla.es/valladolid/provincia/villacarralon-celebra-primera-feria-juego-antiguo-memoria-20261220201144-nt.html",
+    "published_at": "2026-12-20",
+    "detected_at": "2026-12-21T14:59:09.813503+00:00",
+    "hash": "eafcb1b7c4e6976b8fbc39c86f6064e4b6e348a2002d18a17971020d571af5ca",
+    "confidence": "medium",
+    "requires_review": false,
+    "estado": "publicado",
+    "metadata": {
+      "fuente": "El Norte de Castilla",
+      "fuente_slug": "elnortedecastilla-valladolid",
+      "scraper": "SCR-016"
+    },
+    "redaccion": {
+      "titular": "Villacarralón estrena su Feria del Juego Antiguo y la Memoria",
+      "entradilla": "El municipio celebró el sábado la primera edición de una jornada dedicada a los juegos de toda la vida, con exposición, partidas, taller de instrumentos para el aguinaldo y chocolatada final.",
+      "cuerpo": [
+        "La lluvia obligó a cambiar los planes, pero no estropeó la fiesta. Villacarralón celebró el sábado la primera Feria del Juego Antiguo... y la Memoria, una cita pensada para rescatar los juegos con los que han crecido varias generaciones en el pueblo. Lo cuenta El Norte de Castilla, que recoge cómo la ruta gamificada por las calles se quedó en el cajón por el mal tiempo y se sustituyó por la presentación de la exposición de juegos antiguos y por unas cuantas partidas a los que allí estaban expuestos.",
+        "El cambio de programa, según el mismo medio, mantuvo lo importante: gente de distintas edades aprendiendo reglas, recordando y echando la tarde juntos. Hubo picoteo comunitario, y por la tarde un taller para fabricar instrumentos con los que pedir el aguinaldo, como se hacía antes.",
+        "También se estrenó el gran juego de Villacarralón, una versión local de la oca diseñada para la ocasión: 63 casillas ilustradas con fotografías y elementos del pueblo, con preguntas y pruebas sobre su historia, su arquitectura, las fiestas, el paisaje, la agricultura, la ganadería y las costumbres. La jornada terminó con chocolatada.",
+        "El encuentro lo organizó el Ayuntamiento junto a las asociaciones La Raíz, La Salada y la de pensionistas y tercera edad La Torre, con financiación de la Diputación de Valladolid. Una de las organizadoras explicó a El Norte de Castilla que la idea es reivindicar el juego como patrimonio cultural inmaterial, como espacio de encuentro entre generaciones y también como recurso para dinamizar el turismo rural.",
+        "Detrás hay además un trabajo de investigación etnográfica en marcha, que pretende cartografiar el municipio a partir de los juegos de cada generación: la rayuela, los santos, las tabas, las canicas, la peonza, el aro, la tarusa, la rana o los bolos, y los sitios donde se jugaban. La feria, apuntan los organizadores, nace con intención de repetirse."
+      ]
+    }
+  },
+  {
+    "municipality_slug": "sahagun",
+    "municipality_name": "Sahagún",
+    "title": "Renfe atribuye a una incidencia técnica la suspensión del regional que no paró el viernes en Sahagún",
+    "source_type": "radar_local",
+    "url_original": "https://sahagundigital.com/art/17976/renfe-atribuye-a-una-incidencia-tecnica-la-suspension-del-regional-que-no-paro-el-viernes-en-sahagun",
+    "published_at": "2026-12-21",
+    "detected_at": "2026-12-21T14:58:55.147885+00:00",
+    "hash": "c2bee6453d83d1ddef4f45ba0eddee455ff59772eb1f28fc828f3610e84fb01a",
+    "confidence": "medium",
+    "requires_review": false,
+    "estado": "publicado",
+    "metadata": {
+      "fuente": "Sahagún Digital",
+      "fuente_slug": "sahagundigital",
+      "scraper": "SCR-016"
+    },
+    "redaccion": {
+      "titular": "Renfe achaca a una avería la suspensión del regional que para en Sahagún",
+      "entradilla": "La compañía sostiene que el tren 12101 no circuló el viernes 18 por un problema técnico y que no hay ningún cambio previsto que afecte a la estación de Sahagún.",
+      "cuerpo": [
+        "El regional 12101, que tiene parada en Sahagún, no pudo prestar servicio el pasado viernes 18 de diciembre. Renfe explica, a través de su departamento de Prensa, que la causa fue una avería del propio tren y que se trató de algo puntual, según informa Sahagún Digital.",
+        "Para resolver la papeleta, la compañía dice que puso en marcha un plan alternativo de transporte: una parte de los viajeros acabó viajando en el Alvia con destino a Gijón y quienes iban a estaciones intermedias fueron llevados en taxi.",
+        "Ese mismo tren tampoco circuló el domingo 20, esta vez por el temporal asociado a la borrasca Diane, que según Renfe impidió prestar el servicio en Asturias. Fuera de esas dos jornadas, la compañía asegura que el 12101 mantiene su horario habitual en Sahagún y en el resto de paradas de su recorrido, lamenta las molestias y niega que detrás haya una modificación planificada del servicio.",
+        "La respuesta de Renfe llega después de que UPL en Sahagún denunciara el viernes la supresión de cuatro de las ocho frecuencias regionales previstas entre León, Palencia y Valladolid, y pidiera a la compañía que trajera unidades de otros depósitos para garantizar el servicio."
+      ]
+    }
+  },
+  {
     "municipality_slug": "medina-de-rioseco",
     "municipality_name": "Medina de Rioseco",
     "title": "El Museo Temporal de Belenes da paso a nuevas citas de la Navidad en Medina de Rioseco",
