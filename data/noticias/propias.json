@@ -1,5 +1,60 @@
 [
   {
+    "municipality_slug": "escobar-de-campos",
+    "municipality_name": "Escobar de Campos",
+    "title": "León y Escobar de Campos, los dos extremos demográficos de la provincia, se sientan a la mesa",
+    "source_type": "radar_local",
+    "url_original": "https://sahagundigital.com/art/17980/leon-y-escobar-de-campos-los-dos-extremos-demograficos-de-la-provincia-se-sientan-a-la-mesa",
+    "published_at": "2026-12-22",
+    "detected_at": "2026-12-22T13:53:14.157116+00:00",
+    "hash": "57960391469cf5e9f7fa4c5f16c5ec2578f6b4711c680abc83d4642808e98de5",
+    "confidence": "medium",
+    "requires_review": false,
+    "estado": "publicado",
+    "metadata": {
+      "fuente": "Sahagún Digital",
+      "fuente_slug": "sahagundigital",
+      "scraper": "SCR-016"
+    },
+    "redaccion": {
+      "titular": "El alcalde de Escobar de Campos comparte mesa navideña con el de León",
+      "entradilla": "Francisco Javier Vega, regidor del municipio menos poblado de la provincia, coincidió el viernes con José Antonio Díez, alcalde de León, en la comida de Navidad de la Peña Quinielística, celebrada en el restaurante Ezequiel de Villamanín.",
+      "cuerpo": [
+        "La escena da para sobremesa: en la misma mesa, el alcalde del pueblo con menos habitantes de la provincia y el de la ciudad más grande. Francisco Javier Vega Fernández, regidor de Escobar de Campos y del PP, y José Antonio Díez Díaz, alcalde de León y del PSOE, estuvieron entre los invitados a la comida de hermandad que la Peña Quinielística organiza cada Navidad, según informa Sahagún Digital.",
+        "El encuentro se celebró el viernes en el restaurante Ezequiel de Villamanín y reunió, como viene siendo habitual, a empresarios, profesionales y cargos municipales a los que une la amistad y el trato de años.",
+        "Ni las diferencias de tamaño de sus municipios ni las de siglas impidieron la conversación. La jornada, cuenta el mismo medio, se desarrolló en un ambiente cordial y navideño, con cocina leonesa y tertulia, en una cita que la peña mantiene edición tras edición."
+      ]
+    }
+  },
+  {
+    "municipality_slug": "sahagun",
+    "municipality_name": "Sahagún",
+    "title": "Mercadillo navideño en Sahagún",
+    "source_type": "radar_local",
+    "url_original": "https://sahagundigital.com/art/17984/mercadillo-navideno-en-sahagun",
+    "published_at": "2026-12-22",
+    "detected_at": "2026-12-22T13:53:01.653995+00:00",
+    "hash": "0bf9d67af311f8745fee6f532d99078b534d12310ec99feb5dd74c9eb7914df7",
+    "confidence": "medium",
+    "requires_review": false,
+    "estado": "publicado",
+    "metadata": {
+      "fuente": "Sahagún Digital",
+      "fuente_slug": "sahagundigital",
+      "scraper": "SCR-016"
+    },
+    "redaccion": {
+      "titular": "Un mercadillo artesano llevará la Navidad a la Avenida Fernando de Castro de Sahagún",
+      "entradilla": "Media docena de puestos se instalarán el sábado 26 y el domingo 27 de diciembre, a partir de las 18:30 horas, junto a la estación de tren. La iniciativa parte de los propios vecinos.",
+      "cuerpo": [
+        "Sahagún tendrá estas fiestas un punto navideño fuera del centro. La Avenida Fernando de Castro acogerá un mercadillo de artesanía los días 26 y 27 de diciembre, con apertura a partir de las seis y media de la tarde, según informa Sahagún Digital.",
+        "Serán alrededor de seis puestos, repartidos entre los números 2 y 14 de la avenida, a pocos metros de la estación de tren. Lo que se ofrece es artesanía y producto hecho a mano, y el escenario lo pone el propio barrio: son los vecinos quienes han montado la iluminación para la ocasión y quienes han impulsado la idea.",
+        "Alrededor de los puestos habrá música y actividades para que la tarde dé de sí, además de chocolate, vino caliente y sopas de ajo. Del avituallamiento se encargarán los jóvenes del Instituto de Educación Secundaria de Sahagún.",
+        "El programa incluye también el sorteo de una experiencia y otras propuestas pensadas para que la gente se quede un rato más. La idea, cuenta el medio sahagunense, es convertir durante dos tardes esta zona en un pequeño lugar de encuentro, compra y conversación."
+      ]
+    }
+  },
+  {
     "municipality_slug": "villacarralon",
     "municipality_name": "Villacarralón",
     "title": "Villacarralón celebra con éxito la primera Feria del Juego Antiguo y la Memoria",
