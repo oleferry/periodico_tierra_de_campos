@@ -1,5 +1,63 @@
 [
   {
+    "municipality_slug": "fuentes-de-nava",
+    "municipality_name": "Fuentes de Nava",
+    "title": "Cuatro proyectos para Fuentes de Nava, Grijota, Villamuriel y Saldaña movilizarán 5,38 millones de euros de la Diputación",
+    "source_type": "radar_local",
+    "url_original": "https://www.elnortedecastilla.es/palencia/cuatro-proyectos-fuentes-nava-grijota-villamuriel-saldana-20261223071117-nt.html",
+    "published_at": "2026-12-23",
+    "detected_at": "2026-12-23T13:37:34.119438+00:00",
+    "hash": "5e49cde166bcfda12cbaa6f284b46c826b5681db474e02bd7d4fc95179c58b9a",
+    "confidence": "medium",
+    "requires_review": false,
+    "estado": "publicado",
+    "metadata": {
+      "fuente": "El Norte de Castilla",
+      "fuente_slug": "elnortedecastilla-palencia",
+      "scraper": "SCR-016"
+    },
+    "redaccion": {
+      "titular": "La Casa de la Cruz de Fuentes de Nava será sede permanente del taller diocesano de restauración",
+      "entradilla": "La Diputación de Palencia destinará 1,68 millones de euros al proyecto, que convertirá el edificio histórico en taller de restauración de bienes muebles y en espacio cultural y expositivo. Las obras tienen un plazo previsto de 20 meses.",
+      "cuerpo": [
+        "El convenio salió adelante en la Junta de Gobierno de la Diputación celebrada el lunes, según informa El Norte de Castilla, dentro de un paquete de cuatro acuerdos que suman 5,38 millones de euros. El de Fuentes de Nava es el de mayor volumen.",
+        "Las cuentas quedan así: el presupuesto global asciende a 2.142.145 euros. La Diputación pone 1.688.717, de los que 523.900 proceden de la Junta de Castilla y León y 1.164.817 de fondos propios provinciales; la Diócesis aporta otros 453.428 euros. El proyecto contempla levantar un edificio nuevo de 484 metros cuadrados para el taller de restauración y acondicionar los 437 metros cuadrados del inmueble histórico como salón cultural y sala de exposiciones.",
+        "La Casa de la Cruz se construyó entre los siglos XIV y XV, aunque su portada podría ser del XIII, y fue en origen la casa parroquial del pueblo. Está dentro del entorno de protección de la iglesia de Santa María, declarada Bien de Interés Cultural, y del conjunto histórico de la villa. Con los siglos ha servido de panera, de vivienda y de capilla de la cofradía de la Vera Cruz y de la Venerable Orden Tercera; también se le atribuye haber acogido una sinagoga durante la presencia judía en Tierra de Campos entre los siglos XII y XIV.",
+        "Diputación y Diócesis vienen colaborando desde 2014 en campañas anuales de restauración que han permitido recuperar más de 524 piezas de arte sacro de templos de toda la provincia. La idea ahora es dejar atrás las campañas temporales y contar con una instalación fija y especializada, que genere empleo cualificado en el medio rural y que abra el trabajo al público con propuestas como el Taller Abierto. El nuevo espacio expositivo se suma a la oferta del Museo Territorial Campos del Renacimiento y se encuadra en la Estrategia Turística Integral de Tierra de Campos.",
+        "Los otros tres convenios aprobados el lunes, según el mismo medio, son un pabellón polivalente en Grijota con 750.000 euros de la Diputación, una inversión de 2.824.844 euros en Saldaña para un Centro de Innovación Territorial y alojamiento compartido, y el festival Palencia Viva de Villamuriel de Cerrato."
+      ]
+    }
+  },
+  {
+    "municipality_slug": "almanza",
+    "municipality_name": "Almanza",
+    "title": "Almanza rehabilitará tres viviendas municipales para destinarlas al alquiler social",
+    "source_type": "radar_local",
+    "url_original": "https://sahagundigital.com/art/17988/almanza-rehabilitara-tres-viviendas-municipales-para-destinarlas-al-alquiler-social",
+    "published_at": "2026-12-23",
+    "detected_at": "2026-12-23T13:37:19.920474+00:00",
+    "hash": "4bd8b40a33aeea7135336abc714c6f2f9d9d3029ba4ba9ce4354c46469b77c00",
+    "confidence": "medium",
+    "requires_review": false,
+    "estado": "publicado",
+    "metadata": {
+      "fuente": "Sahagún Digital",
+      "fuente_slug": "sahagundigital",
+      "scraper": "SCR-016"
+    },
+    "redaccion": {
+      "titular": "Almanza recibirá 135.000 euros de la Junta para rehabilitar tres casas municipales y alquilarlas",
+      "entradilla": "El dinero llega a través del programa Rehabitare y permitirá poner en condiciones tres inmuebles propiedad del Ayuntamiento para destinarlos después a alquiler social.",
+      "cuerpo": [
+        "Almanza entra en el último reparto del programa Rehabitare con 135.000 euros de la Junta de Castilla y León. Con ese dinero el Ayuntamiento arreglará tres viviendas que son suyas y que ahora no se usan, con la idea de sacarlas luego en alquiler social. Lo publicó Sahagún Digital.",
+        "El alcalde, Javier Santiago Vélez, estuvo el martes en Valladolid en la reunión que la vicepresidenta segunda de la Junta, Isabel Blanco, mantuvo con los alcaldes de los 24 municipios que han entrado en esta convocatoria. Allí se formalizó la aceptación de las subvenciones.",
+        "La convocatoria mueve en total 3,1 millones de euros para recuperar 71 viviendas municipales vacías en siete provincias. En León, además de Almanza, está Onzonilla, con 180.000 euros; entre los dos pueblos suman 315.000.",
+        "La Junta defendió en ese encuentro que tener vivienda asequible es una de las claves para que la gente se quede en los pueblos. Según los datos que facilitaron, en la pasada legislatura se rehabilitaron cerca de 700 viviendas con este programa y una inversión de 42,3 millones, y ahora prevén otros 25,5 millones para 264 inmuebles más.",
+        "El año que viene se suma además una variante para propietarios particulares, el llamado Rehabitare privado, con 3,6 millones previstos para actuar sobre unas 120 viviendas vacías e incorporarlas al alquiler social."
+      ]
+    }
+  },
+  {
     "municipality_slug": "escobar-de-campos",
     "municipality_name": "Escobar de Campos",
     "title": "León y Escobar de Campos, los dos extremos demográficos de la provincia, se sientan a la mesa",
