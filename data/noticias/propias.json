@@ -1,5 +1,62 @@
 [
   {
+    "municipality_slug": "sahagun",
+    "municipality_name": "Sahagún",
+    "title": "Programa de actividades navideñas de Sahagún",
+    "source_type": "radar_local",
+    "url_original": "https://sahagundigital.com/art/17987/programa-de-actividades-navidenas-de-sahagun",
+    "published_at": "2026-12-24",
+    "detected_at": "2026-12-24T13:43:31.531805+00:00",
+    "hash": "d826b289047559136d7f8873985a488654262e3e5008e9d29547ddcd0886cf27",
+    "confidence": "medium",
+    "requires_review": false,
+    "estado": "publicado",
+    "metadata": {
+      "fuente": "Sahagún Digital",
+      "fuente_slug": "sahagundigital",
+      "scraper": "SCR-016"
+    },
+    "redaccion": {
+      "titular": "Sahagún encara el final de la Navidad con conciertos, San Silvestre y mercadillo",
+      "entradilla": "El programa navideño de la villa sigue adelante estos días con música en el auditorio y en las dos residencias, la carrera de San Silvestre y un mercadillo en la avenida Fernando de Castro.",
+      "cuerpo": [
+        "La borrasca Diane dejó el pasado fin de semana a buena parte del país en alerta por viento y lluvia, pero en Sahagún no bastó para desmontar la agenda navideña: danza, deporte, motos y las visitas de Papá Noel y la Vieja del Monte llenaron las calles de críos y de no tan críos, según informa Sahagún Digital.",
+        "Lo que queda por delante empieza mañana mismo, día de Navidad: la Agrupación Musical de Sahagún toca a las 20:00 horas en el auditorio municipal, una cita que ya es fija en estas fechas y en la que la formación repasa parte de su repertorio.",
+        "El sábado 26 el mercado semanal se celebrará por la mañana en su horario de siempre, y por la tarde llega la San Silvestre 2026, con salida a las 17:30 horas desde la Plaza Mayor. Ese mismo sábado y el domingo 27, los puestos del mercadillo navideño abrirán a partir de las 18:30 horas en la avenida Fernando de Castro.",
+        "El domingo 27 la Agrupación Musical se acercará a las dos residencias de mayores de la villa: a las 11:00 horas en el Hogar San José y a las 12:00 en Virgen Peregrina. La jornada se cierra con dos pases de cine, a las 17:30 y a las 20:00 horas. Antes, según el programa recogido por Sahagún Digital, ya habían pasado por ambas residencias el Coro Facundino y la cantante Sara Bureba."
+      ]
+    }
+  },
+  {
+    "municipality_slug": "san-pedro-de-latarce",
+    "municipality_name": "San Pedro de Latarce",
+    "title": "Alegría compartida en San Pedro de Latarce: «Le ha tocado a todo el mundo»",
+    "source_type": "radar_local",
+    "url_original": "https://www.elnortedecastilla.es/valladolid/provincia/225-millones-tercer-premio-viajan-benavente-san-20261222202201-nt.html",
+    "published_at": "2026-12-22",
+    "detected_at": "2026-12-24T13:43:08.485072+00:00",
+    "hash": "011d3037389c6fc818c42738898ed78c2ec6e328761f7b36cff4d94f19adac82",
+    "confidence": "medium",
+    "requires_review": false,
+    "estado": "publicado",
+    "metadata": {
+      "fuente": "El Norte de Castilla",
+      "fuente_slug": "elnortedecastilla-valladolid",
+      "scraper": "SCR-016"
+    },
+    "redaccion": {
+      "titular": "El tercer premio de la Lotería de Navidad deja 22,5 millones en San Pedro de Latarce",
+      "entradilla": "El supermercado Juárez había repartido 450 décimos del 65539 en un pueblo de unos 400 vecinos. El premio, de 50.000 euros al décimo, ha caído muy repartido entre sampedrines y gente de los pueblos de alrededor.",
+      "cuerpo": [
+        "Que el 22 de diciembre se le haga corto a un pueblo de 400 habitantes no pasa todos los años. En San Pedro de Latarce han caído 22,5 millones de euros del tercer premio, el 65539, porque el supermercado, estanco y ferretería Juárez tenía vendidos 450 décimos de ese número, según informa El Norte de Castilla. A 50.000 euros cada uno.",
+        "Los décimos venían de la administración número uno de Benavente, que había consignado las 205 series del número: en total, 102,5 millones en premios. Al establecimiento de San Pedro acuden a comprar también vecinos de otros pueblos de la comarca, así que la suerte se ha esparcido por el entorno. Para el negocio, abierto en 1962, es el primer premio grande después de medio siglo trayendo lotería de Benavente, cuenta el mismo diario.",
+        "El número salió poco antes de la una. Muchos vecinos se enteraron en la sala de cultura, durante la gala de Navidad del colegio, y de ahí la cosa derivó en claxon, en recorrido por los bares del pueblo —La Plaza, el pub Encuadro, el bar de los jubilados— y en un final de fiesta en el mesón El Harreñal. El Norte recoge también la otra cara: una vecina que no jugaba ningún décimo se echó a llorar entre la celebración.",
+        "El alcalde, Gonzalo Domínguez, está entre los agraciados y recibió la noticia en la carretera, trabajando como transportista. Según sus declaraciones al diario, lo que más valora es lo que puede suponer para la gente joven del pueblo que está empezando algún negocio: el premio, dice, les va a permitir respirar.",
+        "Detrás de cada décimo hay planes distintos, y en el reportaje de El Norte de Castilla aparecen unos cuantos: pagar lo que queda de un piso, invertir en una explotación agrícola, levantar una casa, quitarse las letras de un camión. Y, en algún caso, la respuesta de que todavía no se lo creen."
+      ]
+    }
+  },
+  {
     "municipality_slug": "fuentes-de-nava",
     "municipality_name": "Fuentes de Nava",
     "title": "Cuatro proyectos para Fuentes de Nava, Grijota, Villamuriel y Saldaña movilizarán 5,38 millones de euros de la Diputación",
