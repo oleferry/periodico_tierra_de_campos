@@ -1,5 +1,5 @@
 {
-  "posicion": 1,
+  "posicion": 2,
   "historial": {
     "dos-plantas-un-acuifero-el-agua-de-villafafila-que-la-confederacion-autoriza-y-la-comarca-discute": 0,
     "villarramiel-perdio-ocho-de-cada-diez-vecinos-en-un-siglo-y-nadie-firmo-la-orden": 1,
@@ -8,7 +8,8 @@
     "que-esconde-el-dinero-publico-que-llega-a-tierra-de-campos-32-ayudas-470-973-euros-y-un-solo-convenio-que-se-lleva-la-mayoria": 1,
     "semana-2026-48": 2,
     "semana-2026-49": 0,
-    "semana-2026-51": 1
+    "semana-2026-51": 1,
+    "semana-2026-52": 2
   },
   "enviados": [
     "dos-plantas-un-acuifero-el-agua-de-villafafila-que-la-confederacion-autoriza-y-la-comarca-discute",
@@ -18,6 +19,7 @@
     "que-esconde-el-dinero-publico-que-llega-a-tierra-de-campos-32-ayudas-470-973-euros-y-un-solo-convenio-que-se-lleva-la-mayoria",
     "semana-2026-48",
     "semana-2026-49",
-    "semana-2026-51"
+    "semana-2026-51",
+    "semana-2026-52"
   ]
 }
