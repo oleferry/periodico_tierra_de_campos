@@ -1,5 +1,60 @@
 [
   {
+    "municipality_slug": "grajal-de-campos",
+    "municipality_name": "Grajal de Campos",
+    "title": "La leyenda de San Nicolás cobra vida al compás de medio centenar de instrumentos en Grajal de Campos",
+    "source_type": "radar_local",
+    "url_original": "https://sahagundigital.com/art/18006/la-leyenda-de-san-nicolas-cobra-vida-al-compas-de-medio-centenar-de-instrumentos-en-grajal-de-campos",
+    "published_at": "2027-01-01",
+    "detected_at": "2027-01-01T14:55:07.290406+00:00",
+    "hash": "15daa8aa56058ecf2fc226fba0b8eda27a115a432d6388558179a629707217e4",
+    "confidence": "medium",
+    "requires_review": false,
+    "estado": "publicado",
+    "metadata": {
+      "fuente": "Sahagún Digital",
+      "fuente_slug": "sahagundigital",
+      "scraper": "SCR-016"
+    },
+    "redaccion": {
+      "titular": "Grajal de Campos acoge el domingo un cuento navideño con banda de música en directo",
+      "entradilla": "La Banda de Música Reino de León lleva al pueblo 'Un cuento por Navidad', un espectáculo para todas las edades que empieza a las 17:30 horas del 3 de enero.",
+      "cuerpo": [
+        "Música y cuento a la vez. Eso es lo que propone la Banda de Música Reino de León este domingo, 3 de enero, en Grajal de Campos, en una cita familiar que organiza el Ayuntamiento, según informa Sahagún Digital.",
+        "Un narrador irá contando la leyenda de San Nicolás y de dónde viene la figura de Santa Claus, mientras los músicos tocan en directo. No es, por tanto, un concierto al uso, y está pensado para que lo disfruten tanto los pequeños como los mayores.",
+        "La banda reúne a más de medio centenar de músicos y actúa dentro y fuera de la provincia. Además de música sinfónica y obras escritas para banda, prepara espectáculos temáticos como este, con los que quiere llegar a públicos distintos."
+      ]
+    }
+  },
+  {
+    "municipality_slug": "almanza",
+    "municipality_name": "Almanza",
+    "title": "Sahagún y Almanza suman cinco citas en el calendario oficial de ferias de 2027",
+    "source_type": "radar_local",
+    "url_original": "https://sahagundigital.com/art/18012/sahagun-y-almanza-suman-cinco-citas-en-el-calendario-oficial-de-ferias-de-2027",
+    "published_at": "2027-01-01",
+    "detected_at": "2027-01-01T14:54:57.089734+00:00",
+    "hash": "5f54bac56ba5a8a42482340faa9c8505eb3568690b7ed4c6a8c89f56f6776e3d",
+    "confidence": "medium",
+    "requires_review": false,
+    "estado": "publicado",
+    "metadata": {
+      "fuente": "Sahagún Digital",
+      "fuente_slug": "sahagundigital",
+      "scraper": "SCR-016"
+    },
+    "redaccion": {
+      "titular": "Almanza abrirá y cerrará el calendario oficial de ferias de la comarca en 2027",
+      "entradilla": "La Feria de los Cuentos, en mayo, y la Feria Mercado Artesanal de Navidad, desde noviembre, figuran en la lista de ferias comerciales aprobada por la Junta para este año.",
+      "cuerpo": [
+        "Almanza ya tiene fechas oficiales para dos de sus ferias. La de los Cuentos será el 1 y 2 de mayo, y la Feria Mercado Artesanal de Navidad empezará el 20 de noviembre y se alargará hasta el 2 de enero de 2028.",
+        "Son la primera y la última de las cinco citas de la comarca incluidas en el calendario autonómico, según informa Sahagún Digital. Entre una y otra quedan el Festival de la Fresa, el 5 y 6 de junio; el Mercado Medieval y Encuentro de Juglares de Sahagún, del 16 al 18 de julio; y la Feria San Simón, del 29 al 31 de octubre.",
+        "La lista completa salió en el Bocyl el miércoles 30 de diciembre, con el visto bueno de la Dirección General de Comercio y Consumo. Suma 377 ferias en toda Castilla y León, y León es la provincia que más reúne: 103, por delante de las 90 de Salamanca. Las más numerosas son las de agroalimentación, con 149, y casi nueve de cada diez solicitudes partieron de ayuntamientos.",
+        "Puede haber cambios puntuales, así que conviene mirar las fechas antes de hacer planes. El calendario se puede consultar en la web de la Junta."
+      ]
+    }
+  },
+  {
     "municipality_slug": "sahagun",
     "municipality_name": "Sahagún",
     "title": "Programa de actividades navideñas de Sahagún",

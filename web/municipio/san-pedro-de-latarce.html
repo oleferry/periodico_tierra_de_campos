@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>San Pedro de Latarce — El Terracampino</title>
-<meta name="description" content="Noticias y tiempo de San Pedro de Latarce, Tierra de Campos.">
+<meta name="description" content="Hoy en San Pedro de Latarce, nublado: la máxima ronda los 9 y la mínima baja hasta 1. No se espera lluvia. Sopla viento fuerte. Riesgo de helada de ma">
 <link rel="canonical" href="https://www.elterracampino.es/municipio/san-pedro-de-latarce">
 
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"NewsMediaOrganization","@id":"https://www.elterracampino.es/#medio","name":"El Terracampino","url":"https://www.elterracampino.es/","logo":{"@type":"ImageObject","url":"https://www.elterracampino.es/assets/logo.png"},"sameAs":["https://www.facebook.com/profile.php?id=61592649658185","https://www.instagram.com/elterracampino/","https://t.me/elterracampino"],"ownershipFundingInfo":"https://www.elterracampino.es/aviso-legal"},{"@type":"WebSite","@id":"https://www.elterracampino.es/#web","url":"https://www.elterracampino.es/","name":"El Terracampino","inLanguage":"es-ES","publisher":{"@id":"https://www.elterracampino.es/#medio"}},{"@type":"WebPage","@id":"https://www.elterracampino.es/municipio/san-pedro-de-latarce","url":"https://www.elterracampino.es/municipio/san-pedro-de-latarce","name":"San Pedro de Latarce — El Terracampino","inLanguage":"es-ES","isPartOf":{"@id":"https://www.elterracampino.es/#web"},"about":{"@id":"https://www.elterracampino.es/municipio/san-pedro-de-latarce#lugar"}},{"@type":"Place","@id":"https://www.elterracampino.es/municipio/san-pedro-de-latarce#lugar","name":"San Pedro de Latarce","containedInPlace":[{"@type":"Place","name":"Tierra de Campos"},{"@type":"AdministrativeArea","name":"Provincia de Valladolid"}],"geo":{"@type":"GeoCoordinates","latitude":41.73556,"longitude":-5.32592}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Portada","item":"https://www.elterracampino.es/"},{"@type":"ListItem","position":2,"name":"San Pedro de Latarce","item":"https://www.elterracampino.es/municipio/san-pedro-de-latarce"}]}]}</script>
@@ -56,7 +56,7 @@
 <section class="tc-muni-hero"><div class="tc-wrap">
   <span class="tc-section-label">Tu pueblo</span>
   <h1>San Pedro de Latarce</h1>
-  <div class="tc-muni-meta"><span>Provincia de Valladolid</span><span>Actualizado: 31/12/2026</span></div>
+  <div class="tc-muni-meta"><span>Provincia de Valladolid</span><span>Actualizado: 1/01/2027</span></div>
   
 </div></section>
 
@@ -64,18 +64,59 @@
 
 <div class="tc-wrap tc-muni-grid">
   <main class="tc-muni-main">
-    <h2 class="tc-block-title">A ras de tierra — San Pedro de Latarce</h2>
-    <section class="tc-wrap tc-weather">
-  <span class="tc-section-label" style="color:var(--tc-azul-bop);">A ras de tierra — El tiempo hoy en San Pedro de Latarce</span>
-  <p class="tc-pieza-cuerpo">Ahora mismo no podemos darte el tiempo de San Pedro de Latarce: el servicio
-  meteorológico no responde. Vuelve a probar en un rato — se actualiza solo varias veces al día.</p>
-</section>
+    <h2 class="tc-block-title">A ras de tierra — El tiempo hoy en San Pedro de Latarce</h2>
+    <div class="tc-weather-hero">
+    <div class="tc-weather-now">
+      <span class="tc-weather-big tc-data" id="tc-weather-big-live">9°</span>
+      <span class="tc-weather-desc" id="tc-weather-desc-live">nublado</span>
+      <span class="tc-sello tc-sello--auto" id="tc-weather-sello-live">Automático · Open-Meteo</span>
+    </div>
+    <script>
+(function() {
+  var WMO = {0:"despejado",1:"casi despejado",2:"nubes y claros",3:"nublado",45:"niebla",48:"niebla helada",
+    51:"llovizna débil",53:"llovizna",55:"llovizna intensa",61:"lluvia débil",63:"lluvia",65:"lluvia fuerte",
+    66:"lluvia helada",67:"lluvia helada fuerte",71:"nieve débil",73:"nieve",75:"nieve intensa",77:"aguanieve",
+    80:"chubascos",81:"chubascos",82:"chubascos fuertes",85:"chubascos de nieve",86:"chubascos de nieve",
+    95:"tormenta",96:"tormenta con granizo",99:"tormenta fuerte con granizo"};
+  fetch("https://api.open-meteo.com/v1/forecast?latitude=41.73556&longitude=-5.32592&current=temperature_2m,weather_code&timezone=Europe%2FMadrid")
+    .then(function(r) { return r.ok ? r.json() : null; })
+    .then(function(d) {
+      if (!d || !d.current) return;
+      var big = document.getElementById("tc-weather-big-live");
+      var desc = document.getElementById("tc-weather-desc-live");
+      var sello = document.getElementById("tc-weather-sello-live");
+      if (big) big.textContent = Math.round(d.current.temperature_2m) + "°";
+      if (desc) desc.textContent = WMO[d.current.weather_code] || "tiempo variable";
+      if (sello) sello.textContent = "En vivo · Open-Meteo";
+    })
+    .catch(function() { /* si falla, se queda el dato del build — mejor eso que nada */ });
+})();
+</script>
+    <p class="tc-weather-article">Hoy en San Pedro de Latarce, nublado: la máxima ronda los 9 y la mínima baja hasta 1. No se espera lluvia. Sopla viento fuerte. Riesgo de helada de madrugada: protege los semilleros y las plantas delicadas. Mañana, nublado y hasta 14 grados.</p>
+    <span class="tc-section-label" style="color:var(--tc-azul-bop);">Los próximos días</span>
+    <div class="tc-days"><article class="tc-day">
+      <span class="tc-day-name">Sábado</span>
+      <h4 class="tc-day-titular">Sábado, sube el calor</h4>
+      <p class="tc-day-texto">Máxima de 14° y mínima de 6°, con nublado. Sopla viento fuerte.</p>
+      <span class="tc-day-temp tc-data">14° <span class="tc-day-min">6°</span></span>
+    </article><article class="tc-day">
+      <span class="tc-day-name">Domingo</span>
+      <h4 class="tc-day-titular">Domingo pasado por agua</h4>
+      <p class="tc-day-texto">Máxima de 9° y mínima de 4°, con lluvia débil. Puede llover (hasta 5.0 mm), con un 65% de probabilidad.</p>
+      <span class="tc-day-temp tc-data">9° <span class="tc-day-min">4°</span></span>
+    </article><article class="tc-day">
+      <span class="tc-day-name">Lunes</span>
+      <h4 class="tc-day-titular">Lunes, tiempo tranquilo</h4>
+      <p class="tc-day-texto">Máxima de 11° y mínima de 2°, con lluvia débil.</p>
+      <span class="tc-day-temp tc-data">11° <span class="tc-day-min">2°</span></span>
+    </article></div>
+  </div>
     
     <div class="tc-channel tc-channel--inline"><div class="tc-channel-inner">
       <div><h3 style="margin:0 0 4px;">Recibe las noticias de la comarca por Telegram</h3>
-      <p style="margin:0; font-size:.9rem;">Un mensaje al día con el tiempo y lo que pasa en los pueblos de Tierra de Campos —San Pedro de Latarce incluido—: plenos, ayudas, agenda y alguna historia de aquí.</p>
+      <p style="margin:0; font-size:.9rem;">El tiempo y lo que pasa en los pueblos de Tierra de Campos —San Pedro de Latarce incluido—: plenos, ayudas, agenda y alguna historia de aquí. Solo cuando hay algo que contar.</p>
       <p style="margin:6px 0 0; font-size:.85rem; color:var(--tc-texto-secundario);">Telegram es una aplicación gratuita, parecida a WhatsApp. Si no la tienes, al pulsar te pedirá instalarla.</p></div>
-      <div class="tc-channel-btns"><a class="tc-button" href="https://t.me/elterracampino" target="_blank" rel="noopener">Telegram</a> <a class="tc-button tc-button--ghost" href="https://wa.me/34695645395" target="_blank" rel="noopener">WhatsApp</a></div>
+      <div class="tc-channel-btns"><a class="tc-button" href="https://t.me/elterracampino" target="_blank" rel="noopener">Unirme al canal</a> <a class="tc-button tc-button--ghost" href="https://wa.me/34695645395" target="_blank" rel="noopener">Escribirnos por WhatsApp</a></div>
     </div></div>
     <h2 class="tc-block-title">Lo que pasa en San Pedro de Latarce</h2>
       <div class="tc-news-grid"><a class="tc-news" href="../noticia/011d3037389c6fc8.html" target="_self">
@@ -130,14 +171,14 @@
 </section>
     <div class="tc-card"><h3>Fotos de San Pedro de Latarce</h3>
       <p class="tc-pieza-cuerpo">Todavía no hay fotos publicadas de San Pedro de Latarce.</p>
-      <p style="margin:10px 0 6px;"><span class="tc-button">Manda la primera foto</span></p>
-      <p class="tc-item-meta">Las fotos las mandan los vecinos por Telegram y se publican tras revisión.</p></div>
+      <p style="margin:10px 0 6px;"><a class="tc-button" href="https://t.me/Elterracampinobot" target="_blank" rel="noopener">Manda la primera foto</a></p>
+      <p class="tc-item-meta">Se mandan por Telegram, a nuestro buzón de fotos, y se publican tras revisión.</p></div>
     
     
     <div class="tc-card"><h3>Negocios de aquí · Tablón</h3>
       <p class="tc-pieza-cuerpo">Traspasos, alquiler de locales y de viviendas, aperturas y comercios de San Pedro de Latarce. Todavía no hay anuncios publicados.</p>
-      <p style="margin:10px 0 6px;"><span class="tc-button">Publicar un anuncio</span></p>
-      <p class="tc-item-meta">Los anuncios los envían vecinos y comercios y se publican tras revisión. No se inventan.</p></div>
+      <p style="margin:10px 0 6px;"><a class="tc-button" href="https://wa.me/34695645395?text=Hola%2C%20quiero%20publicar%20un%20anuncio%20en%20el%20tabl%C3%B3n%20de%20San%20Pedro%20de%20Latarce%3A%20" target="_blank" rel="noopener">Publicar un anuncio</a></p>
+      <p class="tc-item-meta">Nos lo mandas por WhatsApp y se publica tras revisarlo. No se inventan anuncios.</p></div>
   </main>
   <aside class="tc-muni-side">
     
@@ -251,6 +292,13 @@ document.addEventListener("DOMContentLoaded", function() {
   // decide si se queda, y taparle el titular antes de haber leído tres frases
   // es pedirle el correo antes de haberle dado nada.
   if (document.querySelector(".tc-blog-articulo")) return;
+  // Ni a quien viene a ver o mandar una esquela, a buscar compañía o a
+  // escribirnos: está a otra cosa, y más importante.
+  if (/[/](esquela|acompanar|archivo-enviar|chivatazo|cartel)/.test(location.pathname)) return;
+  // Solo cuando abre una página DISTINTA de la primera (recargar no cuenta).
+  var primera = localStorage.getItem("tc_primera_pagina");
+  if (!primera) localStorage.setItem("tc_primera_pagina", location.pathname);
+  if (!primera || primera === location.pathname) return;
   setTimeout(function() {
     overlay.classList.add("tc-popup-overlay--visible");
     // Bloquear el scroll de detrás: si no, la página se movía por debajo del

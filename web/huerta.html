@@ -191,6 +191,13 @@ document.addEventListener("DOMContentLoaded", function() {
   // decide si se queda, y taparle el titular antes de haber leído tres frases
   // es pedirle el correo antes de haberle dado nada.
   if (document.querySelector(".tc-blog-articulo")) return;
+  // Ni a quien viene a ver o mandar una esquela, a buscar compañía o a
+  // escribirnos: está a otra cosa, y más importante.
+  if (/[/](esquela|acompanar|archivo-enviar|chivatazo|cartel)/.test(location.pathname)) return;
+  // Solo cuando abre una página DISTINTA de la primera (recargar no cuenta).
+  var primera = localStorage.getItem("tc_primera_pagina");
+  if (!primera) localStorage.setItem("tc_primera_pagina", location.pathname);
+  if (!primera || primera === location.pathname) return;
   setTimeout(function() {
     overlay.classList.add("tc-popup-overlay--visible");
     // Bloquear el scroll de detrás: si no, la página se movía por debajo del

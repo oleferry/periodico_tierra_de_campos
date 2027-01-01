@@ -64,7 +64,21 @@
   <p class="tc-item-meta" style="margin-top:12px;">Fuente:
   <a href="https://lonjavalladolidpalencia.com/cereales/" target="_blank" rel="noopener">Lonja de Valladolid y Palencia</a>.
   Los precios son orientativos y no sustituyen a la cotización oficial de cada sesión.</p>
-  
+  <h2 class="tc-blog-subtitulo">El agua embalsada</h2>
+  <p class="tc-articulo-parrafo">Los embalses que riegan la comarca están al
+  <strong>42%</strong> de su capacidad (745 hm³ de
+  1768): un 26,1% menos que el año pasado y un 22,0% menos que la media de los diez últimos años. Datos del jueves, 31 de diciembre de 2026.</p>
+  <div style="overflow-x:auto;">
+  <table class="tc-tabla-lonja" style="width:100%; border-collapse:collapse;">
+    <thead><tr><th style="text-align:left;">Sistema</th><th style="text-align:left;">Embalsado</th><th style="text-align:left;">Llenado</th></tr></thead>
+    <tbody><tr><td>Esla y Órbigo</td><td>540 hm³</td><td>42%</td></tr><tr><td>Carrión</td><td>59 hm³</td><td>36%</td></tr><tr><td>Pisuerga</td><td>147 hm³</td><td>46%</td></tr></tbody>
+  </table>
+  </div>
+  <p class="tc-item-meta">Sistemas Esla-Órbigo (riega la Tierra de Campos leonesa y, por el Esla,
+  Villalpando), Carrión (Carrión, Villada, Paredes, Becerril, Fuentes de Nava) y Pisuerga (que
+  alimenta el Canal de Castilla y el Canal de Campos). Fuente:
+  <a href="https://sirca.chduero.es/tablas-estaciones/embalses" target="_blank" rel="noopener">SAIH de la
+  Confederación Hidrográfica del Duero</a>; datos provisionales sujetos a revisión.</p>
   <p class="tc-item-meta" style="margin-top:18px;"><a href="index.html">← Volver a portada</a></p>
 </div></article>
 <footer class="tc-footer"><div class="tc-wrap">
@@ -167,6 +181,13 @@ document.addEventListener("DOMContentLoaded", function() {
   // decide si se queda, y taparle el titular antes de haber leído tres frases
   // es pedirle el correo antes de haberle dado nada.
   if (document.querySelector(".tc-blog-articulo")) return;
+  // Ni a quien viene a ver o mandar una esquela, a buscar compañía o a
+  // escribirnos: está a otra cosa, y más importante.
+  if (/[/](esquela|acompanar|archivo-enviar|chivatazo|cartel)/.test(location.pathname)) return;
+  // Solo cuando abre una página DISTINTA de la primera (recargar no cuenta).
+  var primera = localStorage.getItem("tc_primera_pagina");
+  if (!primera) localStorage.setItem("tc_primera_pagina", location.pathname);
+  if (!primera || primera === location.pathname) return;
   setTimeout(function() {
     overlay.classList.add("tc-popup-overlay--visible");
     // Bloquear el scroll de detrás: si no, la página se movía por debajo del
