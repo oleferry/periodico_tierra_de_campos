@@ -203,7 +203,7 @@ Es la pieza central del proyecto, más que `ia.py`. Para cada `doc`, en orden:
 
 ### 4.3. Dos niveles de modelo (`sitegen/ia.py`)
 
-- **`MODELO_MECANICO`** (Haiku 4.5, barato): tareas mecánicas sin criterio
+- **`MODELO_MECANICO`** (Haiku 5.5, barato): tareas mecánicas sin criterio
   editorial que proteger — el parte del tiempo, la moderación de comentarios.
 - **Modelo editorial** (Opus, vía `_model()`): todo lo que lleva juicio —
   `redactar_pleno()`, `redactar_ayuda()`, `redactar_investigacion()`,
@@ -509,7 +509,7 @@ plenos de semanas atrás).
    `ia-cache-${{ github.run_id }}`) — con diferencia la de mayor impacto,
    ~80-90% del gasto. En un día normal solo hay unas pocas noticias nuevas
    que pagar.
-2. **Modelo barato para lo mecánico** — `MODELO_MECANICO` (Haiku 4.5) para el
+2. **Modelo barato para lo mecánico** — `MODELO_MECANICO` (hoy Haiku 5.5) para el
    parte del tiempo y la moderación de comentarios: transformaciones de datos
    a texto sin criterio editorial que proteger.
 3. **Esfuerzo bajo en titulares del feed** — `ESFUERZO_BAJO`, ~100 llamadas

@@ -29,6 +29,7 @@ específico de este proyecto.
 ```bash
 python -m sitegen.build              # regenera TODO el sitio en web/ (~8-20 min)
 python -m scrapers.<nombre> --dry-run # prueba un scraper aislado, sin escribir
+python -m scripts.salud build.log --dry-run  # qué fuentes están caídas, según un log
 python -m bot.telegram_bot           # bot en local — ¡parar antes el de Railway!
 ```
 
@@ -75,6 +76,10 @@ por ahí; `ia.py` solo tiene los prompts y decide el modelo.
 `ScraperError`, el build imprime `aviso: ...` y sigue sin ella. Nunca dejar que
 un scraper tumbe el build. El precio es que **los fallos son silenciosos**:
 revisar los `aviso:` del log, no solo que el build salga en verde.
+`scripts/salud.py` los lee en cada build y avisa al admin por Telegram cuando
+algo lleva días caído; **si añades una fuente, añádela a su lista `FUENTES`**.
+Lonja y embalses conservan el último dato bueno (`cache.o_ultimo_bueno`) cuando
+su web no responde.
 
 **Caché de IA** (`sitegen/cache.py`, en `data/cache/`, gitignorada): un JSON por
 namespace, clave por hash del contenido. Sin ella el build cuesta ~5× más, así
@@ -97,8 +102,11 @@ simultáneos se pisen). Nada es público hasta aprobarse.
 
 - **Web**: `git push` → **Vercel despliega solo** (raíz del proyecto = `web/`).
 - **Build diario**: GitHub Action (`.github/workflows/build-diario.yml`), 24/7.
-  Una ejecución cancelada por timeout **no avisa**: la web se queda sin
-  actualizar en silencio y además se pierde la caché de ese día. Desarrolla y
+  GitHub retrasa los horarios de este repo 6-11 h, así que hay varios `cron` y el
+  job `turno` decide: un build de madrugada (fecha y tiempo del día) y otro desde
+  mediodía (boletines de hoy y envíos de Telegram, solo de 9 a 22 h).
+  Si falla o se cancela por timeout avisa al admin por Telegram; además se pierde
+  la caché de ese día. Desarrolla y
   publica solo 2 pistas del radar al día (sin sucesos) y fusiona las
   investigaciones automáticas que nadie haya vetado en 48 h.
 - **Investigación semanal**: `.github/workflows/investigacion-semanal.yml`
@@ -108,6 +116,10 @@ simultáneos se pisen). Nada es público hasta aprobarse.
   Railway en EE. UU. y en Ámsterdam: timeout; desde una conexión doméstica
   española responde). Desde el Action siempre sale `aviso: BOP no disponible`:
   no es un fallo pasajero, no reintentar a ciegas.
+- **Los portales de plenos (sedelectronica.es) tampoco responden a GitHub** desde
+  el 2026-12-13. Las actas se traen y se redactan en local con
+  `python -m scripts.traer_plenos`; luego, commit de `data/plenos.json` (lleva
+  nuestras crónicas, no el texto de las actas).
 - **El bot NO se redespliega con `git push`**: su servicio de Railway no está
   conectado a GitHub. Hay que desplegarlo explícitamente. Tras desplegar aparece
   un conflicto 409 de long-polling mientras convive con la instancia vieja; se

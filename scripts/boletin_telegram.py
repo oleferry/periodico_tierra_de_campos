@@ -32,6 +32,7 @@ import os
 import sys
 from datetime import date, datetime, timezone
 from pathlib import Path
+from zoneinfo import ZoneInfo
 
 import requests
 from dotenv import load_dotenv
@@ -47,6 +48,7 @@ RESUMEN = ROOT / "data" / "boletin_hoy.json"
 ENVIADOS = ROOT / "data" / "boletin_enviados.json"
 BASE = "https://elterracampino.es"
 TIMEOUT = 30
+MADRID = ZoneInfo("Europe/Madrid")
 
 # Cuántas noticias entran como mucho. Un boletín largo se lee peor y en Telegram
 # se corta; si hay más, se remite a la web.
@@ -61,6 +63,14 @@ def cargar_enviados() -> set[str]:
         return set(json.loads(ENVIADOS.read_text(encoding="utf-8")).get("hashes", []))
     except (json.JSONDecodeError, OSError):
         return set()
+
+
+def enviado_hoy() -> bool:
+    try:
+        cuando = datetime.fromisoformat(json.loads(ENVIADOS.read_text(encoding="utf-8"))["actualizado"])
+    except (OSError, ValueError, KeyError):
+        return False
+    return cuando.astimezone(MADRID).date() == datetime.now(MADRID).date()
 
 
 def guardar_enviados(hashes: set[str]) -> None:
@@ -146,6 +156,12 @@ def main() -> int:
         print("No hay data/boletin_hoy.json — ¿se ha ejecutado el build?", file=sys.stderr)
         return 0
     datos = json.loads(RESUMEN.read_text(encoding="utf-8"))
+
+    # Desde 2027-01 hay dos builds al día y un aviso de AEMET vigente bastaba
+    # para mandar otro boletín: uno al día como mucho.
+    if not args.dry_run and not args.forzar and enviado_hoy():
+        print("El boletín de hoy ya se mandó.")
+        return 0
 
     enviados = cargar_enviados()
     nuevas = [n for n in datos.get("noticias", []) if n["hash"] not in enviados]

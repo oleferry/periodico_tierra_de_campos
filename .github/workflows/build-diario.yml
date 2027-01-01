@@ -15,8 +15,17 @@
 name: Build diario
 
 on:
+  # GitHub retrasa los horarios de este repo entre 6 y 11 horas: el de las 06:10
+  # UTC arranca entre las 13 y las 17. Con uno solo, hasta media tarde la web
+  # enseñaba la fecha y el tiempo de ayer. Por eso hay varios y el job `turno`
+  # decide cuál vale: uno de madrugada (fecha y tiempo del día) y otro desde el
+  # mediodía (boletines de hoy y envíos de Telegram). Los que sobran no hacen nada.
   schedule:
-    - cron: "10 6 * * *"   # 06:10 UTC ≈ 08:10 hora peninsular (varía una hora con el cambio de hora)
+    - cron: "23 19 * * *"
+    - cron: "41 21 * * *"
+    - cron: "17 0 * * *"
+    - cron: "10 6 * * *"
+    - cron: "10 11 * * *"   # por si algún día GitHub llega puntual
   workflow_dispatch: {}     # permite lanzarlo a mano desde la pestaña Actions
 
 concurrency:
@@ -24,8 +33,50 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
-  build:
+  turno:
     runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    outputs:
+      hacer: ${{ steps.t.outputs.hacer }}
+      primero: ${{ steps.t.outputs.primero }}
+      envios: ${{ steps.t.outputs.envios }}
+    steps:
+      - id: t
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TZ: Europe/Madrid
+        run: |
+          set -euo pipefail
+          hora=$((10#$(date +%H)))
+          medianoche=$(date -d "$(date +%F) 00:00" +%Y-%m-%dT%H:%M:%S%:z | sed 's/+/%2B/')
+          # Horas (de Madrid) a las que ya se ha publicado un build hoy.
+          gh api "repos/$GITHUB_REPOSITORY/commits?sha=main&since=$medianoche&per_page=100" \
+            --jq '.[] | select(.commit.message | startswith("Actualización diaria automática")) | .commit.committer.date' > hechos.txt
+          manana=0; tarde=0
+          while read -r f; do
+            if [ "$((10#$(date -d "$f" +%H)))" -lt 12 ]; then manana=1; else tarde=1; fi
+          done < hechos.txt
+          hacer=true
+          if [ "$GITHUB_EVENT_NAME" = schedule ]; then
+            if [ "$hora" -lt 4 ]; then hacer=false                         # aún sin prensa ni previsión del día
+            elif [ "$hora" -lt 12 ] && [ "$manana" = 1 ]; then hacer=false
+            elif [ "$tarde" = 1 ]; then hacer=false
+            fi
+          fi
+          primero=true; if [ -s hechos.txt ]; then primero=false; fi
+          # De noche no se manda nada a nadie.
+          envios=false; if [ "$hora" -ge 9 ] && [ "$hora" -lt 22 ]; then envios=true; fi
+          echo "Son las $hora h. Hoy: mañana=$manana tarde=$tarde → hacer=$hacer primero=$primero envios=$envios"
+          { echo "hacer=$hacer"; echo "primero=$primero"; echo "envios=$envios"; } >> "$GITHUB_OUTPUT"
+
+  build:
+    needs: turno
+    if: needs.turno.outputs.hacer == 'true'
+    runs-on: ubuntu-latest
+    env:
+      TZ: Europe/Madrid          # "hoy" es el de aquí, también de madrugada
+      PYTHONUNBUFFERED: "1"
     # 20 minutos se quedaban cortos: 3 de los 7 builds programados entre el
     # 2026-07-28 y el 2026-08-03 se cancelaron al chocar con el límite (20,3 /
     # 20,4 min) y varios más acabaron a 19,9 — al filo. La web se quedaba sin
@@ -42,11 +93,15 @@ jobs:
     permissions:
       contents: write        # para poder hacer push del sitio regenerado
       pull-requests: write   # para fusionar las investigaciones no vetadas
+      actions: read          # para saber si han fallado otros workflows (scripts/salud.py)
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event_name == 'schedule' && 'main' || github.ref }}
 
       - name: Publicar las investigaciones que nadie ha vetado en 48 h
-        if: github.ref == 'refs/heads/main'
+        # Solo en horario de envíos: se anuncian en el canal nada más publicarse.
+        if: github.ref == 'refs/heads/main' && needs.turno.outputs.envios == 'true'
         id: investigaciones
         # Las investigaciones automáticas (investigacion-semanal.yml) llegan como
         # PR con la etiqueta investigacion-auto. Si pasadas 48 h nadie la ha
@@ -126,7 +181,8 @@ jobs:
         run: python -m scrapers.radar_noticias --guardar || true
 
       - name: Desarrollar pistas del radar (2 al día, sin sucesos)
-        if: github.ref == 'refs/heads/main'
+        # Solo en el primer build del día: son 2 al día, no 2 por build.
+        if: github.ref == 'refs/heads/main' && needs.turno.outputs.primero == 'true'
         # Decisión del usuario (2026-09-17): convierte hasta 2 pistas al día en
         # piezas propias para la ficha de su pueblo, sin revisión humana. Pasan
         # antes dos filtros conservadores (palabras de suceso + clasificación con
@@ -138,7 +194,9 @@ jobs:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           LLM_PROVIDER: ${{ secrets.LLM_PROVIDER }}
           LLM_MODEL: ${{ secrets.LLM_MODEL }}
-        run: python -m scripts.desarrollar_pista --auto 2
+        run: |
+          set -o pipefail
+          python -m scripts.desarrollar_pista --auto 2 2>&1 | tee "$RUNNER_TEMP/pistas.log"
 
       - name: Reconstruir el sitio
         env:
@@ -148,7 +206,9 @@ jobs:
           LLM_PROVIDER: ${{ secrets.LLM_PROVIDER }}
           LLM_MODEL: ${{ secrets.LLM_MODEL }}
           TC_VOLCADO_PORTADA: ${{ github.ref != 'refs/heads/main' && 'data/volcado_portada.pkl' || '' }}
-        run: python -m sitegen.build
+        run: |
+          set -o pipefail
+          python -m sitegen.build 2>&1 | tee "$RUNNER_TEMP/build.log"
 
       - name: Guardar el volcado de la portada (solo builds de prueba)
         if: github.ref != 'refs/heads/main'
@@ -159,7 +219,7 @@ jobs:
           retention-days: 7
 
       - name: Boletín diario en el canal de Telegram
-        if: github.ref == 'refs/heads/main'
+        if: github.ref == 'refs/heads/main' && needs.turno.outputs.envios == 'true'
         # Va DESPUÉS del build (necesita data/boletin_hoy.json, que escribe él) y
         # con continue-on-error a propósito: que Telegram esté caído no puede
         # impedir que el sitio se publique. Si no hay nada nuevo, el script no
@@ -171,7 +231,7 @@ jobs:
         run: python -m scripts.boletin_telegram
 
       - name: Newsletter de la última investigación por Telegram
-        if: github.ref == 'refs/heads/main'
+        if: github.ref == 'refs/heads/main' && needs.turno.outputs.envios == 'true'
         # Solo manda algo si hay una investigación en web/blog/ que no se haya
         # empaquetado ya (data/newsletter_banners_estado.json lleva la cuenta,
         # y se versiona a propósito). Va al admin en privado, nunca al canal:
@@ -189,13 +249,25 @@ jobs:
         # salía. Los viernes arma el correo con lo de los últimos siete días y lo
         # manda al administrador por Telegram, como zip para MailerLite. El resto
         # de días no hace nada. Va tras el build: lee web/datos/ultimas.json.
-        if: github.ref == 'refs/heads/main'
+        if: github.ref == 'refs/heads/main' && needs.turno.outputs.envios == 'true'
         continue-on-error: true
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           ADMIN_TELEGRAM_ID: ${{ secrets.ADMIN_TELEGRAM_ID }}
         run: python -m scripts.semana_terracampina --auto
+
+      - name: Parte de salud al administrador
+        # Las fuentes caídas y la IA bloqueada no ponen el build en rojo; esto lo
+        # cuenta en privado por Telegram, solo cuando hay algo nuevo que contar.
+        if: github.ref == 'refs/heads/main' && needs.turno.outputs.envios == 'true'
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          ADMIN_TELEGRAM_ID: ${{ secrets.ADMIN_TELEGRAM_ID }}
+          IA_TOPE_USD: ${{ vars.IA_TOPE_USD }}
+        run: python -m scripts.salud "$RUNNER_TEMP/build.log" "$RUNNER_TEMP/pistas.log"
 
       - name: Publicar si hay cambios
         run: |
@@ -245,3 +317,21 @@ jobs:
               sleep 30
             done
           done
+
+  avisar-fallo:
+    # Un build en rojo o cancelado por tiempo no avisaba a nadie: la web se
+    # quedaba sin actualizar en silencio.
+    needs: [turno, build]
+    if: always() && github.ref == 'refs/heads/main' && contains(fromJSON('["failure", "cancelled"]'), needs.build.result) || (always() && github.ref == 'refs/heads/main' && needs.turno.result == 'failure')
+    runs-on: ubuntu-latest
+    permissions: {}
+    steps:
+      - env:
+          TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          ADMIN: ${{ secrets.ADMIN_TELEGRAM_ID }}
+          RESULTADO: ${{ needs.turno.result == 'failure' && 'failure' || needs.build.result }}
+          ENLACE: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          curl -sS --fail -o /dev/null "https://api.telegram.org/bot$TOKEN/sendMessage" \
+            --data-urlencode "chat_id=$ADMIN" \
+            --data-urlencode "text=🔴 El build de El Terracampino ha acabado en «$RESULTADO» y la web no se ha actualizado: $ENLACE"

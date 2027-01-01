@@ -128,9 +128,11 @@ def _fecha_sesion_de_titulo(titulo: str) -> str | None:
     return None
 
 
-# Tope de texto extraído por acta que se manda a la IA: las actas de estos
-# plenos son de pocas páginas, esto es margen de sobra sin disparar el coste.
-MAX_TEXTO_ACTA = 12000
+# Tope de texto por acta que se manda a la IA. Con 12.000 (hasta 2027-01-01) se
+# cortaban 11 de 23 actas: la de Sahagún tiene 66.910 caracteres y la crónica
+# salía del primer 18 %, sin la mitad de los acuerdos. Un acta larga entera
+# cuesta unos 0,10 $ y se redacta una sola vez.
+MAX_TEXTO_ACTA = 120000
 
 
 def _documento(session: requests.Session, preview_url: str) -> dict:
@@ -198,6 +200,20 @@ def _anio(texto: str) -> int | None:
     return int(m[-1]) if m else None
 
 
+def _esperar_listado(page, plazo: int) -> None:
+    # "attached" y no "visible": el primer .gIconLink es un icono sin tamaño.
+    page.wait_for_selector('a.gIconLink, a[href*="preview-document"]', state="attached", timeout=plazo)
+
+
+def _abrir(page, url: str) -> None:
+    """Abre el listado y espera a que haya carpetas o actas, no a "networkidle":
+    basta una petición de fondo que no acabe para agotar el plazo con la página
+    ya pintada. Sin reintento: desde GitHub la sede no contesta (ver
+    scripts/traer_plenos.py) y cada intento son minutos de build."""
+    page.goto(url, wait_until="domcontentloaded", timeout=25000)
+    _esperar_listado(page, 20000)
+
+
 def _listar_documentos(listado_url: str, anios: int) -> list[dict]:
     """Usa un navegador real para recoger (título, enlace a preview-document)
     de las actas recientes. Ver docstring del módulo: esta parte no se puede
@@ -218,7 +234,7 @@ def _listar_documentos(listado_url: str, anios: int) -> list[dict]:
             browser = p.chromium.launch()
             try:
                 page = browser.new_page(user_agent=USER_AGENT)
-                page.goto(listado_url, wait_until="networkidle", timeout=30000)
+                _abrir(page, listado_url)
                 _expandir(page)
                 for d in _docs(page):
                     anio = _anio(d["texto"])
@@ -230,11 +246,16 @@ def _listar_documentos(listado_url: str, anios: int) -> list[dict]:
                     anio = _anio(texto)
                     if anio is None or anio < desde:
                         continue
-                    with page.expect_navigation(wait_until="networkidle", timeout=20000):
+                    with page.expect_navigation(wait_until="load", timeout=30000):
                         page.click(f"text={texto}", timeout=10000)
+                    try:
+                        _esperar_listado(page, 5000)
+                    except PlaywrightTimeout:
+                        pass  # carpeta vacía: no es un fallo
                     _expandir(page)
                     encontrados.extend(_docs(page))
-                    page.go_back(wait_until="networkidle", timeout=20000)
+                    page.go_back(wait_until="load", timeout=30000)
+                    _esperar_listado(page, 20000)
             finally:
                 browser.close()
     except PlaywrightError as exc:

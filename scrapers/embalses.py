@@ -5,9 +5,11 @@ abstracto: marca la campaña de riego del año y es conversación de bar en vera
 La Confederación Hidrográfica del Duero publica los datos semanales de todos sus
 embalses; aquí se filtran los sistemas que de verdad riegan la comarca.
 
-Fuente: saihduero.es/situacion-embalses. Su robots.txt solo bloquea /css/, /js/
-y /scss/. Los datos son provisionales y sujetos a revisión (lo advierte la
-propia CHD), así que se cita siempre la fecha y se enlaza al original.
+Fuente: SIRCA Duero (sirca.chduero.es), la web que sustituyó a saihduero.es a
+finales de 2026. La tabla la pinta JavaScript, así que se lee la misma API
+pública en JSON que usa esa página. No tiene robots.txt (da 404). Los datos son
+provisionales y sujetos a revisión (lo advierte la propia CHD), así que se cita
+siempre la fecha y se enlaza al original.
 
 Qué sistemas se miran y por qué (verificado el 2026-07-24):
   · LEÓN (SISTEMA ESLA Y ÓRBIGO) — riega la Tierra de Campos leonesa: Sahagún,
@@ -26,46 +28,40 @@ Uso:
 from __future__ import annotations
 
 import argparse
-import re
-import sys
+import json
 from datetime import date
-
-from bs4 import BeautifulSoup
 
 from scrapers.common import ERR_STRUCTURE, ScraperError, fetch
 
-URL = "https://www.saihduero.es/situacion-embalses"
+URL = "https://sirca.chduero.es/tablas-estaciones/embalses"  # la página, para enlazar
+API_URL = "https://sirca.chduero.es/api/reservoir-status"     # los datos que pinta esa página
 
 SISTEMAS_COMARCA = {
-    "LEÓN (SISTEMA ESLA Y ÓRBIGO)": "Esla y Órbigo",
-    "PALENCIA (SISTEMA CARRIÓN)": "Carrión",
-    "PALENCIA (SISTEMA PISUERGA)": "Pisuerga",
+    "León (Sistema Esla y Órbigo)": "Esla y Órbigo",
+    "Palencia (Sistema Carrión)": "Carrión",
+    "Palencia (Sistema Pisuerga)": "Pisuerga",
 }
 
-MESES = ["enero", "febrero", "marzo", "abril", "mayo", "junio", "julio",
-         "agosto", "septiembre", "octubre", "noviembre", "diciembre"]
 
-_FECHA_RE = re.compile(r"a d[íi]a\s+(\d{1,2})\s+de\s+(\w+)\s+de\s+(\d{4})", re.IGNORECASE)
-
-
-def _numero(txt: str) -> float | None:
-    """'1.288,4' -> 1288.4 (formato español). None si no es un número."""
-    limpio = (txt or "").strip().replace(".", "").replace(",", ".")
-    try:
-        return float(limpio)
-    except ValueError:
-        return None
+def _valor(x) -> float | None:
+    """{'value': 7.2, 'units': 'hm3'} -> 7.2. None si falta o no es un número."""
+    v = x.get("value") if isinstance(x, dict) else x
+    return float(v) if isinstance(v, (int, float)) and not isinstance(v, bool) else None
 
 
-def _fecha_datos(soup: BeautifulSoup) -> str | None:
-    m = _FECHA_RE.search(soup.get_text(" ", strip=True))
-    if not m:
-        return None
-    try:
-        mes = MESES.index(m.group(2).lower()) + 1
-        return date(int(m.group(3)), mes, int(m.group(1))).isoformat()
-    except (ValueError, IndexError):
-        return None
+def _fila(nombre: str, d: dict) -> dict | None:
+    vol = d.get("volume") or {}
+    actual, pct = _valor(vol.get("current")), _valor(vol.get("currentPercentage"))
+    if actual is None or pct is None:
+        return None  # sin dato de esa semana: se omite, no se pone un cero
+    return {
+        "nombre": nombre,
+        "capacidad_hm3": _valor(d.get("capacity")),
+        "actual_hm3": actual,
+        "actual_pct": pct,
+        "anio_anterior_hm3": _valor(vol.get("previousYear")),
+        "media_10_anios_hm3": _valor(vol.get("previous10YearsAverage")),
+    }
 
 
 def situacion() -> dict:
@@ -74,50 +70,29 @@ def situacion() -> dict:
     Cada sistema trae sus embalses y su total, con el volumen actual, el del año
     pasado y la media de los diez años anteriores — que es lo que permite decir
     si el año va bien o mal, en vez de soltar un hm3 sin contexto."""
-    soup = BeautifulSoup(fetch(URL), "html.parser")
-    tabla = soup.select_one("table")
-    if not tabla:
-        raise ScraperError(ERR_STRUCTURE, "No se encontró la tabla de embalses")
+    try:
+        datos = json.loads(fetch(API_URL))
+        fecha = date.fromisoformat(datos["date"]).isoformat()
+        grupos = datos["systemProvinces"]
+    except (ValueError, KeyError, TypeError) as exc:
+        raise ScraperError(ERR_STRUCTURE, f"Respuesta inesperada de SIRCA Duero: {exc}") from exc
 
     sistemas: list[dict] = []
-    actual: dict | None = None
-    for tr in tabla.select("tr"):
-        celdas = [td.get_text(" ", strip=True) for td in tr.select("th,td")]
-        if not celdas:
+    for g in grupos:
+        nombre = f"{g.get('province', '')} ({g.get('system', '')})"
+        if nombre not in SISTEMAS_COMARCA:
             continue
-
-        # Fila de cabecera de sistema: una sola celda con el nombre.
-        if len(celdas) == 1:
-            nombre = celdas[0].strip()
-            actual = None
-            if nombre in SISTEMAS_COMARCA:
-                actual = {"sistema": SISTEMAS_COMARCA[nombre], "nombre_oficial": nombre,
-                          "embalses": [], "total": None}
-                sistemas.append(actual)
-            continue
-
-        if actual is None or len(celdas) < 6:
-            continue
-
-        capacidad, hm3, pct, anio_ant, media10 = (_numero(c) for c in celdas[1:6])
-        if hm3 is None or pct is None:
-            continue
-        fila = {
-            "nombre": celdas[0].strip(),
-            "capacidad_hm3": capacidad,
-            "actual_hm3": hm3,
-            "actual_pct": pct,
-            "anio_anterior_hm3": anio_ant,
-            "media_10_anios_hm3": media10,
-        }
-        if fila["nombre"].lower() == "total":
-            actual["total"] = fila
-        else:
-            actual["embalses"].append(fila)
-
-    if not sistemas:
-        raise ScraperError(ERR_STRUCTURE, "No se reconoció ningún sistema de la comarca")
-    return {"fecha": _fecha_datos(soup), "sistemas": sistemas, "url": URL}
+        filas = [_fila(e.get("name", ""), e) for e in g.get("reservoirs") or []]
+        sistemas.append({
+            "sistema": SISTEMAS_COMARCA[nombre], "nombre_oficial": nombre,
+            "embalses": [f for f in filas if f],
+            "total": _fila("Total", g.get("total") or {}),
+        })
+    if len(sistemas) != len(SISTEMAS_COMARCA):
+        # Con un sistema de menos, la cifra comarcal sería falsa sin parecerlo.
+        raise ScraperError(ERR_STRUCTURE, f"Solo se reconocieron {len(sistemas)} de "
+                                          f"{len(SISTEMAS_COMARCA)} sistemas de la comarca")
+    return {"fecha": fecha, "sistemas": sistemas, "url": URL}
 
 
 def resumen(datos: dict) -> dict | None:

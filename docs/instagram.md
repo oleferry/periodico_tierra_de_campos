@@ -12,7 +12,7 @@ workflow — no lee nada específico de este proyecto, solo el feed RSS público
 ## Cómo funciona
 
 ```
-build diario (06:10 UTC) → la web publica el artículo, su imagen y feed.xml
+build diario (de madrugada y a mediodía) → la web publica el artículo, su imagen y feed.xml
         ↓
 Action "Instagram (mjs)" (lunes 08:15 UTC) → lee el feed, elige el más
         reciente con imagen que no esté ya publicado

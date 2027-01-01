@@ -11,9 +11,14 @@ pero siempre honesto: solo los datos dados, orientación no asesoramiento.
 
 from __future__ import annotations
 
+import atexit
 import base64
 import json
 import os
+import sys
+from datetime import date
+
+from sitegen import cache
 
 # Versión de los prompts: súbela para invalidar la caché si cambias las instrucciones.
 PROMPT_VERSION = "3"
@@ -27,9 +32,10 @@ _client = None
 # comprobar en la documentación de Anthropic antes de fiarse de ellos.
 #
 # EDITORIAL — redacta lo que lleva juicio de verdad: plenos, ayudas, pistas,
-# investigaciones, pies de foto. Opus 5 ($5/$25), mismo precio que el Opus 4.8
-# al que sustituye.
-MODELO_EDITORIAL = "claude-opus-5"
+# investigaciones, pies de foto. Opus 5.6 ($4/$20) desde 2027-01-01: más nuevo
+# y un 20 % más barato que el Opus 5 al que sustituye. Su esfuerzo por defecto
+# es "medium" (en Opus 5 era "high"), por eso se pide siempre ESFUERZO_EDITORIAL.
+MODELO_EDITORIAL = "claude-opus-5-6"
 
 # TITULARES — titular + entradilla de cada anuncio de boletín: unas cien
 # llamadas cortas por build, traducir un trámite a lenguaje llano. Sonnet 5
@@ -43,18 +49,22 @@ MODELO_TITULARES = "claude-sonnet-5"
 MODELO_FILTRO = "claude-sonnet-5"
 
 # MECÁNICO — transformar datos en texto sin criterio que proteger: el parte del
-# tiempo. Haiku 4.5 ($1/$5). NO usarlo para nada que decida qué se publica.
-MODELO_MECANICO = "claude-haiku-4-5"
+# tiempo. Haiku 5.5 ($0.10/$0.50, diez veces menos que el 4.5). NO usarlo para
+# nada que decida qué se publica.
+MODELO_MECANICO = "claude-haiku-5-5"
 
-# INVESTIGACIÓN — elegir el tema y escribir la pieza larga: Opus 5. La
+# INVESTIGACIÓN — elegir el tema y escribir la pieza larga: Opus 5.6. La
 # BÚSQUEDA web, que es lo caro (cada página leída son miles de tokens), con
 # Sonnet 5 y con tope de búsquedas. El 2026-11-23 una investigación con Fable
 # 5.1 (33 búsquedas) costó del orden de 10-20 € y agotó el límite de gasto del
 # mes: se vuelve a Fable cuando haya lectores que lo justifiquen.
-MODELO_INVESTIGACION = "claude-opus-5"
+MODELO_INVESTIGACION = "claude-opus-5-6"
 MODELO_BUSQUEDA = "claude-sonnet-5"
 MAX_BUSQUEDAS = 12
-MAX_LECTURAS = 6
+MAX_LECTURAS = 8
+# Tope de tokens por página leída: sin él, una sola página enorme se come el
+# presupuesto de toda la investigación.
+MAX_TOKENS_LECTURA = 20000
 
 
 def _forzado() -> str | None:
@@ -91,7 +101,8 @@ def _model_titulares() -> str:
 # Si el modelo se niega a una petición (stop_reason "refusal", pasa muy rara vez
 # y casi siempre por falsos positivos), la API la reintenta sola con otro modelo
 # adecuado en vez de devolverla vacía. Solo para los modelos que lo admiten.
-_CON_RESCATE = {"claude-opus-5", "claude-fable-5-1"}
+_CON_RESCATE = {"claude-opus-5-6", "claude-opus-5-5", "claude-opus-5",
+                "claude-fable-5-2", "claude-fable-5-1"}
 
 
 class RespuestaVacia(Exception):
@@ -99,12 +110,100 @@ class RespuestaVacia(Exception):
     llama la trata como cualquier otro fallo: el redactor cae a reglas."""
 
 
+# ------------------------------------------------- consumo y corte por límite
+#
+# Del 25 al 31 de diciembre de 2026 la cuenta se quedó sin gasto y el build hizo
+# ~100 llamadas fallidas al día, en verde, sin que se enterara nadie. Ahora la
+# primera negativa por límite corta el resto de la ejecución, y el consumo se
+# apunta para poder ver venir el tope (lo lee scripts/salud.py).
+
+# $ por millón de tokens (entrada, salida). Comprobados el 2027-01-01. Es una
+# ESTIMACIÓN: lo facturado de verdad está en la consola de Anthropic.
+_PRECIOS = {
+    "claude-opus-5-6": (4.0, 20.0), "claude-opus-5-5": (4.0, 20.0),
+    "claude-opus-5": (5.0, 25.0), "claude-opus-4-8": (5.0, 25.0),
+    "claude-sonnet-5": (2.0, 10.0), "claude-sonnet-5-5": (2.0, 10.0),
+    "claude-sonnet-5-6": (2.0, 10.0),
+    "claude-haiku-5-5": (0.10, 0.50), "claude-haiku-4-5": (1.0, 5.0),
+    "claude-fable-5-1": (10.0, 50.0), "claude-fable-5-2": (8.0, 40.0),
+}
+_PRECIO_BUSQUEDA = 0.01  # $ por búsqueda web
+
+_bloqueada = ""  # motivo, si la cuenta no deja seguir en esta ejecución
+_consumo: dict[str, dict] = {}
+
+
+def motivo_bloqueo() -> str:
+    return _bloqueada
+
+
+def _es_limite_de_gasto(exc: Exception) -> bool:
+    t = str(exc).lower()
+    return any(x in t for x in ("usage limit", "credit balance is too low", "spend limit"))
+
+
+def _anotar(modelo: str, uso) -> None:
+    """Suma el gasto de una respuesta. Nunca lanza: contar no puede romper nada."""
+    try:
+        entrada = getattr(uso, "input_tokens", 0) or 0
+        salida = getattr(uso, "output_tokens", 0) or 0
+        escrita = getattr(uso, "cache_creation_input_tokens", 0) or 0
+        leida = getattr(uso, "cache_read_input_tokens", 0) or 0
+        web = getattr(getattr(uso, "server_tool_use", None), "web_search_requests", 0) or 0
+        # Un modelo sin precio conocido se cuenta al más caro: mejor pasarse.
+        pe, ps = _PRECIOS.get(modelo, (10.0, 50.0))
+        usd = ((entrada + escrita * 1.25 + leida * 0.1) * pe + salida * ps) / 1e6 + web * _PRECIO_BUSQUEDA
+        c = _consumo.setdefault(modelo, {"llamadas": 0, "entrada": 0, "salida": 0, "busquedas": 0, "usd": 0.0})
+        c["llamadas"] += 1
+        c["entrada"] += entrada + escrita + leida
+        c["salida"] += salida
+        c["busquedas"] += web
+        c["usd"] += usd
+    except Exception:  # noqa: BLE001
+        pass
+
+
+def _cerrar_consumo() -> None:
+    """Al terminar el proceso: resumen en el log y suma al mes en la caché."""
+    if not _consumo:
+        return
+    total = sum(c["usd"] for c in _consumo.values())
+    for modelo, c in sorted(_consumo.items(), key=lambda kv: -kv[1]["usd"]):
+        extra = f", {c['busquedas']} búsquedas" if c["busquedas"] else ""
+        print(f"· IA {modelo}: {c['llamadas']} llamadas, {c['entrada']} tokens de entrada, "
+              f"{c['salida']} de salida{extra} ≈ {c['usd']:.2f} $")
+    print(f"· IA total de esta ejecución ≈ {total:.2f} $")
+    mes = date.today().isoformat()[:7]
+    cache.set("consumo", mes, round((cache.get("consumo", mes) or 0) + total, 4))
+    cache.flush()
+
+
+atexit.register(_cerrar_consumo)
+
+
+def _vigilar(hacer, modelo: str):
+    """Ejecuta una llamada: apunta lo gastado y, si la cuenta ha llegado a su
+    límite, corta la IA para el resto de la ejecución."""
+    global _bloqueada
+    try:
+        resp = hacer()
+    except Exception as exc:  # noqa: BLE001
+        if not _bloqueada and _es_limite_de_gasto(exc):
+            _bloqueada = str(exc)[:300]
+            print(f"  aviso: IA BLOQUEADA por límite de gasto; se sigue por reglas ({_bloqueada})",
+                  file=sys.stderr)
+        raise
+    _anotar(modelo, resp.usage)
+    return resp
+
+
 def _llamar(**kwargs):
     """messages.create con el rescate ante rechazos donde aplica."""
-    if kwargs.get("model") in _CON_RESCATE:
-        return _get_client().beta.messages.create(
-            betas=["server-side-fallback-2026-07-01"], fallbacks="default", **kwargs)
-    return _get_client().messages.create(**kwargs)
+    modelo = kwargs.get("model", "")
+    if modelo in _CON_RESCATE:
+        return _vigilar(lambda: _get_client().beta.messages.create(
+            betas=["server-side-fallback-2026-07-01"], fallbacks="default", **kwargs), modelo)
+    return _vigilar(lambda: _get_client().messages.create(**kwargs), modelo)
 
 
 def _llamar_largo(*, rescate: bool = True, timeout: float = 900.0, **kwargs):
@@ -112,13 +211,17 @@ def _llamar_largo(*, rescate: bool = True, timeout: float = 900.0, **kwargs):
     investigación, que tardan minutos. Devuelve el mensaje final completo.
     rescate=False en bucles con herramientas: el rescate cambia de modelo a
     mitad de turno y complica retomar un 'pause_turn'."""
-    cliente = _get_client().with_options(timeout=timeout, max_retries=2)
-    if rescate and kwargs.get("model") in _CON_RESCATE:
-        with cliente.beta.messages.stream(
-                betas=["server-side-fallback-2026-07-01"], fallbacks="default", **kwargs) as st:
+    modelo = kwargs.get("model", "")
+
+    def hacer():
+        cliente = _get_client().with_options(timeout=timeout, max_retries=2)
+        if rescate and modelo in _CON_RESCATE:
+            with cliente.beta.messages.stream(
+                    betas=["server-side-fallback-2026-07-01"], fallbacks="default", **kwargs) as st:
+                return st.get_final_message()
+        with cliente.messages.stream(**kwargs) as st:
             return st.get_final_message()
-    with cliente.messages.stream(**kwargs) as st:
-        return st.get_final_message()
+    return _vigilar(hacer, modelo)
 
 
 def _texto(resp) -> str:
@@ -129,6 +232,8 @@ def _texto(resp) -> str:
         raise RespuestaVacia("el modelo rechazó la petición")
     if resp.stop_reason == "max_tokens":
         raise RespuestaVacia("respuesta cortada por max_tokens")
+    if resp.stop_reason == "schema_enforcement_failed":
+        raise RespuestaVacia("la respuesta no cumplió el formato pedido")
     partes = [b.text for b in resp.content if b.type == "text"]
     if not partes:
         raise RespuestaVacia("respuesta sin texto")
@@ -138,18 +243,18 @@ def _texto(resp) -> str:
 # Esfuerzo bajo para los textos cortos y repetitivos (titular + entradilla de
 # cada noticia del feed): son unas 100 llamadas por build y la tarea es acotada.
 # Los artículos largos (plenos, ayudas, investigaciones) NO lo llevan: ahí
-# interesa que el modelo piense. Ojo: 'effort' no existe en Haiku 4.5, así que
-# no se combina con MODELO_MECANICO.
+# interesa que el modelo piense. El parte del tiempo (Haiku 5.5) también va bajo.
 #
-# Opus 5, Sonnet 5 y Fable 5.1 piensan por defecto, y ese razonamiento cuenta
+# Los modelos actuales piensan por defecto, y ese razonamiento cuenta
 # contra max_tokens: por eso los topes de cada llamada son holgados. Es solo un
 # techo, se paga lo que se usa.
 ESFUERZO_BAJO = {"effort": "low"}
+ESFUERZO_EDITORIAL = {"effort": "high"}
 
 
 def disponible() -> bool:
     key = (os.getenv("ANTHROPIC_API_KEY") or "").strip()
-    return bool(key) and key != "replace_me"
+    return bool(key) and key != "replace_me" and not _bloqueada
 
 
 def _get_client():
@@ -159,6 +264,7 @@ def _get_client():
         # Timeout corto y sin reintentos largos: si la red falla, mejor que
         # falle rápido y caiga al redactor por reglas (ver sitegen/redactor.py)
         # que no que el build entero se quede colgado esperando una llamada.
+        # Los artículos completos van por _llamar_largo (streaming, 180 s).
         _client = anthropic.Anthropic(timeout=25.0, max_retries=1)
     return _client
 
@@ -271,6 +377,10 @@ _SISTEMA_PLENO = (
     "forzado.\n\n"
     "Reglas innegociables:\n"
     "- Solo lo que dice el acta. Si el resultado de una votación no está claro, no lo afirmes.\n"
+    "- Nombra solo a cargos públicos (alcalde, concejales, juez de paz) y a quien recibe un homenaje "
+    "o distinción. A un particular, aunque el acta lo nombre (quien pide una ayuda o una licencia, "
+    "quien es contratado, quien sale en un sorteo de mesa), cítalo sin nombre: 'un vecino', 'la "
+    "persona contratada'.\n"
     "- Titular en minúscula (sentence case), sin punto final, máximo ~100 caracteres, con el "
     "pueblo y el acuerdo concreto.\n"
     "- Entradilla: una o dos frases, el resumen que engancha — es lo que se ve en la tarjeta antes "
@@ -302,12 +412,14 @@ def redactar_pleno(doc: dict) -> dict:
         f"Fecha del acta: {doc.get('published_at', '')}\n"
         f"Texto completo del acta:\n{doc.get('acta_texto', '')}"
     )
-    resp = _llamar(
+    resp = _llamar_largo(
+        timeout=180.0,
         model=_model(),
-        max_tokens=8000,
+        max_tokens=16000,
         system=_SISTEMA_PLENO,
         messages=[{"role": "user", "content": user}],
-        output_config={"format": {"type": "json_schema", "schema": _ESQUEMA_PLENO}},
+        output_config={"format": {"type": "json_schema", "schema": _ESQUEMA_PLENO},
+                       **ESFUERZO_EDITORIAL},
     )
     text = _texto(resp)
     data = json.loads(text)
@@ -353,12 +465,14 @@ def redactar_ayuda(doc: dict) -> dict:
         f"Fecha de publicación: {doc.get('published_at', '')}\n"
         f"Datos oficiales de la convocatoria:\n{doc.get('ayuda_texto', '')}"
     )
-    resp = _llamar(
+    resp = _llamar_largo(
+        timeout=180.0,
         model=_model(),
-        max_tokens=8000,
+        max_tokens=16000,
         system=_SISTEMA_AYUDA,
         messages=[{"role": "user", "content": user}],
-        output_config={"format": {"type": "json_schema", "schema": _ESQUEMA_PLENO}},
+        output_config={"format": {"type": "json_schema", "schema": _ESQUEMA_PLENO},
+                       **ESFUERZO_EDITORIAL},
     )
     text = _texto(resp)
     data = json.loads(text)
@@ -413,12 +527,14 @@ def redactar_pista(doc: dict) -> dict:
         f"Fecha: {doc.get('published_at', '')}\n\n"
         f"Texto original del que extraer los hechos (NO lo reescribas):\n{doc.get('pista_texto', '')}"
     )
-    resp = _llamar(
+    resp = _llamar_largo(
+        timeout=180.0,
         model=_model(),
-        max_tokens=8000,
+        max_tokens=16000,
         system=_SISTEMA_PISTA,
         messages=[{"role": "user", "content": user}],
-        output_config={"format": {"type": "json_schema", "schema": _ESQUEMA_PLENO}},
+        output_config={"format": {"type": "json_schema", "schema": _ESQUEMA_PLENO},
+                       **ESFUERZO_EDITORIAL},
     )
     text = _texto(resp)
     data = json.loads(text)
@@ -547,16 +663,17 @@ _SISTEMA_TIEMPO = (
     "la plaza. Recibes datos meteorológicos ya medidos y escribes un parte breve. Cercano pero "
     "serio: hablas claro, sin cursiladas ni gracietas, y sin exagerar lo que dicen los datos.\n\n"
     "Ejemplo del tono esperado (no copies las palabras, coge el giro):\n"
-    "Datos: Mayorga, 28°, despejado. Máxima 31°, mínima 20°, sin lluvia. Aviso: calor, riega "
+    "Datos: Mayorga, despejado. Máxima 31°, mínima 20°, sin lluvia. Aviso: calor, riega "
     "temprano o al anochecer.\n"
-    "→ 'Hoy en Mayorga hace bueno: ahora mismo estamos en 28 grados y sin una nube. Subirá poco "
-    "más, hasta los 31, y no va a llover. Si tienes huerto, riega a primera hora o al anochecer "
+    "→ 'Hoy en Mayorga hace bueno, sin una nube. Se llegará a los 31 grados, la mínima se queda en "
+    "20 y no va a llover. Si tienes huerto, riega a primera hora o al anochecer "
     "— al mediodía se pierde la mitad del agua.'\n\n"
     "Reglas:\n"
     "- Usa SOLO los datos que te doy. No inventes cifras ni fenómenos.\n"
     "- Orientación, no asesoramiento técnico. No asegures nada del futuro con certeza.\n"
     "- Nada de 'en resumen', emojis, exclamaciones, folclore ('nuestra tierra').\n"
-    "- Tres o cuatro frases. Empieza por cómo está ahora.\n"
+    "- Tres o cuatro frases sobre el día entero. No digas qué temperatura hace 'ahora' ni 'en este "
+    "momento': el parte se escribe una vez al día y la temperatura en vivo va aparte.\n"
     "- Si te paso un consejo de huerta o un aviso, inclúyelo con naturalidad al final, sin que "
     "suene a añadido pegado.\n"
     "- Devuelve solo el texto del parte, sin preámbulos ni comillas."
@@ -565,12 +682,11 @@ _SISTEMA_TIEMPO = (
 
 def tiempo(w: dict) -> str:
     """Reescribe el parte del tiempo desde los datos reales. Lanza si falla."""
-    ahora = w["ahora"]
     hoy = w["hoy"]
     manana = w["manana"]
     datos = (
         f"Municipio: {w['municipio']}\n"
-        f"Ahora: {ahora['temp']}°, {ahora['desc']}.\n"
+        f"Cielo: {w['dias'][0]['desc']}.\n"
         f"Hoy: máxima {hoy['max']}°, mínima {hoy['min']}°, viento {hoy['viento_kmh']} km/h, "
         f"probabilidad de lluvia {hoy['prob_lluvia']}% ({hoy['mm']} mm).\n"
         f"Mañana: {manana['desc']}, hasta {manana['max']}°."
@@ -585,9 +701,10 @@ def tiempo(w: dict) -> str:
 
     resp = _llamar(
         model=_model_mecanico(),
-        max_tokens=400,
+        max_tokens=3000,
         system=_SISTEMA_TIEMPO,
         messages=[{"role": "user", "content": datos}],
+        output_config=ESFUERZO_BAJO,
     )
     return _texto(resp).strip().strip('"')
 
@@ -642,10 +759,11 @@ def tiempo_dias(municipio: str, dias: list[dict]) -> list[dict]:
     user = f"Municipio: {municipio}\n" + "\n".join(lineas)
     resp = _llamar(
         model=_model_mecanico(),
-        max_tokens=600,
+        max_tokens=3000,
         system=_SISTEMA_TIEMPO_DIAS,
         messages=[{"role": "user", "content": user}],
-        output_config={"format": {"type": "json_schema", "schema": _ESQUEMA_TIEMPO_DIAS}},
+        output_config={"format": {"type": "json_schema", "schema": _ESQUEMA_TIEMPO_DIAS},
+                       **ESFUERZO_BAJO},
     )
     text = _texto(resp)
     salida = json.loads(text)["dias"]
@@ -818,6 +936,10 @@ _SISTEMA_TEMA = (
     "Descarta cualquier tema que dependa de entrevistas, visitas, encuestas propias o datos que no "
     "estén publicados: una IA que 'investiga' eso acaba inventando. Descarta también lo que repita "
     "una investigación ya publicada o ya propuesta, y lo que sea opinión en lugar de pregunta.\n\n"
+    f"Quien investiga solo dispone de {MAX_BUSQUEDAS} búsquedas y {MAX_LECTURAS} lecturas de página, y "
+    "no puede usar buscadores internos, mapas interactivos ni descargar hojas de cálculo. Elige una "
+    "pregunta que se conteste con tres o cuatro documentos públicos que se puedan encontrar y leer, "
+    "no una que exija recopilar un dato pueblo a pueblo o año a año.\n\n"
     "Puedes partir de una idea del backlog (di su número en idea_backlog) o de algo que haya "
     "detectado el radar de noticias si abre una pregunta de fondo; si no, idea_backlog es null.\n\n"
     "tema_clave: identificador corto en minúsculas con guiones bajos (p. ej. 'escuelas_rurales'). "
@@ -846,7 +968,8 @@ def elegir_tema_investigacion(*, ideas: str, publicadas: list[str], propuestas: 
         max_tokens=16000,
         system=_SISTEMA_TEMA,
         messages=[{"role": "user", "content": user}],
-        output_config={"format": {"type": "json_schema", "schema": _ESQUEMA_TEMA}},
+        output_config={"format": {"type": "json_schema", "schema": _ESQUEMA_TEMA},
+                       **ESFUERZO_EDITORIAL},
     )
     text = _texto(resp)
     return json.loads(text)
@@ -871,6 +994,12 @@ _SISTEMA_INVESTIGAR = (
     "frase corta entre comillas y atribuida.\n"
     "- No incluyas datos personales de particulares. Cargos públicos, empresas y organismos, sí.\n"
     "- Céntrate en los municipios de Tierra de Campos; lo de fuera, solo como comparación.\n\n"
+    f"Presupuesto: tienes como mucho {MAX_BUSQUEDAS} búsquedas y {MAX_LECTURAS} lecturas de página en "
+    "total. Cuando se acaban, la herramienta deja de responder: no es una avería, es el tope. "
+    "Planifícalas antes de empezar: ve directo a las dos o tres fuentes que pueden contestar la "
+    "pregunta, no repitas consultas parecidas y guarda una o dos lecturas para contrastar la cifra "
+    "principal. Si la pregunta completa no cabe en ese presupuesto, acótala (menos municipios, un solo "
+    "año, un solo organismo) y contesta bien esa parte, diciendo qué queda fuera.\n\n"
     f"Cuando termines de investigar, escribe el dossier empezando por una línea que diga exactamente "
     f"{_MARCA_DOSSIER} y con estas secciones: pregunta central; hallazgos (cada uno con fuente, fecha "
     "y URL); cifras verificadas (dato — fuente — año — URL); posiciones de los actores (atribuidas); "
@@ -893,7 +1022,8 @@ def investigar_tema(tema: dict, hoy: str, max_continuaciones: int = 6) -> dict:
     tools = [
         {"type": "web_search_20260209", "name": "web_search", "max_uses": MAX_BUSQUEDAS,
          "user_location": {"type": "approximate", "country": "ES", "timezone": "Europe/Madrid"}},
-        {"type": "web_fetch_20260209", "name": "web_fetch", "max_uses": MAX_LECTURAS},
+        {"type": "web_fetch_20260209", "name": "web_fetch", "max_uses": MAX_LECTURAS,
+         "max_content_tokens": MAX_TOKENS_LECTURA},
     ]
     pregunta = (
         f"Fecha de hoy: {hoy}\n\n"
@@ -952,7 +1082,8 @@ def redactar_investigacion(tema: str, dossier: str) -> dict:
         max_tokens=64000,
         system=_SISTEMA_INVESTIGACION,
         messages=[{"role": "user", "content": user}],
-        output_config={"format": {"type": "json_schema", "schema": _ESQUEMA_INVESTIGACION}},
+        output_config={"format": {"type": "json_schema", "schema": _ESQUEMA_INVESTIGACION},
+                       **ESFUERZO_EDITORIAL},
     )
     text = _texto(resp)
     data = json.loads(text)

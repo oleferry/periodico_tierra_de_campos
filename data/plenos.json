@@ -1,0 +1,693 @@
+{
+ "mayorga": [
+  {
+   "municipality_slug": "mayorga",
+   "municipality_name": "Mayorga",
+   "title": "Pleno extraordinario de Mayorga",
+   "source_type": "municipal_plenary",
+   "url_original": "https://mayorga.sedelectronica.es/preview-document/23425ae8-1fbd-44ef-a37a-b58366a1addc",
+   "file_url": "https://mayorga.sedelectronica.es/preview-document/23425ae8-1fbd-44ef-a37a-b58366a1addc",
+   "published_at": "2026-11-03",
+   "detected_at": "2027-01-01T11:31:35.860641+00:00",
+   "hash": "8136a33dab2f596f18f48d0fbe66df16edea738f79e59372029b7f14b7e4e10d",
+   "confidence": "high",
+   "requires_review": true,
+   "status": "new",
+   "metadata": {
+    "organismo": "Ayuntamiento de Mayorga",
+    "titulo_original": "ACTA DEL PLENO 2026-0012 [Acta de Pleno Extraordinario 311026]",
+    "scraper": "SCR-013",
+    "autorizacion": "acceso autorizado expresamente por el ayuntamiento, ver docstring del módulo"
+   },
+   "redaccion": {
+    "titular": "Mayorga concede dos ayudas a la natalidad aunque no se cumplían todos los requisitos",
+    "entradilla": "El pleno aprobó por unanimidad las ayudas de 2026 para dos familias, pese a que el acta reconoce que faltaba un requisito de empadronamiento. En la misma sesión se sortearon las mesas para las elecciones generales del 29 de noviembre.",
+    "cuerpo": [
+     "Las dos solicitudes las presentaron dos madres por el nacimiento de sus hijas. La ordenanza municipal, aprobada en agosto de 2015, pide que los progenitores que figuran en el libro de familia lleven al menos doce meses seguidos empadronados en el momento de pedir la ayuda. Según el acta, en el caso de uno de los progenitores no consta esa antigüedad. Aun así, se propuso al pleno conceder las dos ayudas y todos los asistentes votaron a favor. El documento no explica por qué se hizo la excepción, no aclara si el incumplimiento afecta a una solicitud o a las dos y tampoco recoge el importe.",
+     "El otro asunto de la sesión fue el sorteo de las mesas electorales para las elecciones a Cortes Generales del 29 de noviembre, que se hizo con un programa informático. Mayorga tendrá dos mesas, la A y la B, ambas de la sección 001 del distrito 01. En cada una se designó a un presidente y dos vocales, con dos suplentes para cada puesto: 18 vecinos en total, seis titulares y doce suplentes. El acuerdo, también unánime, fija un plazo de tres días para notificárselo a los interesados y prevé comunicarlo a la Junta Electoral de Zona.",
+     "El pleno, de carácter extraordinario, se celebró el 31 de octubre a mediodía y duró 19 minutos. Lo presidió el alcalde, David de la Viuda Rodríguez, y asistieron seis concejales; faltaron Rubén San Cirilo Fernández y Ruth Vilanova Gómez. El acta no recoge debate ni votos en contra en ninguno de los puntos."
+    ]
+   }
+  },
+  {
+   "municipality_slug": "mayorga",
+   "municipality_name": "Mayorga",
+   "title": "Pleno municipal de Mayorga",
+   "source_type": "municipal_plenary",
+   "url_original": "https://mayorga.sedelectronica.es/preview-document/3f03cc91-7c0c-46e4-8380-609d5b1554c6",
+   "file_url": "https://mayorga.sedelectronica.es/preview-document/3f03cc91-7c0c-46e4-8380-609d5b1554c6",
+   "published_at": "2026-10-13",
+   "detected_at": "2027-01-01T11:31:35.860641+00:00",
+   "hash": "ffdf2a0a429094f7fafdc148cc0be7f2df725d18c9b76a790497cb082b28828b",
+   "confidence": "high",
+   "requires_review": true,
+   "status": "new",
+   "metadata": {
+    "organismo": "Ayuntamiento de Mayorga",
+    "titulo_original": "ACTA DEL PLENO 2026-0011 [Acta de Pleno Mayorga 081026]",
+    "scraper": "SCR-013",
+    "autorizacion": "acceso autorizado expresamente por el ayuntamiento, ver docstring del módulo"
+   },
+   "redaccion": {
+    "titular": "Mayorga aprueba el reajuste de alineaciones en Corrillo del Templo 1, 2 y 3",
+    "entradilla": "El pleno del 8 de octubre dio el visto bueno definitivo al estudio de detalle de estos tres números, que había solicitado un particular en julio de 2025. También declaró sobrante una parcela de la vía pública, que pasa a ser bien patrimonial del Ayuntamiento.",
+    "cuerpo": [
+     "El estudio de detalle de Corrillo del Templo salió adelante por unanimidad, con los cinco votos de los asistentes. El documento, fechado en octubre de 2025, reajusta las alineaciones de los números 1, 2 y 3, en suelo urbano consolidado, y desarrolla las Normas Urbanísticas Municipales, en vigor desde su aprobación por la Comisión Territorial de Urbanismo en diciembre de 2009 y su publicación en marzo de 2010. El acta no detalla en qué consiste el cambio sobre el terreno.",
+     "La tramitación ha durado más de un año. Tras la solicitud del particular, el 18 de julio de 2025, los técnicos municipales firmaron tres informes entre agosto y diciembre. En abril de 2026 se pidieron informes a las comisiones territoriales de Urbanismo y de Patrimonio, al Servicio Territorial de Fomento, a la Confederación Hidrográfica del Duero y a la Diputación. Antes de votar, el alcalde, David de la Viuda Rodríguez, expuso las alegaciones presentadas y cómo se habían resuelto, aunque el acta no recoge su contenido. El acuerdo se publicará en el Boletín Oficial de Castilla y León y se notificará al promotor, a los propietarios y a los demás afectados.",
+     "El otro acuerdo de la sesión fue la declaración definitiva de una parcela sobrante de vía pública, un expediente que ya había pasado por el pleno el 9 de julio y cuyo anuncio de información pública es del 8 de agosto. El terreno se anotará como bien patrimonial en el inventario municipal y el cambio se trasladará al Registro de la Propiedad. El acta no dice dónde está la parcela ni cuánto mide. Sobre la votación, solo indica que se aprobó por mayoría absoluta, sin desglosar los votos.",
+     "A la sesión, que duró nueve minutos, asistieron cinco de los nueve miembros de la corporación: el alcalde y los concejales Luis Miguel Ramos Hernández, Rubén San Cirilo Fernández, Ángela Cisneros Pérez y Ruth Vilanova Gómez. Faltaron María Carmen Merino Mañueco, Manuel Diez Alonso, Raúl Merino Riol y Jesús Castañeda García."
+    ]
+   }
+  },
+  {
+   "municipality_slug": "mayorga",
+   "municipality_name": "Mayorga",
+   "title": "Pleno municipal de Mayorga",
+   "source_type": "municipal_plenary",
+   "url_original": "https://mayorga.sedelectronica.es/preview-document/a6a8a419-2dc0-4173-b2b1-f52ae80773a2",
+   "file_url": "https://mayorga.sedelectronica.es/preview-document/a6a8a419-2dc0-4173-b2b1-f52ae80773a2",
+   "published_at": "2026-07-13",
+   "detected_at": "2027-01-01T11:31:35.860641+00:00",
+   "hash": "e69a8845bacccff11d22e68f23c6e9b239a3f173b4794e654157bf34e499748c",
+   "confidence": "high",
+   "requires_review": true,
+   "status": "new",
+   "metadata": {
+    "organismo": "Ayuntamiento de Mayorga",
+    "titulo_original": "ACTA DEL PLENO 2026-0009 [Acta de Pleno Mayorga 090726]",
+    "scraper": "SCR-013",
+    "autorizacion": "acceso autorizado expresamente por el ayuntamiento, ver docstring del módulo"
+   },
+   "redaccion": {
+    "titular": "Mayorga aprueba el proyecto para convertir el interior de Santa María en centro cultural",
+    "entradilla": "El pleno del 9 de julio dio el visto bueno a la rehabilitación interior de la iglesia, con un presupuesto de 157.900 euros dentro del Plan Bienal de la Diputación. También acordó seguir adelante con la venta de una parcela considerada sobrante de vía pública.",
+    "cuerpo": [
+     "La iglesia de Santa María de Mayorga ya tiene aprobado el proyecto básico y de ejecución para rehabilitar su interior y destinarla a centro cultural. La documentación la firma el arquitecto José Manuel García Villalón, con fecha de 26 de junio de 2026, y fija un presupuesto general total de 157.900 euros. El acta no detalla en qué consisten los trabajos ni da fechas de inicio, y tampoco recoge el resultado de la votación de este punto.",
+     "La actuación va ligada al Plan Bienal 2026-2027 de la Diputación de Valladolid. El pleno aceptó las inversiones que ese plan asigna al municipio y se comprometió a financiarlas en los términos aprobados, con una modificación que el Ayuntamiento ya había solicitado y que el acta no explica. El dinero municipal saldrá de las partidas del presupuesto de 2026, aunque no se especifica qué parte paga cada administración. El Ayuntamiento declaró además que dispone de todos los terrenos y edificios necesarios para empezar.",
+     "El otro asunto de fondo fue la parcela 5219 del polígono 9, que el Ayuntamiento quiere declarar sobrante de vía pública como paso previo a su venta. Los dos grupos políticos coincidieron en ver ventajas en la operación y acordaron por unanimidad continuar con el expediente. La venta, por tanto, no está cerrada: queda tramitarla conforme a la legislación patrimonial. El acta no indica la superficie, el precio ni si hay algún comprador interesado.",
+     "A la sesión, que duró 17 minutos, asistieron el alcalde, David de la Viuda Rodríguez, y siete concejales; faltó Raúl Merino Riol."
+    ]
+   }
+  },
+  {
+   "municipality_slug": "mayorga",
+   "municipality_name": "Mayorga",
+   "title": "Pleno extraordinario de Mayorga",
+   "source_type": "municipal_plenary",
+   "url_original": "https://mayorga.sedelectronica.es/preview-document/0fb5d4dc-e539-45f4-8b78-bbfb45ddb95f",
+   "file_url": "https://mayorga.sedelectronica.es/preview-document/0fb5d4dc-e539-45f4-8b78-bbfb45ddb95f",
+   "published_at": "2026-06-25",
+   "detected_at": "2027-01-01T11:31:35.860641+00:00",
+   "hash": "71065580a8b2a99dd5b57f2751d102d98bbeb6b5adbaccc9e02d653196804e28",
+   "confidence": "high",
+   "requires_review": true,
+   "status": "new",
+   "metadata": {
+    "organismo": "Ayuntamiento de Mayorga",
+    "titulo_original": "ACTA DEL PLENO 2026-0007 [Acta de Pleno Extraordinario Mayorga 230626]",
+    "scraper": "SCR-013",
+    "autorizacion": "acceso autorizado expresamente por el ayuntamiento, ver docstring del módulo"
+   },
+   "redaccion": {
+    "titular": "Mayorga aprueba la cuenta general de 2025 y cambia el reparto de concejalías",
+    "entradilla": "El pleno extraordinario de junio dio el visto bueno definitivo a las cuentas municipales del año pasado. También aprobó por unanimidad cambios en las concejalías que afectan a Rubén San Cirilo y Manuel Diez.",
+    "cuerpo": [
+     "La cuenta general, el documento con el que el Ayuntamiento rinde cuentas de su gestión económica del año, llegó al pleno con el informe de Secretaría-Intervención y el dictamen de la Comisión Especial de Cuentas. Antes había estado expuesta al público, con anuncio en el Boletín Oficial de la Provincia y en el tablón municipal, y nadie presentó alegaciones. Ahora se enviará al Consejo de Cuentas de Castilla y León para su fiscalización. El acta no incluye cifras ni detalla el resultado de la votación de este punto.",
+     "El otro acuerdo modifica las concejalías del mandato 2023-2027. Rubén San Cirilo Fernández figura como primer teniente de alcalde y concejal de Turismo, Festejos, Urbanismo e Infraestructuras. Manuel Diez Alonso queda al frente de Patrimonio, Digitalización y Nuevas Tecnologías. El acta no explica el motivo de los cambios ni qué áreas llevaba antes cada uno.",
+     "La sesión, presidida por el alcalde, David de la Viuda Rodríguez, se abrió el 18 de junio a las ocho de la tarde, aunque el acta fecha su cierre el día 23 a las 14:11, sin aclarar la diferencia. Asistieron también los concejales Rubén San Cirilo, María Carmen Merino, Ángela Cisneros, Ruth Vilanova, Manuel Diez y Jesús Castañeda. Faltaron Luis Miguel Ramos y Raúl Merino. El acta no recoge debate en ninguno de los puntos."
+    ]
+   }
+  },
+  {
+   "municipality_slug": "mayorga",
+   "municipality_name": "Mayorga",
+   "title": "Pleno municipal de Mayorga, sesión del 18 de marzo de 2026",
+   "source_type": "municipal_plenary",
+   "url_original": "https://mayorga.sedelectronica.es/preview-document/ea19dfdf-e074-4626-a036-10d9609a533c",
+   "file_url": "https://mayorga.sedelectronica.es/preview-document/ea19dfdf-e074-4626-a036-10d9609a533c",
+   "published_at": "2026-03-24",
+   "detected_at": "2027-01-01T11:31:35.860641+00:00",
+   "hash": "7aa3c66693c4cdea23e9b2755869fad238611e9d1ccb96cbc3b63cdb89dcf374",
+   "confidence": "high",
+   "requires_review": true,
+   "status": "new",
+   "metadata": {
+    "organismo": "Ayuntamiento de Mayorga",
+    "titulo_original": "ACTA DEL PLENO 2026-0003 [Acta de Pleno Mayorga 18 marzo 2026]",
+    "scraper": "SCR-013",
+    "autorizacion": "acceso autorizado expresamente por el ayuntamiento, ver docstring del módulo"
+   },
+   "redaccion": {
+    "titular": "Mayorga crea un nuevo puesto de alguacil y lo cubre con una contratación temporal",
+    "entradilla": "El pleno del 18 de marzo modificó la relación de puestos de trabajo del Ayuntamiento: desaparece la plaza de alguacil auxiliar administrativo y se crea una de alguacil, que de momento se cubre de forma provisional.",
+    "cuerpo": [
+     "El cambio en la plantilla municipal salió adelante con cinco votos a favor, ninguno en contra y ninguna abstención, los de todos los presentes en la sesión extraordinaria: el alcalde, David de la Viuda Rodríguez, y los concejales Luis Miguel Ramos, Rubén San Cirilo, María Carmen Merino y Ángela Cisneros. Faltaron otros cuatro concejales: Valentín Estévez, Ruth Vilanova, Jesús Castañeda y Raúl Merino. El acta dice que el asunto se debatió ampliamente, pero no recoge qué se dijo.",
+     "La modificación adapta las fichas de los puestos de funcionarios y personal laboral a las necesidades actuales del Ayuntamiento, a partir de las descripciones y valoraciones hechas por la empresa NUTCO. Antes de llegar al pleno pasó en enero por la mesa general de negociación, a la que asistió una asesora de CCOO. El único cambio que concreta el texto del acta es el del alguacil; no detalla si hay otros puestos afectados ni cuánto cuesta la modificación.",
+     "Para que el servicio no quedara sin atender, en la misma sesión se acordó cubrir de inmediato el nuevo puesto. La persona elegida entrará como personal laboral temporal desde que firme la toma de posesión y seguirá hasta que la plaza la ocupe de manera definitiva un funcionario de carrera, a través de la correspondiente oferta de empleo público. El acta no pone fecha a esa convocatoria ni indica el sueldo.",
+     "La nueva relación de puestos se expondrá al público durante quince días hábiles, contados desde el día siguiente a que se publique el anuncio en el Boletín Oficial de la Provincia. En ese plazo, los interesados podrán consultarla y presentar reclamaciones ante el pleno."
+    ]
+   }
+  },
+  {
+   "municipality_slug": "mayorga",
+   "municipality_name": "Mayorga",
+   "title": "Pleno extraordinario de Mayorga",
+   "source_type": "municipal_plenary",
+   "url_original": "https://mayorga.sedelectronica.es/preview-document/93b421e9-73eb-474c-b6fb-275cc022e2fb",
+   "file_url": "https://mayorga.sedelectronica.es/preview-document/93b421e9-73eb-474c-b6fb-275cc022e2fb",
+   "published_at": "2026-02-24",
+   "detected_at": "2027-01-01T11:31:35.860641+00:00",
+   "hash": "a4cfdab19e6b0782232872680addc6c5349c036e48b0969759272126203aed4d",
+   "confidence": "high",
+   "requires_review": true,
+   "status": "new",
+   "metadata": {
+    "organismo": "Ayuntamiento de Mayorga",
+    "titulo_original": "ACTA DEL PLENO 2026-0002 [Acta de Pleno Extraordinario 180225 Mayorga]",
+    "scraper": "SCR-013",
+    "autorizacion": "acceso autorizado expresamente por el ayuntamiento, ver docstring del módulo"
+   },
+   "redaccion": {
+    "titular": "Mayorga pide incluir en el Plan Bienal la obra interior de Santa María, de 157.800 euros",
+    "entradilla": "El pleno aprobó por unanimidad solicitar a la Diputación la restauración interior de la iglesia para usarla como centro cultural. También subió de 12 a 25 euros el alta de los vados y conoció por qué la recaudación seguirá en manos del Ayuntamiento.",
+    "cuerpo": [
+     "La obra elegida por Mayorga para la anualidad de 2026 del Plan Bienal de Cooperación 2026-2027 es la restauración interior de la iglesia de Santa María. Con el acuerdo, el Ayuntamiento se compromete a reservar en el presupuesto de 2026 financiación suficiente para los trabajos, a certificar que el inmueble es de propiedad municipal y a ponerlo a disposición de la Diputación de Valladolid para ejecutarlos. De momento es una solicitud: el acta no recoge que la obra esté ya concedida ni da plazos.",
+     "También salió adelante por unanimidad el cambio de la ordenanza fiscal que regula los vados permanentes y las reservas de aparcamiento, que afecta a la cuota inicial de alta. La aprobación es provisional: tras publicarse el anuncio en el Boletín Oficial de la Provincia se abrirá un plazo de 30 días hábiles para consultar el expediente y presentar alegaciones. Si no las hay, la subida quedará como definitiva.",
+     "El alcalde, David de la Viuda, dio cuenta además del informe que descarta ceder la recaudación municipal a REVAL, el organismo de la Diputación, una posibilidad que figuraba en el programa electoral. Según ese documento, el servicio costaría de 28.000 euros en adelante, frente a los menos de 10.000 euros de sueldo que se atribuyen a esa tarea en el Ayuntamiento. REVAL gestionaría unos 15.000 de los cerca de 24.000 recibos que se generan, así que seguirían haciendo falta una persona y un programa informático para el resto. Los cobros, además, pasarían a hacerse en tres plazos al año, cuando ahora se reparten a lo largo de los doce meses.",
+     "En la sesión se contestó también a una pregunta del PSOE sobre la plaza de toros que se instala en la Plaza de España. La respuesta defiende que esa ubicación, decidida en 2008, tuvo respaldo en las urnas, y sostiene que el perjuicio para los negocios no es tan elevado como se plantea. Por ahora no se abrirá el debate, aunque se analizaría el asunto si hubiera una recogida de firmas formal o un informe económico de los afectados que cuantifique las pérdidas. El acta dice que se escucharon las opiniones de ambos partidos, pero no detalla la réplica socialista. Por otro lado, el concejal Luis Miguel Ramos objetó que en el acta anterior no constaba la propuesta de celebrar una jornada de plebiscito el 15 de marzo, coincidiendo con las elecciones a las Cortes; el texto no aclara sobre qué tema. Para esos comicios se sortearon los miembros de las dos mesas electorales, que deben ser notificados en un plazo de tres días."
+    ]
+   }
+  },
+  {
+   "municipality_slug": "mayorga",
+   "municipality_name": "Mayorga",
+   "title": "Pleno municipal de Mayorga",
+   "source_type": "municipal_plenary",
+   "url_original": "https://mayorga.sedelectronica.es/preview-document/29dfc0af-9038-4a1e-bdb9-da9af96fe6fc",
+   "file_url": "https://mayorga.sedelectronica.es/preview-document/29dfc0af-9038-4a1e-bdb9-da9af96fe6fc",
+   "published_at": "2026-02-24",
+   "detected_at": "2027-01-01T11:31:35.860641+00:00",
+   "hash": "9772e0da004c46f8c2c055ecbe4e4f112bfa98a8a7d0643889af7c1cb53f39e3",
+   "confidence": "high",
+   "requires_review": true,
+   "status": "new",
+   "metadata": {
+    "organismo": "Ayuntamiento de Mayorga",
+    "titulo_original": "ACTA DEL PLENO 2026-0001 [Acta Pleno 260126]",
+    "scraper": "SCR-013",
+    "autorizacion": "acceso autorizado expresamente por el ayuntamiento, ver docstring del módulo"
+   },
+   "redaccion": {
+    "titular": "Mayorga tiene ya presupuesto definitivo para 2026 y pide sumar una finca para vivienda protegida",
+    "entradilla": "Las cuentas municipales de 2026 salen adelante sin reclamaciones. En el pleno del 26 de enero, el alcalde explicó además cómo van las viviendas de protección y quedó pendiente de respuesta la petición de una consulta vecinal sobre la plaza.",
+    "cuerpo": [
+     "El presupuesto del Ayuntamiento de Mayorga para 2026 es ya definitivo. Estuvo expuesto al público, con anuncio en el Boletín Oficial de la Provincia y en el tablón municipal, y nadie presentó reclamaciones en ese plazo. El acta no recoge ni el importe total ni en qué se va a gastar, así que por ahí no se puede concretar más.",
+     "De las viviendas de protección se habló en ruegos y preguntas, porque el concejal Luis Miguel Ramos Hernández pidió saber cómo iban las instancias, los planos, el calendario y los requisitos. El alcalde, David de la Viuda Rodríguez, respondió que la arquitecta que llevará el proyecto visitó el inmueble el 5 de enero. Se plantean viviendas de dos plantas y hay dos opciones de diseño para presentar al ayuntamiento. También se ha propuesto a la Junta de Castilla y León incorporar la finca colindante para llegar a más vecinos, y se está a la espera de respuesta. El alcalde añadió que el ayuntamiento está dispuesto a comprar más parcelas si hace falta.",
+     "Según explicó, la aprobación del proyecto está publicada en el BOP por si hubiera alegaciones. No dio fechas de obra ni número de viviendas, y tampoco detalló los requisitos para optar a ellas. A los vecinos que tengan dudas les indicó que pueden pasar por las oficinas municipales, donde se les informará.",
+     "El otro asunto fue la plaza. Ramos Hernández había registrado la víspera una petición para convocar «una jornada de plebiscito» sobre su ubicación, acompañada de un escrito atribuido a los comerciantes de la zona. En ella se habla de las incomodidades que causa «un recurso ubicado de manera dictatorial por el Alcalde de aquella época», aunque el acta no aclara de qué recurso se trata. Como había habido poco tiempo para revisarlo y el escrito de los comerciantes no lleva firmas, se decidió dejar la contestación por escrito para el siguiente pleno. A la sesión asistieron el alcalde y cinco concejales; otros tres faltaron por motivos laborales."
+    ]
+   }
+  }
+ ],
+ "paredes-de-nava": [
+  {
+   "municipality_slug": "paredes-de-nava",
+   "municipality_name": "Paredes de Nava",
+   "title": "Pleno ordinario de Paredes de Nava, sesión del 30 de abril de 2026",
+   "source_type": "municipal_plenary",
+   "url_original": "https://paredesdenava.sedelectronica.es/preview-document/477df01b-6771-42b0-b328-42df251b9679",
+   "file_url": "https://paredesdenava.sedelectronica.es/preview-document/477df01b-6771-42b0-b328-42df251b9679",
+   "published_at": "2026-07-29",
+   "detected_at": "2027-01-01T11:31:48.018671+00:00",
+   "hash": "f8b6b2ab231a528f95f2ce29735e3d9419fde6d07c89f1f90b72bb373cac9bf5",
+   "confidence": "high",
+   "requires_review": true,
+   "status": "new",
+   "metadata": {
+    "organismo": "Ayuntamiento de Paredes de Nava",
+    "titulo_original": "ACTA DEL PLENO 2026-0002 [PLENO ORDINARIO 30-04-2026]",
+    "scraper": "SCR-013",
+    "autorizacion": "acceso autorizado expresamente por el ayuntamiento, ver docstring del módulo"
+   },
+   "redaccion": {
+    "titular": "Paredes de Nava inicia la cesión gratuita de cuatro solares a Somacyl para vivienda protegida",
+    "entradilla": "El pleno del 30 de abril aprobó el convenio con la empresa pública con los votos del PP y el rechazo del PSOE, que pedía poner un tope al precio de las casas. También se trató el futuro de las 454,95 hectáreas comunales adjudicadas a Ibereólica para renovables.",
+    "cuerpo": [
+     "Los solares están en el barrio San Sebastián, 52, y en el barrio Nuevo, 13 D, 23 y 25, y suman casi 3.000 metros cuadrados. El acuerdo salió con 6 votos a favor del PP y 3 en contra del PSOE, y se somete a 20 días de información pública. El convenio da a Somacyl seis meses desde la firma para presentar el proyecto básico y veinte meses para construir desde que contrate las obras; si incumple, las parcelas vuelven al Ayuntamiento. El número de viviendas aparece en blanco en el texto. Serán para venta o alquiler y el Ayuntamiento elegirá a los adjudicatarios, que deberán estar inscritos en el registro de demandantes de vivienda protegida, ingresar entre 1 y 5 veces el IPREM y, salvo excepciones, no tener otra casa. Si se venden, los menores de 36 años tendrán una rebaja del 20% sobre el precio máximo.",
+     "El PSOE dijo estar a favor de ceder los terrenos, pero con límites. Según Jesús Manuel López Infante, una vivienda de 90 metros con garaje y trastero podría venderse por hasta 197.000 euros, y su grupo planteaba dejarla en 109.000, además de restringir el alquiler y la reventa. Pidió incluir ese control o dejar el punto sobre la mesa. El alcalde, Luis A. Calderón, respondió que los precios son adecuados, que Somacyl busca cubrir costes sin ánimo de lucro y que la Junta es quien regula estas cesiones. Ya por urgencia y por unanimidad, el pleno modificó la ordenanza del ICIO, el impuesto sobre las obras, para bonificar el 95% a las declaradas de especial interés municipal por circunstancias sociales. No será automático: habrá que solicitarlo, contar con un informe técnico y pasar por el pleno. El cambio se expone al público durante 30 días.",
+     "En cuanto a Ibereólica Renovables, la propuesta da un año más, hasta el 1 de octubre de 2027, para desarrollar 355,9 hectáreas, que mientras tanto siguen con uso agrícola y pagando canon. En otras 99 hectáreas la etapa de construcción empezaría el 1 de octubre de 2026, a cargo de la filial Solar Alcornoque. El acta recoge el dictamen favorable de la comisión, con 3 votos del PP y una abstención del PSOE, pero no el resultado de la votación en el pleno. Tampoco lo detalla para las fiestas locales de 2027, propuestas por unanimidad en comisión para el 20 de enero y el 8 de septiembre. La Cuenta General de 2025 sí consta aprobada por unanimidad. Y quedó sobre la mesa la ordenanza del PSOE para regular el alojamiento en las Viviendas de los Maestros, con un precio de 5 euros por persona y noche o 30 al día por grupo, a la espera de que se tramite su calificación como albergue.",
+     "En los informes y las preguntas, el alcalde dio por terminadas las obras del paseo Berruguete y anunció el inicio de las cubiertas de la iglesia del cementerio y del edificio de las piscinas, además de la pista de pádel. El Ayuntamiento demolerá de oficio la vivienda de la calle Santiago cuyos escombros invaden acera y calzada, porque los herederos han renunciado a ella. Sobre la circunvalación, Calderón dio la razón al PSOE en que necesita arreglo: la actuación de este año, de 350.000 euros, ha cubierto en torno al 15%, y se valora un proyecto con el colegio de arquitectos. El punto limpio móvil sigue en tramitación y para el día del eclipse se contratará una orquesta."
+    ]
+   }
+  },
+  {
+   "municipality_slug": "paredes-de-nava",
+   "municipality_name": "Paredes de Nava",
+   "title": "Pleno extraordinario de Paredes de Nava, sesión del 30 de marzo de 2026",
+   "source_type": "municipal_plenary",
+   "url_original": "https://paredesdenava.sedelectronica.es/preview-document/8e066d0d-8a60-4ec2-89ed-cdd5f55320ca",
+   "file_url": "https://paredesdenava.sedelectronica.es/preview-document/8e066d0d-8a60-4ec2-89ed-cdd5f55320ca",
+   "published_at": "2026-07-29",
+   "detected_at": "2027-01-01T11:31:48.018671+00:00",
+   "hash": "e209e026672e2292f1694a7702d3fbc54118014d021b85546f62bc1a5e8636cd",
+   "confidence": "high",
+   "requires_review": true,
+   "status": "new",
+   "metadata": {
+    "organismo": "Ayuntamiento de Paredes de Nava",
+    "titulo_original": "ACTA DEL PLENO 2026-0003 [PLENO EXTRA. 30-03-2026]",
+    "scraper": "SCR-013",
+    "autorizacion": "acceso autorizado expresamente por el ayuntamiento, ver docstring del módulo"
+   },
+   "redaccion": {
+    "titular": "Paredes de Nava aprueba un presupuesto de 3,36 millones para 2026, con un aula de la cerámica",
+    "entradilla": "Las cuentas salieron adelante el 30 de marzo con los seis votos del PP y la abstención de los tres concejales del PSOE, cuyas enmiendas aceptó el equipo de gobierno. El pleno aprobó también el censo para el reparto de las tierras comunales, con 56 personas apuntadas.",
+    "cuerpo": [
+     "El presupuesto, aprobado de forma inicial en sesión extraordinaria, queda en 3.356.957 euros. La mayor parte del gasto se va en bienes y servicios (1.211.502 euros) y en personal (1.173.200), y hay 628.515 euros para inversiones. El portavoz de las cuentas por parte del PP, Antonio Gero Rojo, citó entre los destinos del dinero mejoras en el Centro de Día, la residencia, la guardería, el colegio y las instalaciones deportivas, reformas en el edificio de las piscinas, la compra y rehabilitación de viviendas municipales, ayudas para el reto demográfico y un programa mixto de empleo y formación para desempleados en las Casas del Rey.",
+     "El PSOE propuso destinar 10.000 euros a crear el Aula de la Cerámica, un espacio con talleres para niños y adultos, exposiciones de artistas locales y encuentros con invitados. El dinero sale de la partida para el vestuario de los trabajadores, una enmienda socialista de 2021 que, según el grupo, sigue sin ejecutarse. También pidió subir la partida «Paredes Respira» de 14.000 a 19.500 euros para hacer una zona verde en la subida de Carejas; al aceptar el cambio, Gero habló de 19.000. Pese a ello, los socialistas se abstuvieron: Jesús Manuel López Infante dijo que los presupuestos «no son un cheque en blanco», recordó que de sus cinco enmiendas desde 2021 cuatro siguen sin realizarse y la otra han tenido que modificarla, y condicionó un posible voto a favor en los próximos a que se empiece a cumplir lo pactado.",
+     "El censo de aprovechamientos agrícolas de bienes comunales se aprobó por unanimidad. Recoge a los vecinos inscritos entre el 23 de enero y el 20 de febrero, y el acuerdo incluye exponerlo al público durante un mes para consultas y reclamaciones. Es el primer paso del nuevo reparto de lotes, que según la ordenanza municipal se hace cada cuatro años.",
+     "También por unanimidad salió el estudio de detalle promovido por Francisco Payo Quijano, que fija la alineación y los soportales de su casa en la zona de protección del entorno de Santa Eulalia. Contaba con informe favorable de Patrimonio y no recibió alegaciones. Visitación Torres, del PSOE, pidió que la arquitecta municipal tenga en cuenta esa misma normativa en otro tramo de la plaza, el que va de la farmacia al bar Los Vikingos. El pleno aprobó además la cifra de población a 1 de enero de 2026: 1.971 habitantes, 44 más que los 1.927 de un año antes. Gero atribuyó la subida a políticas como la del reto demográfico, y Roberto Osorno pidió actualizar el dato en la web del ayuntamiento."
+    ]
+   }
+  },
+  {
+   "municipality_slug": "paredes-de-nava",
+   "municipality_name": "Paredes de Nava",
+   "title": "Pleno ordinario de Paredes de Nava, sesión del 18 de junio de 2026",
+   "source_type": "municipal_plenary",
+   "url_original": "https://paredesdenava.sedelectronica.es/preview-document/8cd4ef0c-6fc8-4ff8-ac64-72f7fb6b7e85",
+   "file_url": "https://paredesdenava.sedelectronica.es/preview-document/8cd4ef0c-6fc8-4ff8-ac64-72f7fb6b7e85",
+   "published_at": "2026-07-29",
+   "detected_at": "2027-01-01T11:31:48.018671+00:00",
+   "hash": "455acb6a6e04033087a1e4c520677b4a82009d04aab8f404e570cdfb95ca256c",
+   "confidence": "high",
+   "requires_review": true,
+   "status": "new",
+   "metadata": {
+    "organismo": "Ayuntamiento de Paredes de Nava",
+    "titulo_original": "ACTA DEL PLENO 2026-0001 [PLENO ORDINARIO 18-06-2026]",
+    "scraper": "SCR-013",
+    "autorizacion": "acceso autorizado expresamente por el ayuntamiento, ver docstring del módulo"
+   },
+   "redaccion": {
+    "titular": "Paredes de Nava cede gratis cuatro solares a Somacyl para construir viviendas protegidas",
+    "entradilla": "El pleno de junio aprobó de forma definitiva la cesión, con los cinco votos a favor del PP y los tres en contra del PSOE. El convenio fija los plazos de la obra y los requisitos para optar a las casas, que podrán ser en venta o en alquiler.",
+    "cuerpo": [
+     "Los solares están en el barrio San Sebastián, 52 (463 metros cuadrados), y en el barrio Nuevo, en los números 23 (575), 13 D (1.779) y 25 (169). Suman casi 3.000 metros cuadrados que pasan a la empresa pública Somacyl. El Ayuntamiento justifica la cesión por la escasez de viviendas y el crecimiento de población del municipio. El expediente estuvo 20 días en información pública sin reclamaciones, y en eso basó el PP su apoyo, según explicó Antonio Gero. Por el PSOE, Jesús Manuel López Infante se remitió a las observaciones que ya hizo su grupo en la aprobación inicial, que esta acta no detalla. El alcalde, Luis A. Calderón, no asistió y presidió la sesión la teniente de alcalde, Yolanda Diez.",
+     "Desde la firma del convenio, Somacyl tendrá seis meses para presentar el proyecto básico. Una vez aprobado, dispondrá de tres meses para entregar el de ejecución y, tras el visto bueno municipal a este, de otros tres para contratar las obras, que deberán terminarse en veinte meses salvo causas ajenas a la empresa. Si Somacyl incumple, los terrenos volverán al Ayuntamiento con lo que se haya construido. El Consistorio se compromete a tramitar una bonificación del 95% del impuesto de construcciones (ICIO) y se encargará de elegir a los adjudicatarios. Para optar a una vivienda habrá que estar inscrito en el registro de demandantes de vivienda protegida de Castilla y León, tener unos ingresos familiares de entre una y cinco veces el IPREM y no ser titular de otra vivienda en España, con algunas excepciones. Si se destinan a la venta, los menores de 36 años tendrán una rebaja del 20% sobre el precio máximo. El número de viviendas aparece en blanco en el texto del convenio recogido en el acta.",
+     "El pleno también aprobó, esta vez por unanimidad, el censo definitivo para el aprovechamiento agrícola de los bienes comunales. Recoge las altas de los vecinos que se apuntaron entre el 23 de enero y el 20 de febrero, 56 solicitantes en total, y no tuvo reclamaciones durante el mes que estuvo expuesto.",
+     "En ruegos y preguntas, los concejales socialistas se interesaron por varios asuntos pendientes. Gero respondió que la obra de la capilla del cementerio empezará cuando se cosechen las tierras afectadas y que los baños y vestuarios de las piscinas se mejorarán con los Planes Provinciales de 2027; por ahora se ha arreglado el tejado y se han puesto placas solares, que solo sirven para la electricidad. También dijo que los trabajadores municipales mirarán el bache del callejón junto al cuartel de la Guardia Civil, que dificulta el paso hacia el centro de salud y el colegio, y que la bandera LGTBI tiene autorización para colocarse en el Ayuntamiento, como todos los años. El acta no recoge respuesta sobre el hundimiento de la calle el Arco, la zona verde del camino de Carejas, que según el PSOE ya tiene partida presupuestaria, ni si quedan viviendas libres en la harinera."
+    ]
+   }
+  },
+  {
+   "municipality_slug": "paredes-de-nava",
+   "municipality_name": "Paredes de Nava",
+   "title": "Pleno ordinario de Paredes de Nava, sesión del 18 de febrero de 2026",
+   "source_type": "municipal_plenary",
+   "url_original": "https://paredesdenava.sedelectronica.es/preview-document/b179845a-aba9-4b98-9a26-72284de0b3b4",
+   "file_url": "https://paredesdenava.sedelectronica.es/preview-document/b179845a-aba9-4b98-9a26-72284de0b3b4",
+   "published_at": "2026-07-29",
+   "detected_at": "2027-01-01T11:31:48.018671+00:00",
+   "hash": "3b352b33119674744cb0b1ecb72029ecf98029d15b0b0ffb27fd97b0b06ac87c",
+   "confidence": "high",
+   "requires_review": true,
+   "status": "new",
+   "metadata": {
+    "organismo": "Ayuntamiento de Paredes de Nava",
+    "titulo_original": "ACTA DEL PLENO 2026-0004 [PLENO ORDINARIO 18-02-2026]",
+    "scraper": "SCR-013",
+    "autorizacion": "acceso autorizado expresamente por el ayuntamiento, ver docstring del módulo"
+   },
+   "redaccion": {
+    "titular": "Paredes de Nava cierra 2025 con 1,37 millones de remanente para gastos generales",
+    "entradilla": "El pleno del 18 de febrero conoció la liquidación de 2025, con un remanente que cuadruplica el del año anterior. También se habló de vivienda protegida, de la guardería y de los cohetes de San Sebastián, y se propuso que Rosa María Blanco Luque siga como jueza de paz sustituta.",
+    "cuerpo": [
+     "Las cuentas de 2025 se aprobaron por decreto de alcaldía el 10 de febrero, así que el pleno no las votó: se dio por enterado. El remanente de tesorería para gastos generales queda en 1.369.424,71 euros, frente a los 331.117,35 del año anterior, y el resultado presupuestario ajustado es de 1.139.165,99 euros. Los fondos líquidos pasan de 179.972,72 a 1.522.571,12 euros. En el ejercicio se ingresaron además 450.000 euros por pasivos financieros, el capítulo de los préstamos, y se pagaron 276.536,20 por ese mismo concepto. La concejala Visitación Torres Crespo apoyó la liquidación y pidió que se presente pronto el presupuesto de 2026.",
+     "En vivienda no hubo acuerdos, pero sí novedades del alcalde, Luis A. Calderón Nájera. El Ayuntamiento ha pedido ayuda a la Diputación para comprar y rehabilitar una vivienda en la calle Pastoras y se ha reunido con Somacyl para tratar la cesión gratuita de parcelas municipales y la construcción de viviendas de protección oficial. También ha hablado con los propietarios de la Cerámica sobre la posible cesión de un camino municipal, e informó de que está abierta una línea de subvenciones para ampliar polígonos industriales a la que el municipio puede acogerse. Lo que sí se votó, y salió por unanimidad de los nueve concejales, fue proponer a Rosa María Blanco Luque para seguir como jueza de paz sustituta. Su cargo caducaba el 28 de marzo y nadie más se había presentado. En la misma sesión se sortearon los miembros de las dos mesas electorales para las elecciones autonómicas del 15 de marzo.",
+     "En ruegos y preguntas, el alcalde explicó que el padrón municipal da 1.970 habitantes, a falta de la cifra oficial a 1 de enero de 2026, y que aún no se sabe nada de la demanda de CCOO por dos contratos de relevo. Reconoció que hace falta una ordenanza para regular el uso de la Casa de los Maestros, que hasta ahora se cede sin cobrar, y anunció que se convocará al grupo del PSOE a las próximas reuniones de la Mesa de la Lana. Sobre la guardería, la concejala Yolanda Diez dijo que se sospecha de un «acoso y derribo» contra una de las trabajadoras, aunque no se sabe quién lo promueve. Jesús Manuel López Infante denunció que en San Sebastián, durante el toro de cajón, un cohete impactó en los pies del público; Jacob Nieto Fresno respondió que ya se ha apartado a la persona que los tiraba y que se pondrá a otra.",
+     "También salieron los gastos culturales y festivos. La actuación que abrió la Muestra de Teatro costó 2.420 euros y la de cierre, 4.235. En Carnaval se pagaron 200 y 900 euros en charangas, 700 más IVA por el concepto que el acta recoge como «S. Millán», 160 por un taller de cocina y 211,75 por una gymkana. Entre las quejas por el estado del pueblo, los concejales citaron el adoquinado que se hunde en la bajada de la calle El Arco, los baches de República Argentina hasta el colegio y los charcos en el propio centro, donde el alcalde admitió que lo ya hecho parece no ser suficiente. Se comprometió a intentar que la barredora pase más por la circunvalación, pero el equipo de gobierno no ve la propuesta de poner un sotechado en el punto limpio. El árbol de Navidad de luz para la plaza se ha mirado, según Diez, pero los precios son «exorbitantes»."
+    ]
+   }
+  }
+ ],
+ "sahagun": [
+  {
+   "municipality_slug": "sahagun",
+   "municipality_name": "Sahagún",
+   "title": "Pleno municipal de Sahagún",
+   "source_type": "municipal_plenary",
+   "url_original": "https://sahagun.sedelectronica.es/preview-document/381dec1d-cc60-495b-85cb-cf4ed26fea41",
+   "file_url": "https://sahagun.sedelectronica.es/preview-document/381dec1d-cc60-495b-85cb-cf4ed26fea41",
+   "published_at": "2026-11-05",
+   "detected_at": "2027-01-01T11:32:00.556576+00:00",
+   "hash": "21d8a5db576fb04e9c86678486e63f1920bf9cd086e16919dbf73c3113d34bc9",
+   "confidence": "high",
+   "requires_review": true,
+   "status": "new",
+   "metadata": {
+    "organismo": "Ayuntamiento de Sahagún",
+    "titulo_original": "ACTA DEL PLENO 2026-0010 [ACTA PLN/2026/8]",
+    "scraper": "SCR-013",
+    "autorizacion": "acceso autorizado expresamente por el ayuntamiento, ver docstring del módulo"
+   },
+   "redaccion": {
+    "titular": "Sahagún mueve 98.870 euros del presupuesto para reforzar actividades culturales y deportivas",
+    "entradilla": "El pleno aprobó el 4 de noviembre, con los votos del PP, el rechazo de UPL y la abstención del PSOE, un cambio de partidas que suma 70.000 euros a actividades culturales y deportivas. También salió adelante el sorteo de las mesas para las elecciones generales del 29 de noviembre.",
+    "cuerpo": [
+     "El grueso del dinero, 98.870,88 euros en total, va a dos partidas de actividades culturales y deportivas: una sube 40.000 euros, hasta los 155.597,28, y la otra 30.000, hasta los 90.200. Otros 20.000 euros refuerzan una partida de trabajos realizados por otras empresas y 8.870,88 van a la de familias e instituciones sin fines de lucro, que se queda en 44.870,88. Para cuadrarlo, el mayor recorte, de 55.000 euros, sale de otra partida de trabajos de empresas externas, que baja de 138.719,92 a 83.719,92. También se quitan 14.000 euros de infraestructuras y bienes naturales, 8.340,88 de la aportación a mancomunidades, 6.000 de repuestos de maquinaria, 5.000 de energía eléctrica y 530 de otras entidades que agrupan municipios. Las partidas de elementos de transporte (7.000 euros) y mobiliario (3.000) se quedan a cero.",
+     "El cambio se aprobó con los cinco votos del PP, uno en contra de UPL y las dos abstenciones del PSOE. Antes de votar, Alfonso Vallecillo se mostró sorprendido de que hiciera falta modificar un presupuesto aprobado hace poco. El alcalde, Zacarías José Gutiérrez, respondió que el ejercicio está en su recta final y que hay partidas que no se van a agotar mientras otras necesitan más dinero. Lisandro Eugenio de la Viuda preguntó de dónde salían los fondos y si alguna partida se quedaba sin crédito, y el alcalde detalló las que bajan, las que suben y para qué.",
+     "Por unanimidad se aprobó una segunda modificación, de 4.698,02 euros, que se paga con las indemnizaciones de los seguros por varios siniestros. Cubre la reparación de una farola derribada (1.995,90 euros), de una luminaria de mobiliario urbano (1.418,20), de una luminaria pública (981,42) y de una barra de protección de contenedores (302,50). Las dos modificaciones tienen aprobación inicial y se exponen al público durante quince días. Si nadie reclama, quedarán aprobadas de forma definitiva; si hay reclamaciones, el pleno tendrá un mes para resolverlas.",
+     "La sesión, extraordinaria, duró trece minutos, de 8:07 a 8:20 de la mañana, y faltaron tres concejales: Ana Cristina Pacho, Mónica Valbuena y Paula Conde. En ella se sortearon por ordenador los presidentes, vocales y suplentes de las mesas electorales para las generales del 29 de noviembre. El acta no recoge los nombres de las personas designadas."
+    ]
+   }
+  },
+  {
+   "municipality_slug": "sahagun",
+   "municipality_name": "Sahagún",
+   "title": "Pleno municipal de Sahagún",
+   "source_type": "municipal_plenary",
+   "url_original": "https://sahagun.sedelectronica.es/preview-document/b97b4a60-bee1-4918-8e96-0799ac08c78e",
+   "file_url": "https://sahagun.sedelectronica.es/preview-document/b97b4a60-bee1-4918-8e96-0799ac08c78e",
+   "published_at": "2026-09-28",
+   "detected_at": "2027-01-01T11:32:00.556576+00:00",
+   "hash": "2f9d6da17344b0ff452547ed32946cf8835d5772b0a0b6d4746a03873e3c03d8",
+   "confidence": "high",
+   "requires_review": true,
+   "status": "new",
+   "metadata": {
+    "organismo": "Ayuntamiento de Sahagún",
+    "titulo_original": "ACTA DEL PLENO 2026-0009 [ACTA PLN/2026/7]",
+    "scraper": "SCR-013",
+    "autorizacion": "acceso autorizado expresamente por el ayuntamiento, ver docstring del módulo"
+   },
+   "redaccion": {
+    "titular": "Sahagún aprueba duplicar las tasas de madrugadores y comedor en la escuela infantil",
+    "entradilla": "Los dos servicios pasarán de 15 a 30 euros, con los votos del PP y el rechazo de UPL y PSOE. El pleno del 17 de septiembre también aprobó, con la misma división, unas cuentas de 2025 con un remanente negativo de más de 1,5 millones.",
+    "cuerpo": [
+     "La subida en la escuela infantil afecta también a los servicios esporádicos, que pasan de 3 a 6 euros. Salió adelante con los seis votos del PP y los tres en contra de UPL y PSOE. La concejala Margarita Díez Valderrey defendió que las tasas no cubren el gasto real, que está prevista la contratación de otra trabajadora fija y que a la mayoría de las familias no les repercutirá, porque el horario de 9:00 a 14:00 es gratuito. El socialista Alfonso Vallecillo respondió que se encarece un servicio básico para recaudar menos de 2.500 euros más, y Adrián Paniagua (UPL) advirtió de lo que pagarían las familias si la Junta dejara de asumir el coste. La aprobación es provisional: habrá treinta días para presentar reclamaciones y, si no las hay, quedará como definitiva.",
+     "La Cuenta General de 2025 se aprobó por cinco votos del PP contra tres de PSOE y UPL. Vallecillo citó el informe de la Secretaría-Intervención, con un remanente de tesorería para gastos generales negativo en 1.513.842,13 euros, falta de liquidez y gastos pendientes de aplicar al presupuesto, y habló de un problema estructural. Paniagua criticó la falta de inversión. Zacarías José Gutiérrez, que presidió la sesión, admitió que las cuentas no son las que deberían ser y anunció inversiones de alrededor de un millón de euros para este ejercicio. Más tarde se informó de que la Intervención había formulado 44 reparos en el último trimestre. Por unanimidad se aprobó un régimen de fiscalización previa limitada a requisitos básicos para los expedientes de gasto, que según Vallecillo abrevia los procedimientos.",
+     "También cambia, por unanimidad y tras retocarse el texto en la propia sesión, la ordenanza de la tasa por expedición de documentos. Los certificados costarán 2 euros, salvo el de empadronamiento, que queda fuera de esa tarifa; los informes urbanísticos o de habitabilidad, 20; las autorizaciones y comunicaciones previas, 10; y los derechos de examen irán de 7 a 25 euros según el grupo. La reforma partió de que no procede mantener la cuota de la biblioteca municipal, integrada en la red de Castilla y León. El Puerro de Oro 2026 será, a título póstumo y con el voto de todos, para el filólogo sahagunense Joaquín González Cuenca, fallecido en 2023, cuya biblioteca, de más de 20.000 libros, fue donada al Ayuntamiento. En cambio, el de 2025 para el equipo directivo, el AMPA y los docentes del IES Fernando de Castro no alcanzó la mayoría absoluta: tuvo dos votos a favor, de PSOE y UPL, y cinco abstenciones del PP. Ana Cristina Pacho (UPL) no votó por ser miembro del AMPA.",
+     "Hubo unanimidad, además, para aprobar la nueva denominación y numeración de dos vías de Galleguillos de Campos, la moción socialista contra la LGTBIfobia y la donación del lienzo «La Virgen Peregrina de Sahagún», de Luis Zotes, que se expondrá en la Peregrina. En ruegos y preguntas, Gutiérrez explicó que los contadores del agua se han leído este verano y que, si faltaban tres trimestres, la cuantía se repartirá entre ellos. Sobre los Planes Provinciales pendientes, dijo que se puede volver a pedir una ampliación de plazo de uno o dos meses y que el contratista asegura que las obras se harán. También descartó por ahora que la Mancomunidad recoja la basura de los mercados, porque obligaría a trabajar en sábado, el día de descanso de la plantilla. De cara al próximo Año Jacobeo, el equipo de gobierno reconoció que no tiene un plan concreto de promoción, aunque se mostró abierto a propuestas, y se debatió cómo mejorar la señalización para que los peregrinos entren en el centro."
+    ]
+   }
+  }
+ ],
+ "villalon-de-campos": [
+  {
+   "municipality_slug": "villalon-de-campos",
+   "municipality_name": "Villalón de Campos",
+   "title": "Pleno municipal de Villalón de Campos",
+   "source_type": "municipal_plenary",
+   "url_original": "https://villalondecampos.sedelectronica.es/preview-document/fcdd33dd-fbe7-4cfe-82e0-b1153c45f37d",
+   "file_url": "https://villalondecampos.sedelectronica.es/preview-document/fcdd33dd-fbe7-4cfe-82e0-b1153c45f37d",
+   "published_at": "2025-07-30",
+   "detected_at": "2027-01-01T11:32:06.167847+00:00",
+   "hash": "eb0c5e22c5f7cb1a4551b4b62661a4ac04b5ee4a5e3773a7af0b36d466cb1844",
+   "confidence": "high",
+   "requires_review": true,
+   "status": "new",
+   "metadata": {
+    "organismo": "Ayuntamiento de Villalón de Campos",
+    "titulo_original": "Borrador de acta",
+    "scraper": "SCR-013",
+    "autorizacion": "acceso autorizado expresamente por el ayuntamiento, ver docstring del módulo"
+   },
+   "redaccion": {
+    "titular": "Villalón de Campos aprueba el convenio de su personal laboral y elige juez de paz",
+    "entradilla": "El pleno extraordinario del 30 de julio dio el visto bueno al convenio colectivo de los trabajadores laborales del Ayuntamiento, corregido tras la revisión de Trabajo, y eligió a Santiago Arias Llorente como juez de paz titular y a Paula Arias González como sustituta.",
+    "cuerpo": [
+     "El convenio vuelve al pleno después de un primer intento de registro. El 17 de junio se envió a la Oficina Territorial de Trabajo para su registro, depósito y publicación, pero al revisarlo se observaron cuestiones que había que modificar. Según el acta, esos cambios ya están hechos, y el representante de los trabajadores y el jefe de personal del Ayuntamiento han mantenido varias reuniones para sacar adelante el texto. El pleno aprobó por unanimidad el acuerdo de la comisión negociadora.",
+     "Ahora las partes tienen que firmar el convenio. Después, la comisión negociadora lo presentará de nuevo ante la autoridad laboral para que lo registre y ordene su publicación en el Boletín Oficial de la Provincia. El acta no detalla qué se ha corregido ni qué condiciones recoge el convenio: remite al texto que consta en el expediente.",
+     "El otro acuerdo fue la elección de juez de paz, que corresponde al pleno. El Tribunal Superior de Justicia de Castilla y León había comunicado al Ayuntamiento que terminaba el mandato del juez y de su sustituto, y pedía que se eligiera a personas dispuestas a aceptar los cargos. A la convocatoria se presentaron dos solicitudes, las de Santiago Arias Llorente y Paula Arias González, y el pleno los consideró idóneos, entre otras razones, por su experiencia en el cargo. Tras un breve debate, del que el acta no da detalles, salieron elegidos con los cinco votos de los presentes. La propuesta de nombramiento se envía a la Sala de Gobierno del Tribunal Superior, en Burgos, a través del juzgado de Medina de Rioseco.",
+     "A la sesión, convocada como extraordinaria por motivos de plazos, acudieron cinco de los nueve concejales: el alcalde, José Ángel Alonso Pérez, Aniceto Maroto González, Andrea Fernández Vicente, Ricardo Criado Peña y Vanesa de las Cuevas del Amo. Los otros cuatro, Álvaro Ramos Hurtado, Cristina Vázquez Andrés, Héctor Aparicio Ungidos y Teresa Lorena Vegas Rodríguez, excusaron su ausencia por obligaciones laborales. No hubo ruegos ni preguntas."
+    ]
+   }
+  },
+  {
+   "municipality_slug": "villalon-de-campos",
+   "municipality_name": "Villalón de Campos",
+   "title": "Pleno municipal de Villalón de Campos",
+   "source_type": "municipal_plenary",
+   "url_original": "https://villalondecampos.sedelectronica.es/preview-document/cb729ac9-596e-4e6e-bf2a-662088cf6ff5",
+   "file_url": "https://villalondecampos.sedelectronica.es/preview-document/cb729ac9-596e-4e6e-bf2a-662088cf6ff5",
+   "published_at": "2025-07-30",
+   "detected_at": "2027-01-01T11:32:06.167847+00:00",
+   "hash": "e6f5d3882256a8096e8637b98ad17d3b725793c82d1121175f4eef8b5afbf31b",
+   "confidence": "high",
+   "requires_review": true,
+   "status": "new",
+   "metadata": {
+    "organismo": "Ayuntamiento de Villalón de Campos",
+    "titulo_original": "Borrador de acta",
+    "scraper": "SCR-013",
+    "autorizacion": "acceso autorizado expresamente por el ayuntamiento, ver docstring del módulo"
+   },
+   "redaccion": {
+    "titular": "Villalón de Campos adjudica a Imesapi la renovación del alumbrado público con fondos europeos",
+    "entradilla": "El pleno, reunido de urgencia el 5 de abril de 2024, dio la obra a la empresa mejor puntuada de las cinco que se presentaron. El acta no recoge ni el importe del contrato ni el plazo de ejecución.",
+    "cuerpo": [
+     "Imesapi, S.A. se encargará de renovar el alumbrado público exterior de Villalón de Campos. La empresa sumó 96,24 puntos en la valoración de la mesa de contratación, más de trece por encima de la segunda, Etralux, que se quedó en 83,08. Detrás quedaron Elsamex Gestión de Infraestructuras (81,5), Electricidad Pascual de Diego (80,79) y Aneum Led (7,25), que figura como no calificada en uno de los dos bloques de criterios. Las cinco ofertas se presentaron el 11 de marzo.",
+     "La obra está financiada por la Unión Europea a través de los fondos Next Generation, dentro del programa DUS 5000, que gestiona el IDAE y apoya proyectos de energía limpia en municipios de menos de 5.000 habitantes. En este caso, la ayuda entra en la línea dedicada al alumbrado eficiente y a la lucha contra la contaminación lumínica. El acuerdo carga el gasto a una partida del presupuesto municipal vigente, pero no dice cuánto costará la obra.",
+     "Una vez notificada la adjudicación, la empresa tiene quince días hábiles para formalizar el contrato. Antes de empezar deberá presentar el plan de seguridad y salud, y solo después se firmará el acta de replanteo e inicio de la obra. También tendrá que avisar al Ayuntamiento con antelación de la fecha de comienzo, que el acta no concreta. El alcalde, José Ángel Alonso Pérez, queda facultado para firmar el contrato.",
+     "La sesión duró 17 minutos y se convocó de urgencia para adjudicar dentro del plazo legal. Asistieron cuatro de los nueve miembros de la corporación: el alcalde, Aniceto Maroto González, Andrea Fernández Vicente y Ricardo Criado Peña. Los otros cinco excusaron su ausencia por obligaciones laborales. El acta registra la votación de la adjudicación como favorable por unanimidad o asentimiento, aunque el texto del acuerdo habla de «mayoría»; no detalla votos en contra ni abstenciones. No hubo más asuntos de fondo ni ruegos y preguntas."
+    ]
+   }
+  },
+  {
+   "municipality_slug": "villalon-de-campos",
+   "municipality_name": "Villalón de Campos",
+   "title": "Pleno municipal de Villalón de Campos",
+   "source_type": "municipal_plenary",
+   "url_original": "https://villalondecampos.sedelectronica.es/preview-document/c95dfaa9-5aa3-4bbe-9e74-39844aafa9c2",
+   "file_url": "https://villalondecampos.sedelectronica.es/preview-document/c95dfaa9-5aa3-4bbe-9e74-39844aafa9c2",
+   "published_at": "2025-07-30",
+   "detected_at": "2027-01-01T11:32:06.167847+00:00",
+   "hash": "d21366a651cbc4e3a69451dc2ad60645ff922ff0b4adfaa4c648c4ac09e7754b",
+   "confidence": "high",
+   "requires_review": true,
+   "status": "new",
+   "metadata": {
+    "organismo": "Ayuntamiento de Villalón de Campos",
+    "titulo_original": "Borrador de acta",
+    "scraper": "SCR-013",
+    "autorizacion": "acceso autorizado expresamente por el ayuntamiento, ver docstring del módulo"
+   },
+   "redaccion": {
+    "titular": "Villalón de Campos aprueba 288.000 euros de obra del alumbrado y cambia la tasa de depuración",
+    "entradilla": "El pleno del 13 de septiembre de 2024 dio el visto bueno a las dos primeras certificaciones de la renovación de las luminarias y fijó lo que pagarán por depuración hogares, comercios e industrias. También acordó hasta dónde responde el Ayuntamiento cuando hay una fuga de agua en la calle.",
+    "cuerpo": [
+     "Las dos certificaciones corresponden a los trabajos de julio y agosto de 2024 de la empresa adjudicataria, IMESAPI, S.A. La primera es de 119.232,36 euros y la segunda de 169.042,36, IVA incluido: 288.274,72 euros en total. Con el acuerdo, el Ayuntamiento reconoce la obligación de pago y pasa las facturas a Intervención para que se abonen. La obra está incluida en el programa DUS 5000, de ayudas a proyectos de energía limpia en municipios pequeños, y se financia con fondos europeos Next Generation.",
+     "El pleno aprobó además la modificación de la ordenanza fiscal de vertidos y del reglamento de uso del alcantarillado. Los abonados domésticos pagarán por depuración 5,99 euros al trimestre si consumen 1 metro cúbico de agua o más, y 2,99 euros si no llegan a esa cantidad. Para los comercios, la cuota trimestral será de 13 euros. Para las industrias será de 1.500 euros, que suben a 3.500 cuando el valor «K» sea mayor de 3; el acta no explica qué mide ese valor ni recoge las tarifas anteriores. El cambio debe exponerse al público durante treinta días hábiles para que los interesados puedan presentar reclamaciones y, si no hay ninguna, quedará aprobado de forma definitiva.",
+     "Por la vía de urgencia, y a propuesta del concejal de Urbanismo, se fijó un criterio común para las fugas de agua en las calles. El Ayuntamiento se hace responsable de la canalización general y de los enganches hasta el contador, siempre que este se encuentre en la acera. Si el contador está empotrado en una pared, los empleados municipales no deberán picar, por el riesgo de que se desprendan materiales cerámicos o decorativos de la vivienda. Su intervención llegará, en todo caso, hasta la acera de la casa.",
+     "También salió adelante la cuenta general de 2023, que se remitirá al Tribunal de Cuentas y al Ministerio de Hacienda. Todos los acuerdos se aprobaron por unanimidad o asentimiento, con cuatro de los nueve miembros de la corporación presentes: el alcalde, José Ángel Alonso Pérez, y Álvaro Ramos Hurtado, Aniceto Maroto González y Ricardo Criado Peña. Los otros cinco excusaron su ausencia por obligaciones laborales. En el apartado de mociones figura una propuesta del alcalde con votación favorable, pero el acta deja el texto en puntos suspensivos y no permite saber en qué consistía. No hubo ruegos ni preguntas y la sesión duró 37 minutos."
+    ]
+   }
+  },
+  {
+   "municipality_slug": "villalon-de-campos",
+   "municipality_name": "Villalón de Campos",
+   "title": "Pleno municipal de Villalón de Campos",
+   "source_type": "municipal_plenary",
+   "url_original": "https://villalondecampos.sedelectronica.es/preview-document/164072d0-b8e1-4334-a2aa-913efdb7f14a",
+   "file_url": "https://villalondecampos.sedelectronica.es/preview-document/164072d0-b8e1-4334-a2aa-913efdb7f14a",
+   "published_at": "2025-07-30",
+   "detected_at": "2027-01-01T11:32:06.167847+00:00",
+   "hash": "a7015647643d1b317bf26850be38482325bb57ff28ebd5a9b8a00276ba118721",
+   "confidence": "high",
+   "requires_review": true,
+   "status": "new",
+   "metadata": {
+    "organismo": "Ayuntamiento de Villalón de Campos",
+    "titulo_original": "Borrador de acta",
+    "scraper": "SCR-013",
+    "autorizacion": "acceso autorizado expresamente por el ayuntamiento, ver docstring del módulo"
+   },
+   "redaccion": {
+    "titular": "Villalón de Campos respalda ir a los tribunales contra una sanción de 20.000 euros de la CHD",
+    "entradilla": "El pleno ratificó el recurso contra la Confederación Hidrográfica del Duero, que reclama además 7.651,98 euros por daños. También aprobó el convenio del personal laboral y la última certificación del nuevo alumbrado.",
+    "cuerpo": [
+     "El recurso ya estaba en marcha cuando llegó al pleno del 13 de junio. La Confederación resolvió el expediente el 13 de febrero, por supuestas infracciones en materia de aguas que el acta no detalla, y el Ayuntamiento acudió el 14 de abril al Tribunal Superior de Justicia de Castilla y León, que lo admitió a trámite el 20 de mayo. El Ayuntamiento sostiene que no se le pueden imputar los hechos y que la sanción es desproporcionada, porque no valora bien ni la culpa ni su capacidad económica. El acuerdo ratifica lo ya hecho y confirma al abogado y al procurador que llevan el caso. Salió con los cuatro votos de los asistentes: Andrea Fernández Vicente, que presidía la sesión, Aniceto Maroto González, Héctor Aparicio Ungidos y Ricardo Criado Peña. Los otros cinco miembros de la corporación excusaron su ausencia por obligaciones laborales.",
+     "La renovación del alumbrado público entra en su recta final administrativa. El pleno aprobó por unanimidad la sexta y última certificación de obra, con una factura de 33.866,02 euros, y el acta de recepción de los trabajos. El contrato se había adjudicado a la empresa Imesapi y la obra se enmarca en el programa DUS 5000, de ayudas a proyectos de energía limpia en municipios pequeños, financiado con fondos europeos Next Generation.",
+     "También por unanimidad salió adelante el nuevo convenio colectivo del personal laboral del Ayuntamiento, negociado con el representante de los trabajadores porque el anterior había caducado. El acta no recoge qué condiciones cambian. Falta que las partes lo firmen y que se presente ante la autoridad laboral para su registro y su publicación en el Boletín Oficial de la Provincia.",
+     "Quedaron fijadas, además, las fiestas locales de 2026: serán el 29 de junio y el 8 de septiembre. La sesión duró 39 minutos y terminó sin mociones, asuntos urgentes ni ruegos y preguntas."
+    ]
+   }
+  },
+  {
+   "municipality_slug": "villalon-de-campos",
+   "municipality_name": "Villalón de Campos",
+   "title": "Pleno municipal de Villalón de Campos",
+   "source_type": "municipal_plenary",
+   "url_original": "https://villalondecampos.sedelectronica.es/preview-document/27887bb7-be7e-4600-aaf2-95f4df52e290",
+   "file_url": "https://villalondecampos.sedelectronica.es/preview-document/27887bb7-be7e-4600-aaf2-95f4df52e290",
+   "published_at": "2025-07-30",
+   "detected_at": "2027-01-01T11:32:06.167847+00:00",
+   "hash": "a5f2351841e8446da9b7a22fd9f2c303fba28f558c5b5865c6f078ec948f3794",
+   "confidence": "high",
+   "requires_review": true,
+   "status": "new",
+   "metadata": {
+    "organismo": "Ayuntamiento de Villalón de Campos",
+    "titulo_original": "Borrador de acta",
+    "scraper": "SCR-013",
+    "autorizacion": "acceso autorizado expresamente por el ayuntamiento, ver docstring del módulo"
+   },
+   "redaccion": {
+    "titular": "Villalón de Campos sorteó en pleno las mesas electorales de las municipales de mayo de 2023",
+    "entradilla": "El pleno extraordinario del 2 de mayo de 2023 duró cinco minutos y tuvo un único asunto: elegir por sorteo a los miembros de las dos mesas para las elecciones locales del 28 de mayo. No hubo más acuerdos.",
+    "cuerpo": [
+     "Del sorteo salieron 18 vecinos, nueve por cada mesa de la sección 001, la A y la B: un presidente y dos vocales titulares, cada uno con dos suplentes. Se hizo con la plataforma informática IDA_CELEC, siguiendo las instrucciones del INE, y el punto salió adelante por unanimidad. Para la mesa B, el acta fija como local electoral el Ayuntamiento, en el número 2 de la plaza del Rollo; para la mesa A no indica la ubicación.",
+     "La sesión, presidida por José Ángel Alonso Pérez, empezó a las 9:00 y terminó a las 9:05. Asistieron cinco de los nueve miembros de la corporación: además del presidente, Andrea Fernández Vicente, Aniceto Maroto González, Javier González Trapote y Marta Maroto del Olmo. Azucena Carrillo Cristín, Luis Ángel Tejo González, Teresa Lorena Vegas Rodríguez y Vanesa de las Cuevas del Amo excusaron su ausencia por motivos laborales. No se trató ningún asunto de control ni hubo ruegos y preguntas."
+    ]
+   }
+  },
+  {
+   "municipality_slug": "villalon-de-campos",
+   "municipality_name": "Villalón de Campos",
+   "title": "Pleno municipal de Villalón de Campos",
+   "source_type": "municipal_plenary",
+   "url_original": "https://villalondecampos.sedelectronica.es/preview-document/e79c669a-54d7-4351-82c0-2055a546f0c8",
+   "file_url": "https://villalondecampos.sedelectronica.es/preview-document/e79c669a-54d7-4351-82c0-2055a546f0c8",
+   "published_at": "2025-07-30",
+   "detected_at": "2027-01-01T11:32:06.167847+00:00",
+   "hash": "a43f5a7b9e6e9812c236c5fbb0397095d35eccbb8abb7cf0b8380d7e62983f92",
+   "confidence": "high",
+   "requires_review": true,
+   "status": "new",
+   "metadata": {
+    "organismo": "Ayuntamiento de Villalón de Campos",
+    "titulo_original": "Borrador de acta",
+    "scraper": "SCR-013",
+    "autorizacion": "acceso autorizado expresamente por el ayuntamiento, ver docstring del módulo"
+   },
+   "redaccion": {
+    "titular": "Villalón de Campos vuelve a licitar la renovación del alumbrado público por 454.043 euros",
+    "entradilla": "El pleno extraordinario del 10 de noviembre de 2023 aprobó por unanimidad el proyecto y el nuevo expediente de contratación de la obra, tras declarar desierta la primera licitación. También dio el visto bueno inicial a cambios en el impuesto de vehículos, con una bonificación del 75% para los eléctricos puros.",
+    "cuerpo": [
+     "La obra renovará las instalaciones eléctricas del alumbrado exterior de la localidad, en concreto las identificadas en el proyecto como CM 01 a CM 12. El presupuesto de licitación es de 375.242,28 euros sin IVA, 454.043,16 con el impuesto incluido, y el Ayuntamiento cuenta para ello con una ayuda europea de hasta 577.045,71 euros del programa DUS 5000, destinado a proyectos de energía limpia en municipios de reto demográfico. El proyecto técnico es del ingeniero Rafael García Soriano, a quien el pleno nombró también director de obra y coordinador de seguridad y salud.",
+     "El contrato se adjudicará por procedimiento abierto simplificado, con el 1 de diciembre de 2023 como fecha de inicio prevista y una duración de cuatro meses. Antes de aprobar el nuevo expediente, los concejales declararon desierta la primera licitación con cargo a estos fondos, que el acta cita como «Obra de Reforma del Ayuntamiento», sin explicar por qué no salió adelante. El pleno aprobó además los pliegos y el gasto, y designó la mesa de contratación, que presidirá el alcalde, José Ángel Alonso Pérez.",
+     "En el impuesto de vehículos, el texto aprobado recoge una bonificación del 75% de la cuota para los eléctricos puros y los de cero emisiones, y otra del 50% para los coches históricos o con más de 30 años desde su fabricación. La modificación de la ordenanza es inicial: se expondrá durante treinta días hábiles en el tablón de anuncios y en el Boletín Oficial de la Provincia para que los interesados puedan presentar reclamaciones. Si no hay ninguna, quedará aprobada definitivamente.",
+     "El pleno modificó también el plan antifraude aprobado en mayo de 2022, para adaptarlo a las normas que se exigen a quienes gestionan fondos europeos. Los posibles conflictos de interés en contratos y subvenciones pagados con ese dinero se analizarán con una herramienta informática de la Agencia Tributaria antes de valorar las ofertas o solicitudes, y se creará un canal de denuncias en la sede electrónica municipal. Todos los acuerdos salieron por unanimidad de los siete asistentes; Cristina Vázquez Andrés y Vanesa de las Cuevas del Amo excusaron su ausencia por motivos laborales. La sesión duró 27 minutos y no hubo ruegos ni preguntas."
+    ]
+   }
+  },
+  {
+   "municipality_slug": "villalon-de-campos",
+   "municipality_name": "Villalón de Campos",
+   "title": "Pleno municipal de Villalón de Campos",
+   "source_type": "municipal_plenary",
+   "url_original": "https://villalondecampos.sedelectronica.es/preview-document/9409fb98-1618-4da5-865f-c1bad8c8190c",
+   "file_url": "https://villalondecampos.sedelectronica.es/preview-document/9409fb98-1618-4da5-865f-c1bad8c8190c",
+   "published_at": "2025-07-30",
+   "detected_at": "2027-01-01T11:32:06.167847+00:00",
+   "hash": "a26081460087a9ace481709066e09725eb600a7a4b9387264016d98f9d08e71d",
+   "confidence": "high",
+   "requires_review": true,
+   "status": "new",
+   "metadata": {
+    "organismo": "Ayuntamiento de Villalón de Campos",
+    "titulo_original": "Borrador de acta",
+    "scraper": "SCR-013",
+    "autorizacion": "acceso autorizado expresamente por el ayuntamiento, ver docstring del módulo"
+   },
+   "redaccion": {
+    "titular": "Villalón de Campos aprueba de forma provisional un IBI urbano del 0,72 % y rústico del 0,90 %",
+    "entradilla": "El pleno del 22 de septiembre de 2023 también cambió las normas para las terrazas y las tarifas de instalaciones deportivas, dio nuevo nombre a un tramo de la carretera circunvalación y nombró alcaldesa perpetua a la Virgen de Fuentes.",
+    "cuerpo": [
+     "La modificación de la ordenanza del Impuesto sobre Bienes Inmuebles deja el tipo de gravamen en el 0,72 % para los bienes urbanos, el 0,90 % para los rústicos y el 0,60 % para los de naturaleza especial. El acta no recoge los tipos anteriores, así que con ese documento no se puede saber cuánto cambia el recibo. La aprobación es provisional: se abre un plazo de treinta días de información pública, con anuncio en el Boletín Oficial de la Provincia y en el tablón del Ayuntamiento, para presentar reclamaciones o sugerencias. Si no hay ninguna, la ordenanza quedará aprobada definitivamente sin volver a pleno.",
+     "El mismo trámite seguirán otras dos ordenanzas. La que regula la ocupación de la vía pública obligará a los titulares de mesas y sillas con permiso estacional o anual a tener a la vista la autorización municipal y un plano, autorizado por el Ayuntamiento, con la situación de la zona ocupada. Ambos documentos tendrán que renovarse cada año. En la tasa por usar locales y espacios municipales se añade un epígrafe para otras instalaciones deportivas con calefacción y agua caliente, a 1 euro al día o 20 euros al mes. El acta incluye dos redacciones de ese epígrafe, y la segunda suma una tarifa semanal de 8,50 euros.",
+     "Por la vía de urgencia entraron dos asuntos más. El tramo que figura en catastro como carretera circunvalación, entre la calle San Juan y la calle Tusones, pasará a llamarse calle Fernando III el Santo. El cambio lo había pedido Catastro por escrito y varios vecinos habían reclamado por los perjuicios de que hubiera dos vías con el mismo nombre. El pleno aprobó también conceder a la Virgen de Nuestra Señora de Fuentes, patrona de la localidad, el título honorífico de alcaldesa perpetua y honoraria de Villalón de Campos.",
+     "Salió adelante además una moción del Grupo Popular contra la tramitación de una ley de amnistía. El texto rechaza cualquier amnistía o indulto generalizado, anima a los dos partidos mayoritarios a buscar acuerdos de Estado y se enviará a la Presidencia del Gobierno, a varios ministerios, a los portavoces parlamentarios del Congreso y el Senado y a la Federación Española de Municipios y Provincias. Todos los puntos se aprobaron por unanimidad o asentimiento y el acta no recoge debate. A la sesión, presidida por José Ángel Alonso Pérez y de 27 minutos, asistieron cinco de los nueve miembros de la corporación; los otros cuatro excusaron su ausencia por motivos laborales."
+    ]
+   }
+  },
+  {
+   "municipality_slug": "villalon-de-campos",
+   "municipality_name": "Villalón de Campos",
+   "title": "Pleno municipal de Villalón de Campos",
+   "source_type": "municipal_plenary",
+   "url_original": "https://villalondecampos.sedelectronica.es/preview-document/fb53990e-ac87-4e5f-82ed-12b650056f0e",
+   "file_url": "https://villalondecampos.sedelectronica.es/preview-document/fb53990e-ac87-4e5f-82ed-12b650056f0e",
+   "published_at": "2025-07-30",
+   "detected_at": "2027-01-01T11:32:06.167847+00:00",
+   "hash": "93db88f5a6e6d450db20ddcf4272c11c231e57f6e42ff3a10a64e17ebf32861b",
+   "confidence": "high",
+   "requires_review": true,
+   "status": "new",
+   "metadata": {
+    "organismo": "Ayuntamiento de Villalón de Campos",
+    "titulo_original": "Borrador de acta",
+    "scraper": "SCR-013",
+    "autorizacion": "acceso autorizado expresamente por el ayuntamiento, ver docstring del módulo"
+   },
+   "redaccion": {
+    "titular": "el pleno de Villalón de Campos se limita a trámites internos, sin acuerdos de fondo",
+    "entradilla": "La única votación que recoge el acta es la aprobación, por unanimidad, de las actas anteriores. No consta ningún acuerdo sobre dinero, obras, ordenanzas o personal.",
+    "cuerpo": [
+     "La sesión ordinaria, presidida por José Ángel Alonso Pérez, reunió a siete de los nueve miembros del pleno; Cristina Vázquez Andrés y Teresa Lorena Vegas Rodríguez excusaron su ausencia por obligaciones laborales. Los apartados de mociones y asuntos urgentes figuran en blanco, igual que el de los decretos de alcaldía, del que no se da ningún detalle, y en ruegos y preguntas consta que no hubo asuntos. El documento, con fecha de 30 de julio de 2025, tampoco indica en su texto qué día se celebró el pleno ni cuánto duró."
+    ]
+   }
+  },
+  {
+   "municipality_slug": "villalon-de-campos",
+   "municipality_name": "Villalón de Campos",
+   "title": "Pleno municipal de Villalón de Campos",
+   "source_type": "municipal_plenary",
+   "url_original": "https://villalondecampos.sedelectronica.es/preview-document/208e3225-a31a-4301-8ffc-c85e70d6d1f5",
+   "file_url": "https://villalondecampos.sedelectronica.es/preview-document/208e3225-a31a-4301-8ffc-c85e70d6d1f5",
+   "published_at": "2025-07-30",
+   "detected_at": "2027-01-01T11:32:06.167847+00:00",
+   "hash": "6da2ca011ddc0f3c758f0ebcd1ad0a685f0505026876386b19e9862a99a1502d",
+   "confidence": "high",
+   "requires_review": true,
+   "status": "new",
+   "metadata": {
+    "organismo": "Ayuntamiento de Villalón de Campos",
+    "titulo_original": "Borrador de acta",
+    "scraper": "SCR-013",
+    "autorizacion": "acceso autorizado expresamente por el ayuntamiento, ver docstring del módulo"
+   },
+   "redaccion": {
+    "titular": "Villalón de Campos aprueba una operación de 450.000 euros para ir pagando la obra del DUS 5000",
+    "entradilla": "El pleno adjudicó a CaixaBank un confirming con el que afrontar los pagos parciales de la obra mientras llega el anticipo de la subvención pedido al IDAE. También dio el primer visto bueno a las cartas de servicios del taller ocupacional, el centro de día y la vivienda tutelada.",
+    "cuerpo": [
+     "El Ayuntamiento de Villalón ya ha contratado el DUS 5000 y ha solicitado al IDAE que le adelante la subvención. Hasta que ese anticipo se conceda, hay que hacer frente a los pagos parciales de la obra, y para eso se ha concertado la operación con CaixaBank. El punto figuraba en el orden del día como «factoring», pero el acuerdo habla de confirming. Intervención informó sobre los requisitos de la operación y sobre la capacidad del Ayuntamiento para responder de ella en el tiempo. El acta recoge la entidad y el importe, pero no los intereses, las comisiones ni el plazo de devolución, y tampoco detalla en qué consiste la obra.",
+     "El otro acuerdo de fondo afecta a los servicios sociales del pueblo. El pleno aprobó inicialmente las cartas de servicios del taller ocupacional, el centro de día y la vivienda tutelada, a partir de las propuestas de la Red Integrada de Servicios. El acta remite al expediente para conocer el contenido, así que no explica qué recoge cada carta.",
+     "La aprobación todavía no es definitiva. Los textos salen a información pública durante 30 días, con publicación en el Boletín Oficial de la Provincia, el tablón de anuncios y la web municipal, para que los vecinos puedan presentar reclamaciones o sugerencias. Si nadie lo hace en ese plazo, quedarán aprobados sin necesidad de volver a pasar por el pleno; si las hay, tendrá que resolverlas la Corporación.",
+     "Los dos acuerdos salieron por unanimidad, en una sesión a la que asistieron cuatro de los nueve miembros de la Corporación: el alcalde, José Ángel Alonso Pérez, y los concejales Aniceto Maroto, Andrea Fernández y Ricardo Criado. Los otros cinco, Álvaro Ramos, Cristina Vázquez, Héctor Aparicio, Teresa Lorena Vegas y Vanesa de las Cuevas, excusaron su ausencia por obligaciones laborales. El acta no recoge mociones ni asuntos urgentes, y tampoco hubo ruegos y preguntas."
+    ]
+   }
+  },
+  {
+   "municipality_slug": "villalon-de-campos",
+   "municipality_name": "Villalón de Campos",
+   "title": "Pleno municipal de Villalón de Campos",
+   "source_type": "municipal_plenary",
+   "url_original": "https://villalondecampos.sedelectronica.es/preview-document/55a91110-11e3-4570-a218-702f7d156137",
+   "file_url": "https://villalondecampos.sedelectronica.es/preview-document/55a91110-11e3-4570-a218-702f7d156137",
+   "published_at": "2025-07-30",
+   "detected_at": "2027-01-01T11:32:06.167847+00:00",
+   "hash": "2609e8956b986670825616cf55c42a31eb65df252fed68fc5ad5eee544744b33",
+   "confidence": "high",
+   "requires_review": true,
+   "status": "new",
+   "metadata": {
+    "organismo": "Ayuntamiento de Villalón de Campos",
+    "titulo_original": "Borrador de acta",
+    "scraper": "SCR-013",
+    "autorizacion": "acceso autorizado expresamente por el ayuntamiento, ver docstring del módulo"
+   },
+   "redaccion": {
+    "titular": "Villalón de Campos saca a licitación la renovación del alumbrado público por 454.043 euros",
+    "entradilla": "El pleno aprobó por unanimidad el contrato para renovar el alumbrado exterior, dentro del programa DUS 5000. También dio el visto bueno inicial al presupuesto de 2024 y a la tasa de vertidos, y aceptó diez inversiones del plan de cooperación de la Diputación.",
+    "cuerpo": [
+     "La obra del alumbrado sale por procedimiento abierto simplificado, con un presupuesto de 375.242,28 euros sin IVA, que con el impuesto llega a los 454.043,16. Consiste en modificar las instalaciones eléctricas del alumbrado público del municipio, identificadas en el proyecto como CM 01 a CM 12, para aplicar el reglamento de baja tensión. El expediente está vinculado a una subvención del IDAE, aunque el acta no detalla qué parte del coste cubre. La sesión lleva número de expediente de 2023 y el contrato fija el inicio para el 1 de diciembre de ese año, con cuatro meses de duración. El alcalde, José Ángel Alonso Pérez, presidirá la mesa de contratación.",
+     "El pleno aceptó también las inversiones del Plan Bienal de Cooperación 2024-2025 de la Diputación, diez actuaciones que suman 159.400 euros y de las que el Ayuntamiento pone entre el 5 y el 10 %, según el caso. La mayor es la compra de una máquina de picar, con 45.000 euros. Le siguen la caldera del polideportivo (23.900), el mobiliario deportivo (17.500), el pavimento del parque que sirve de paso hacia el centro educativo (17.000) y la mejora de aceras y pavimento (15.500). Completan la lista la terraza de las piscinas (12.000), el aislamiento del suelo de la biblioteca (8.500), la urbanización del entorno del depósito de agua (8.000), el vallado del parque y la zona infantil de San Pedro (6.000) y una partida de equipamientos (6.000).",
+     "Otro acuerdo que afecta a los vecinos es la aprobación provisional de la tasa y la ordenanza de vertidos a la red de saneamiento. El acta recuerda que la depuradora, construida en 2005, llegó a estar abandonada, que las obras de ampliación y puesta a punto acabaron en septiembre de 2022 y que desde entonces la explota Somacyl. El texto no recoge cuánto se pagará, porque remite a un anexo. Habrá 30 días hábiles de exposición pública para reclamar y, si nadie lo hace, la ordenanza quedará aprobada de forma definitiva. El presupuesto municipal de 2024 también salió adelante de forma provisional, con quince días para presentar reclamaciones, pero el acta no incluye sus cifras.",
+     "Por la vía de urgencia se modificó la ordenanza de precios públicos de las entradas y bonos de baño. La entrada queda en 3,50 euros y la infantil en 2,90; los bonos, en 46 euros para adultos y 35 para niños; y los de diez baños, en 28 y 22 euros. El acta no indica las tarifas anteriores. Se aprobó además la Cuenta General de 2022, que se enviará al Tribunal de Cuentas. Todos los acuerdos salieron por unanimidad de los seis concejales presentes, contando al alcalde; otros tres excusaron su ausencia por motivos laborales. No hubo ruegos ni preguntas."
+    ]
+   }
+  }
+ ]
+}

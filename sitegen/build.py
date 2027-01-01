@@ -25,6 +25,7 @@ import shutil
 import sys
 from datetime import date, datetime
 from pathlib import Path
+from urllib.parse import quote
 
 from scrapers.bocyl import buscar as bocyl_buscar, to_documents as bocyl_docs
 from scrapers.bop_valladolid import SUMARIO_URL, parse_sumario
@@ -34,7 +35,7 @@ from scrapers.siguetuliga import marcador_for as marcador_for_siguetuliga
 from scrapers.municipal_wp import fetch_noticias as municipal_noticias
 from scrapers.bdns import fetch_ayudas
 from scrapers.plenos_sedelectronica import fetch_plenos
-from scrapers.weather_openmeteo import geocode, weather_for
+from scrapers.weather_openmeteo import build_article, fetch_forecasts, geocode, weather_for
 from scrapers.lonja import cotizaciones as lonja_cotizaciones
 from scrapers.aemet_avisos import avisos as aemet_avisos
 from scrapers.embalses import situacion as situacion_embalses
@@ -950,8 +951,10 @@ def newsletter_popup(depth: int) -> str:
     emergente habría sido más intrusivo, justo lo contrario de lo que se acaba
     de arreglar en la revisión de usabilidad.
 
-    El popup sale una sola vez por visitante (localStorage), a los 3s, y no
-    vuelve a molestar ni aunque cierre sin suscribirse."""
+    El popup sale una sola vez por visitante (localStorage), a partir de la
+    SEGUNDA página que abre, y no vuelve a molestar ni aunque cierre sin
+    suscribirse. Antes salía a los 3 segundos de la primera visita: a quien
+    llegaba por el QR de un cartel se le tapaba el pueblo antes de verlo."""
     up = "../" * depth
     return f"""<div class="tc-popup-overlay" id="tc-popup-overlay">
   <div class="tc-popup" role="dialog" aria-label="Recibe El Terracampino">
@@ -1042,6 +1045,13 @@ document.addEventListener("DOMContentLoaded", function() {{
   // decide si se queda, y taparle el titular antes de haber leído tres frases
   // es pedirle el correo antes de haberle dado nada.
   if (document.querySelector(".tc-blog-articulo")) return;
+  // Ni a quien viene a ver o mandar una esquela, a buscar compañía o a
+  // escribirnos: está a otra cosa, y más importante.
+  if (/[/](esquela|acompanar|archivo-enviar|chivatazo|cartel)/.test(location.pathname)) return;
+  // Solo cuando abre una página DISTINTA de la primera (recargar no cuenta).
+  var primera = localStorage.getItem("tc_primera_pagina");
+  if (!primera) localStorage.setItem("tc_primera_pagina", location.pathname);
+  if (!primera || primera === location.pathname) return;
   setTimeout(function() {{
     overlay.classList.add("tc-popup-overlay--visible");
     // Bloquear el scroll de detrás: si no, la página se movía por debajo del
@@ -1124,35 +1134,40 @@ def resumen_tiempo(built: list[dict]) -> dict | None:
     ws = [(m["name"], m["weather"]) for m in built if m.get("weather")]
     if not ws:
         return None
-    temps = [(name, w["ahora"]["temp"]) for name, w in ws]
-    hot_name, hot_t = max(temps, key=lambda x: x[1])
+    # Máximas y mínimas del DÍA, no la temperatura del momento del build: la
+    # portada dice "hoy" y se lee muchas horas después de generarse.
+    hot_name, hot_t = max(((name, w["hoy"]["max"]) for name, w in ws), key=lambda x: x[1])
     from collections import Counter
-    desc = Counter(w["ahora"]["desc"] for _, w in ws).most_common(1)[0][0]
+    desc = Counter(w["dias"][0]["desc"] for _, w in ws).most_common(1)[0][0]
     return {
-        "tmin": min(t for _, t in temps), "tmax": max(t for _, t in temps),
+        "tmin": min(w["hoy"]["min"] for _, w in ws), "tmax": hot_t,
         "hot_name": hot_name, "hot_t": hot_t, "desc": desc, "n": len(ws),
     }
 
 
 def tiempo_ia(w: dict, hoy: date) -> None:
-    """Reescribe w['articulo'] con la IA (con caché) si hay clave. Si no, lo deja como está."""
+    """Reescribe w['articulo'] y los días siguientes con la IA (con caché) si hay
+    clave. Si no, los deja como están."""
     if not w or not ia.disponible():
         return
-    clave = f"{ia.PROMPT_VERSION}|{w['municipio']}|{hoy.isoformat()}|{w['ahora']['temp']}|{w['hoy']['max']}|{w['hoy']['min']}|{w['ahora']['desc']}"
+    # "parte2": el texto ya no habla de la temperatura del momento, así que
+    # tampoco entra en la clave (con ella, cada build del día lo repagaba).
+    clave = (f"parte2|{w['municipio']}|{hoy.isoformat()}|{w['hoy']['max']}|{w['hoy']['min']}"
+             f"|{w['dias'][0]['desc']}|{w['hoy']['prob_lluvia']}")
     guardado = cache.get("tiempo", clave)
     if guardado:
         w["articulo"] = guardado
-        return
-    try:
-        texto = ia.tiempo(w)
-        cache.set("tiempo", clave, texto)
-        w["articulo"] = texto
-    except Exception as exc:  # noqa: BLE001
-        print(f"  aviso: IA no disponible para el tiempo de {w['municipio']} ({exc})", file=sys.stderr)
+    else:
+        try:
+            texto = ia.tiempo(w)
+            cache.set("tiempo", clave, texto)
+            w["articulo"] = texto
+        except Exception as exc:  # noqa: BLE001
+            print(f"  aviso: IA no disponible para el tiempo de {w['municipio']} ({exc})", file=sys.stderr)
 
     # Artículo por día (estilo Javimo) para los días futuros; el de hoy ya está en w['articulo'].
     dias_futuros = w["dias"][1:]
-    if not dias_futuros:
+    if not dias_futuros or not ia.disponible():
         return
     clave_dias = f"{ia.PROMPT_VERSION_DIAS}|{w['municipio']}|" + "|".join(
         f"{d['fecha']}:{d['max']}:{d['min']}:{d['desc']}:{d['prob_lluvia']}" for d in dias_futuros
@@ -1262,7 +1277,11 @@ def elegir_portada(pool: list[dict], blog: list[dict], hoy: date) -> dict | None
         except ValueError:
             pass
     con_cuerpo = [d for d in pool if redactar(d).get("cuerpo")]
-    candidatas = [d for d in con_cuerpo if _dias_desde(d, hoy) <= 3] or con_cuerpo[:5] or pool[:1]
+    candidatas = [d for d in con_cuerpo if _dias_desde(d, hoy) <= 3]
+    if not candidatas:
+        # Semana floja: lo más reciente con artículo propio, no lo más "jugoso"
+        # de las últimas semanas (el 31/12 abría una ayuda del día 24).
+        candidatas = sorted(con_cuerpo, key=lambda d: d.get("published_at") or "", reverse=True)[:1] or pool[:1]
     if not candidatas:
         return None
 
@@ -1289,8 +1308,8 @@ def datos_pueblos(built: list[dict], pool: list[dict], hoy: date) -> dict:
                 break
         out[m["slug"]] = {
             "n": m["name"],
-            "t": (w.get("ahora") or {}).get("temp"),
-            "d": (w.get("ahora") or {}).get("desc"),
+            "t": (w.get("hoy") or {}).get("max"),
+            "d": w["dias"][0]["desc"] if w.get("dias") else None,
             "u": ultimas,
         }
     return out
@@ -1494,7 +1513,7 @@ _JS_TU_PUEBLO = """<script>
     a.href = "municipio/" + slug + ".html";
     h.appendChild(a);
     cab.appendChild(h);
-    if (p.t != null) cab.appendChild(el("span", "tc-tupueblo-tiempo", Math.round(p.t) + "° · " + (p.d || "")));
+    if (p.t != null) cab.appendChild(el("span", "tc-tupueblo-tiempo", "Hoy, hasta " + Math.round(p.t) + "° · " + (p.d || "")));
     var lista = el("ul", "tc-tupueblo-lista");
     (p.u || []).forEach(function (it) {
       var li = el("li");
@@ -1658,8 +1677,8 @@ def render_home(built: list[dict], pool: list[dict], hoy: date,
 
 <section class="tc-channel"><div class="tc-wrap tc-channel-inner">
   <div><h2>Lo de tu pueblo, en el móvil</h2>
-  <p>El tiempo, las noticias, la agenda de fiestas y alguna historia de aquí, por Telegram o WhatsApp. Solo cuando hay algo que contar.</p></div>
-  <div class="tc-channel-btns"><a class="tc-button" href="https://t.me/elterracampino" target="_blank" rel="noopener">Telegram</a> <a class="tc-button tc-button--ghost" href="https://wa.me/34695645395" target="_blank" rel="noopener">WhatsApp</a></div>
+  <p>El tiempo, las noticias, la agenda de fiestas y alguna historia de aquí, en nuestro canal de Telegram. Solo cuando hay algo que contar. Y si eres tú quien tiene algo que contarnos, escríbenos por WhatsApp.</p></div>
+  <div class="tc-channel-btns"><a class="tc-button" href="https://t.me/elterracampino" target="_blank" rel="noopener">Unirme al canal</a> <a class="tc-button tc-button--ghost" href="https://wa.me/34695645395" target="_blank" rel="noopener">Escribirnos</a></div>
 </div></section>
 
 <section class="tc-newsletter"><div class="tc-wrap tc-newsletter-inner">
@@ -1902,10 +1921,12 @@ def render_municipio(m: dict, anuncios: list[dict], hoy: date,
         directorio_html = ""
 
     # Negocios y tablón: sección honesta. NO se inventan anuncios; los envían vecinos/comercios.
+    wa_anuncio = "https://wa.me/34695645395?text=" + quote(
+        f"Hola, quiero publicar un anuncio en el tablón de {m['name']}: ")
     tablon_html = f"""<div class="tc-card"><h3>Negocios de aquí · Tablón</h3>
       <p class="tc-pieza-cuerpo">Traspasos, alquiler de locales y de viviendas, aperturas y comercios de {E(m['name'])}. Todavía no hay anuncios publicados.</p>
-      <p style="margin:10px 0 6px;"><span class="tc-button">Publicar un anuncio</span></p>
-      <p class="tc-item-meta">Los anuncios los envían vecinos y comercios y se publican tras revisión. No se inventan.</p></div>"""
+      <p style="margin:10px 0 6px;"><a class="tc-button" href="{wa_anuncio}" target="_blank" rel="noopener">Publicar un anuncio</a></p>
+      <p class="tc-item-meta">Nos lo mandas por WhatsApp y se publica tras revisarlo. No se inventan anuncios.</p></div>"""
 
     # Esquelas del pueblo (sitegen/almacen_esquelas.py): revisadas a mano, nunca
     # automáticas. Recientes destacadas + archivo "In memoriam".
@@ -1928,12 +1949,13 @@ def render_municipio(m: dict, anuncios: list[dict], hoy: date,
     else:
         galeria_html = f"""<div class="tc-card"><h3>Fotos de {E(m['name'])}</h3>
       <p class="tc-pieza-cuerpo">Todavía no hay fotos publicadas de {E(m['name'])}.</p>
-      <p style="margin:10px 0 6px;"><span class="tc-button">Manda la primera foto</span></p>
-      <p class="tc-item-meta">Las fotos las mandan los vecinos por Telegram y se publican tras revisión.</p></div>"""
+      <p style="margin:10px 0 6px;"><a class="tc-button" href="https://t.me/Elterracampinobot" target="_blank" rel="noopener">Manda la primera foto</a></p>
+      <p class="tc-item-meta">Se mandan por Telegram, a nuestro buzón de fotos, y se publican tras revisión.</p></div>"""
 
     w = m.get("weather")
-    tiempo_titular = (f"El tiempo hoy en {E(m['name'])}: {w['ahora']['temp']}° y {E(w['ahora']['desc'])}"
-                      if w else f"{E(m['name'])}")
+    # Sin temperatura: la de "ahora" la pone en vivo la tarjeta de debajo, y las
+    # dos juntas se contradecían en cuanto pasaba un rato desde el build.
+    tiempo_titular = f"El tiempo hoy en {E(m['name'])}" if w else f"{E(m['name'])}"
 
     # Foto de cabecera con licencia libre (scripts/buscar_fotos_libres.py):
     # solo relleno mientras no hay fotos de vecinos propias más abajo. La
@@ -1965,9 +1987,9 @@ def render_municipio(m: dict, anuncios: list[dict], hoy: date,
     {bloque_patrocinio(m)}
     <div class="tc-channel tc-channel--inline"><div class="tc-channel-inner">
       <div><h3 style="margin:0 0 4px;">Recibe las noticias de la comarca por Telegram</h3>
-      <p style="margin:0; font-size:.9rem;">Un mensaje al día con el tiempo y lo que pasa en los pueblos de Tierra de Campos —{E(m['name'])} incluido—: plenos, ayudas, agenda y alguna historia de aquí.</p>
+      <p style="margin:0; font-size:.9rem;">El tiempo y lo que pasa en los pueblos de Tierra de Campos —{E(m['name'])} incluido—: plenos, ayudas, agenda y alguna historia de aquí. Solo cuando hay algo que contar.</p>
       <p style="margin:6px 0 0; font-size:.85rem; color:var(--tc-texto-secundario);">Telegram es una aplicación gratuita, parecida a WhatsApp. Si no la tienes, al pulsar te pedirá instalarla.</p></div>
-      <div class="tc-channel-btns"><a class="tc-button" href="https://t.me/elterracampino" target="_blank" rel="noopener">Telegram</a> <a class="tc-button tc-button--ghost" href="https://wa.me/34695645395" target="_blank" rel="noopener">WhatsApp</a></div>
+      <div class="tc-channel-btns"><a class="tc-button" href="https://t.me/elterracampino" target="_blank" rel="noopener">Unirme al canal</a> <a class="tc-button tc-button--ghost" href="https://wa.me/34695645395" target="_blank" rel="noopener">Escribirnos por WhatsApp</a></div>
     </div></div>
     {propias_html}
     {ayto}
@@ -2368,7 +2390,7 @@ def bloque_embalses(emb: dict | None) -> str:
   <p class="tc-item-meta">Sistemas Esla-Órbigo (riega la Tierra de Campos leonesa y, por el Esla,
   Villalpando), Carrión (Carrión, Villada, Paredes, Becerril, Fuentes de Nava) y Pisuerga (que
   alimenta el Canal de Castilla y el Canal de Campos). Fuente:
-  <a href="https://www.saihduero.es/situacion-embalses" target="_blank" rel="noopener">SAIH de la
+  <a href="https://sirca.chduero.es/tablas-estaciones/embalses" target="_blank" rel="noopener">SAIH de la
   Confederación Hidrográfica del Duero</a>; datos provisionales sujetos a revisión.</p>"""
 
 
@@ -3439,6 +3461,45 @@ def render_404() -> str:
 
 # --------------------------------------------------------------- build
 
+def lonja_o_fallo(hoy: date) -> list[dict]:
+    """La lonja no lanza cuando está caída: devuelve una lista vacía."""
+    cots = lonja_cotizaciones(hoy)
+    if not cots:
+        raise ScraperError("source_unavailable", "ningún producto con cotización")
+    return cots
+
+
+def tiempo_de_todos(munis: list[dict]) -> dict[str, dict]:
+    """{slug: {'lat','lon','weather'}} pidiendo la previsión por lotes. Lo que
+    falle se queda sin 'weather' y main() lo reintenta pueblo a pueblo."""
+    out: dict[str, dict] = {}
+    for m in munis:
+        lat, lon = m.get("lat"), m.get("lon")
+        if not lat or not lon:
+            # Las coordenadas de un pueblo no cambian: se buscan una sola vez.
+            clave = f"{m['name']}|{m['province']}"
+            geo = cache.get("coordenadas", clave)
+            if not geo:
+                try:
+                    geo = geocode(m["name"], m["province"])
+                except ScraperError as exc:
+                    print(f"  aviso: sin tiempo para {m['name']} ({exc})", file=sys.stderr)
+                    continue
+                if not geo:
+                    print(f"  aviso: sin coordenadas para {m['name']} ({m['province']}): "
+                          f"su ficha sale sin el tiempo", file=sys.stderr)
+                    continue
+                cache.set("coordenadas", clave, list(geo))
+            lat, lon = geo
+        out[m["slug"]] = {"lat": float(lat), "lon": float(lon)}
+    slugs = list(out)
+    for slug, fc in zip(slugs, fetch_forecasts([(out[s]["lat"], out[s]["lon"]) for s in slugs])):
+        nombre = next(m["name"] for m in munis if m["slug"] == slug)
+        if fc:
+            out[slug]["weather"] = build_article(nombre, fc)
+    return out
+
+
 def main() -> int:
     hoy = date.today()
     municipios = load_municipios()
@@ -3470,7 +3531,9 @@ def main() -> int:
 
     print("· Lonja de Valladolid y Palencia…", flush=True)
     try:
-        cots_lonja = lonja_cotizaciones(hoy)
+        cots_lonja, de_dia = cache.o_ultimo_bueno("ultimo_bueno", "lonja", lambda: lonja_o_fallo(hoy), 10)
+        if de_dia:
+            print(f"  aviso: lonja sin respuesta; se usan los precios guardados el {de_dia}", file=sys.stderr)
     except Exception as exc:  # noqa: BLE001
         print(f"  aviso: sin precios de lonja ({exc})", file=sys.stderr)
         cots_lonja = []
@@ -3478,7 +3541,9 @@ def main() -> int:
 
     print("· Embalses del Duero…", flush=True)
     try:
-        emb_datos = situacion_embalses()
+        emb_datos, de_dia = cache.o_ultimo_bueno("ultimo_bueno", "embalses", situacion_embalses, 10)
+        if de_dia:
+            print(f"  aviso: embalses sin respuesta; se usan los datos guardados el {de_dia}", file=sys.stderr)
     except Exception as exc:  # noqa: BLE001
         print(f"  aviso: sin datos de embalses ({exc})", file=sys.stderr)
         emb_datos = None
@@ -3531,23 +3596,23 @@ def main() -> int:
         ayudas_por_slug = {}
     print(f"  {sum(len(v) for v in ayudas_por_slug.values())} ayudas relevantes")
 
+    print("· El tiempo…", flush=True)
+    tiempo_por_slug = tiempo_de_todos([municipios[s] for s in slugs if s in municipios])
+    print(f"  {sum(1 for t in tiempo_por_slug.values() if t.get('weather'))} pueblos con previsión")
+
+    plenos_path = ROOT / "data" / "plenos.json"
+    plenos_redactados = json.loads(plenos_path.read_text(encoding="utf-8")) if plenos_path.exists() else {}
+
     built = []
     for slug in slugs:
         if slug not in municipios:
             continue
         m = dict(municipios[slug])
-        lat, lon = m.get("lat"), m.get("lon")
+        m.update(tiempo_por_slug.get(slug, {}))
         try:
-            if not lat or not lon:
-                geo = geocode(m["name"], m["province"])
-                if geo:
-                    lat, lon = geo
-                else:
-                    print(f"  aviso: sin coordenadas para {m['name']} ({m['province']}): "
-                          f"su ficha sale sin el tiempo", file=sys.stderr)
-            if lat and lon:
-                m["lat"], m["lon"] = float(lat), float(lon)
-                m["weather"] = weather_for(m["name"], float(lat), float(lon))
+            if m.get("lat") and m.get("lon"):
+                if not m.get("weather"):  # no vino en el lote: se reintenta suelto
+                    m["weather"] = weather_for(m["name"], m["lat"], m["lon"])
                 # Modo ahorro (2026-11-23): el parte redactado con IA solo en
                 # los 12 pueblos piloto. Los demás (~60) usan el texto que ya
                 # trae weather_for: para dar temperaturas y cielo basta, y eran
@@ -3575,6 +3640,11 @@ def main() -> int:
         except ScraperError as exc:
             print(f"  aviso: sin actas de pleno para {m['name']} ({exc})", file=sys.stderr)
             m["_plenos"] = []
+        # Las ya redactadas en local (scripts/traer_plenos.py) mandan: están
+        # escritas, no se vuelven a pagar, y salen aunque la sede no conteste.
+        redactadas = plenos_redactados.get(slug, [])
+        hashes = {d["hash"] for d in redactadas}
+        m["_plenos"] = redactadas + [d for d in m["_plenos"] if d["hash"] not in hashes]
         m["_ayudas"] = ayudas_por_slug.get(slug, [])
         m["_propias"] = propias_por_slug.get(slug, [])
         m["_directorio"] = directorio_por_slug.get(slug, [])
@@ -3696,7 +3766,8 @@ def main() -> int:
     escribir_resumen_dia(built, feed, blog_articulos, avisos_meteo, hoy)
 
     cache.flush()
-    modo = "IA (Claude)" if ia.disponible() else "reglas (sin ANTHROPIC_API_KEY)"
+    modo = ("reglas (IA bloqueada por límite de gasto)" if ia.motivo_bloqueo()
+            else "IA (Claude)" if ia.disponible() else "reglas (sin ANTHROPIC_API_KEY)")
     print(f"\nGenerado: web/index.html + {len(built)} fichas de municipio + "
           f"{n_articulos} artículos (plenos + ayudas) + sitemap.xml ({len(paginas_sitemap)} páginas). "
           f"Redacción: {modo}.")

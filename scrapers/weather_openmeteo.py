@@ -91,14 +91,40 @@ def geocode(name: str, province: str | None = None) -> tuple[float, float] | Non
     return round(cands[0]["latitude"], 6), round(cands[0]["longitude"], 6)
 
 
+_PARAMS = {
+    "current": "temperature_2m,weather_code,wind_speed_10m",
+    "daily": "temperature_2m_max,temperature_2m_min,precipitation_sum,"
+             "precipitation_probability_max,wind_speed_10m_max,weather_code",
+    "timezone": "Europe/Madrid", "forecast_days": 4,
+}
+
+# Pueblos por petición. Open-Meteo admite muchas coordenadas en una sola
+# llamada: ~60 peticiones por build pasan a 3, y con ellas desaparecen los
+# ReadTimeout sueltos que dejaban cada día a 4-9 pueblos sin tiempo.
+POR_LOTE = 25
+
+
+def fetch_forecasts(coords: list[tuple[float, float]]) -> list[dict | None]:
+    """Previsión de varios puntos, en el mismo orden. None donde no se pudo."""
+    out: list[dict | None] = []
+    for i in range(0, len(coords), POR_LOTE):
+        lote = coords[i:i + POR_LOTE]
+        try:
+            data = _get(FORECAST_URL, {"latitude": ",".join(str(a) for a, _ in lote),
+                                       "longitude": ",".join(str(b) for _, b in lote), **_PARAMS})
+        except ScraperError:
+            out.extend([None] * len(lote))
+            continue
+        datos = data if isinstance(data, list) else [data]  # con un solo punto no viene en lista
+        if len(datos) != len(lote):
+            out.extend([None] * len(lote))  # no se sabe cuál es cuál: mejor nada que el de otro pueblo
+            continue
+        out.extend(d if "current" in d and "daily" in d else None for d in datos)
+    return out
+
+
 def fetch_forecast(lat: float, lon: float) -> dict:
-    data = _get(FORECAST_URL, {
-        "latitude": lat, "longitude": lon,
-        "current": "temperature_2m,weather_code,wind_speed_10m",
-        "daily": "temperature_2m_max,temperature_2m_min,precipitation_sum,"
-                 "precipitation_probability_max,wind_speed_10m_max,weather_code",
-        "timezone": "Europe/Madrid", "forecast_days": 4,
-    })
+    data = _get(FORECAST_URL, {"latitude": lat, "longitude": lon, **_PARAMS})
     if "current" not in data or "daily" not in data:
         raise ScraperError(ERR_NETWORK, "Respuesta de Open-Meteo sin 'current'/'daily'")
     return data
@@ -150,6 +176,7 @@ def build_article(municipio: str, fc: dict) -> dict:
     d = fc["daily"]
     code = cur["weather_code"]
     desc = WMO.get(code, "tiempo variable")
+    desc_hoy = WMO.get(d["weather_code"][0], "tiempo variable")
     t_now = round(cur["temperature_2m"])
     tmax = round(d["temperature_2m_max"][0])
     tmin = round(d["temperature_2m_min"][0])
@@ -157,13 +184,18 @@ def build_article(municipio: str, fc: dict) -> dict:
     prob = d["precipitation_probability_max"][0]
     mm = d["precipitation_sum"][0]
 
-    frases = [f"Ahora mismo en {municipio}, {desc} y {t_now} grados."]
-    frases.append(f"Hoy la máxima ronda los {tmax} y la mínima baja hasta {tmin}.")
+    # Sin "ahora mismo": este texto se escribe una vez al día y la ficha enseña
+    # al lado la temperatura en vivo. Con las dos, la página se contradecía sola
+    # ("7 grados y despejado" junto a "5° nublado").
+    frases = [f"Hoy en {municipio}, {desc_hoy}: la máxima ronda los {tmax} y la mínima baja hasta {tmin}."]
 
     if mm and mm >= 1.0 and prob >= 40:
         frases.append(f"Se espera lluvia (hasta {mm} mm), con un {prob}% de probabilidad.")
     elif prob and prob >= 40:
         frases.append(f"Hay un {prob}% de probabilidad de lluvia, aunque de poca cantidad.")
+    elif d["weather_code"][0] >= 51:
+        # El código del día dice llovizna o lluvia: "no se espera" se contradiría.
+        frases.append(f"Puede caer algo, pero la probabilidad es baja ({prob or 0}%).")
     else:
         frases.append("No se espera lluvia.")
 

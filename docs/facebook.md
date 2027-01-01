@@ -13,7 +13,7 @@ leer nada específico de este proyecto salvo el feed RSS público.
 ## Cómo funciona
 
 ```
-build diario (06:10 UTC) → la web publica el artículo y feed.xml
+build diario (de madrugada y a mediodía) → la web publica el artículo y feed.xml
         ↓
 Action "Facebook (mjs)" (lunes 08:30 UTC) → lee el feed, elige el más
         reciente que no esté ya publicado
