@@ -1,5 +1,62 @@
 [
   {
+    "municipality_slug": "sahagun",
+    "municipality_name": "Sahagún",
+    "title": "La Peregrina de Sahagún incorpora a su ajuar un sombrero de bolillos, oro y simbología jacobea",
+    "source_type": "radar_local",
+    "url_original": "https://sahagundigital.com/art/18009/la-peregrina-de-sahagun-incorpora-a-su-ajuar-un-sombrero-de-bolillos-oro-y-simbologia-jacobea",
+    "published_at": "2027-01-02",
+    "detected_at": "2027-01-02T06:21:39.977026+00:00",
+    "hash": "d8557b8175258585f947142fbbc429d0bb9635d7deee2bde3abe1429a89a23ba",
+    "confidence": "medium",
+    "requires_review": false,
+    "estado": "publicado",
+    "metadata": {
+      "fuente": "Sahagún Digital",
+      "fuente_slug": "sahagundigital",
+      "scraper": "SCR-016"
+    },
+    "redaccion": {
+      "titular": "La Peregrina de Sahagún estrena sombrero de encaje, regalo de un artesano leonés",
+      "entradilla": "Un encajero de León ha hecho a mano la pieza y la ha donado a la patrona de la villa. El regalo incluye otro sombrero, más pequeño, para el Niño Jesús.",
+      "cuerpo": [
+        "La Peregrina tiene sombrero nuevo. Se lo ha regalado un artesano leonés que trabaja el encaje de bolillos y que no ha cobrado nada por él, según cuenta Sahagún Digital. No es un desconocido para la imagen: todos los años viaja desde León para acompañarla en la procesión y dice tenerle “mucho cariño”.",
+        "Está hecho con hilo metálico dorado y hojilla, y mezcla varias técnicas de encaje, como el torchón y el guipur. Lleva también lentejuelas, pedrería, una cinta de tisú y una concha que recuerda el vínculo de la Virgen con el Camino de Santiago.",
+        "Entre los adornos hay guiños a la tierra: las espigas de trigo y las florecillas aluden a Tierra de Campos y a las plantas silvestres que crecen junto al Camino. Alrededor de la cabeza, unos rosetones hacen pensar en las estrellas con las que se suele representar a la Virgen.",
+        "El sombrero del Niño Jesús va a juego y tiene su propia concha repujada. Las dos piezas pasan a formar parte del ajuar de La Peregrina, una talla de la escultora barroca Luisa Roldán. Según el mismo medio, este tipo de sombrero se inspira en parte en la tradición andaluza de las vírgenes pastoras."
+      ]
+    }
+  },
+  {
+    "municipality_slug": "mayorga",
+    "municipality_name": "Mayorga",
+    "title": "Mayorga inicia el año con la procesión del Niño Jesús",
+    "source_type": "radar_local",
+    "url_original": "https://www.elnortedecastilla.es/valladolid/provincia/mayorga-inicia-ano-procesion-nino-jesus-20270101165409-nt.html",
+    "published_at": "2027-01-01",
+    "detected_at": "2027-01-02T06:21:26.498650+00:00",
+    "hash": "6bd9b9cd9a6253090f31508945510b7c20dfd8f9a592bd3956d1809b2798aeac",
+    "confidence": "medium",
+    "requires_review": false,
+    "estado": "publicado",
+    "metadata": {
+      "fuente": "El Norte de Castilla",
+      "fuente_slug": "elnortedecastilla-valladolid",
+      "scraper": "SCR-016"
+    },
+    "redaccion": {
+      "titular": "Mayorga abre el año en procesión con el Niño Jesús y encara la recta final de la Navidad",
+      "entradilla": "Los niños llevaron la talla por las calles este 1 de enero, en la fiesta del Dulce Nombre de Jesús. Quedan por delante la pastorada, la cabalgata de Reyes y varias actividades hasta el día 8.",
+      "cuerpo": [
+        "En Mayorga, el año empieza con una procesión. Este viernes, pese al frío, muchos vecinos acompañaron al Niño Jesús, que recorrió las calles a hombros de los más pequeños tras la misa de media mañana en la iglesia de El Salvador. Según informa El Norte de Castilla, la celebración acabó con la veneración de la imagen, con un beso o un gesto de respeto.",
+        "Detrás de la fiesta está la cofradía del Dulce Nombre de Jesús, que ronda los 400 miembros. Es costumbre en el pueblo apuntar a muchos niños cuando apenas acaban de nacer.",
+        "El alcalde, David de la Viuda, hace un balance positivo de las fiestas hasta ahora: habla de buen ambiente, da por exitosas la cabalgata de Papá Noel y la San Silvestre y agradece la disposición de la gente. De la cabalgata de Reyes dice que es una referencia en la zona norte y que este año será «muy espectacular».",
+        "Para este sábado hay dos planes: a las 18.30 horas, pastorada cantada por el Coro de Cámara AudiNos en el Museo del Pan y, a medianoche, música electrónica en el Pub Zaguán. El domingo habrá curso de patinaje a las 17.30 en el polideportivo, y el lunes, a la misma hora, un taller de salvamanteles dedicado a los Reyes Magos en el gimnasio policlínica. Las aulas de Navidad abrirán los días 4, 5, 7 y 8, de 10.00 a 14.00, en el centro Valdecea; la sesión del jueves 7 estará dedicada a Vive las Olimpiadas CyL Digital.",
+        "El martes 5, los Reyes pasarán primero por las tres residencias y a las 18.30 saldrán en cabalgata, con recorrido entre la Casa de Cultura y la plaza de España. Después, en la Fiesta de los Deseos Solidarios, se repartirán regalos a niños de hasta 12 años. Por la noche habrá baile en el Centro Cultural Mayorgano y sesión de DJ en el Pub Zaguán."
+      ]
+    }
+  },
+  {
     "municipality_slug": "grajal-de-campos",
     "municipality_name": "Grajal de Campos",
     "title": "La leyenda de San Nicolás cobra vida al compás de medio centenar de instrumentos en Grajal de Campos",
