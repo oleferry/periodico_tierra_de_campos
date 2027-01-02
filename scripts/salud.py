@@ -33,6 +33,8 @@ if hasattr(sys.stdout, "buffer"):
     sys.stdout = io.TextIOWrapper(sys.stdout.buffer, encoding="utf-8", errors="replace")
 
 RECORDAR_CADA = 14
+DIAS_SIN_PLENOS = 21
+ROOT = Path(__file__).resolve().parents[1]
 
 # (clave, qué se le dice a Daniel, patrón en la línea de aviso, veces mínimas en
 # un build para contarlo como caído, días seguidos antes de avisar).
@@ -49,7 +51,6 @@ FUENTES = [
     ("bdns", "No llegan las ayudas (BDNS)", r"BDNS", 1, 2),
     ("bocyl", "No responde el BOCyL", r"sin BOCyL", 5, 2),
     ("tiempo", "Muchos pueblos salen sin el tiempo", r"sin tiempo para", 10, 1),
-    ("plenos", "Hay que traer las actas de pleno desde casa (python -m scripts.traer_plenos)", r"actas de pleno", 1, 21),
     ("municipales", "No responden las webs municipales", r"noticias municipales", 1, 5),
     ("marcador", "No se actualizan los resultados de fútbol", r"sin marcador", 1, 14),
 ]
@@ -72,6 +73,18 @@ def fuentes_caidas(log: str) -> dict[str, str]:
     if "ia_bloqueada" in out:
         out.pop("ia_fallos", None)  # es lo mismo dicho dos veces
     return out
+
+
+def plenos_sin_revisar(hoy: date) -> dict[str, str]:
+    """Las actas se traen desde casa cada semana (scripts/traer_plenos.py). Que
+    GitHub no pueda leerlas es lo normal; lo raro es que nadie las revise."""
+    try:
+        ultima = json.loads((ROOT / "data" / "plenos.json").read_text(encoding="utf-8"))["_comprobado"]
+        if (hoy - date.fromisoformat(ultima)).days <= DIAS_SIN_PLENOS:
+            return {}
+    except (OSError, ValueError, KeyError):
+        ultima = "fecha desconocida"
+    return {"plenos": f"Última revisión completa: {ultima}. Se lanza a mano con: py -m scripts.traer_plenos --publicar"}
 
 
 def workflows_caidos() -> dict[str, str] | None:
@@ -137,9 +150,10 @@ def main() -> int:
         print("No hay log que leer.", file=sys.stderr)
         return 0
 
-    nombres = {c: n for c, n, *_ in FUENTES} | WORKFLOWS
-    espera = {c: d for c, _, _, _, d in FUENTES}
-    caidas = fuentes_caidas(log)
+    nombres = {c: n for c, n, *_ in FUENTES} | WORKFLOWS | {
+        "plenos": "Hace semanas que el ordenador de casa no trae las actas de pleno"}
+    espera = {c: d for c, _, _, _, d in FUENTES} | {"plenos": 0}
+    caidas = fuentes_caidas(log) | plenos_sin_revisar(hoy)
     wf = workflows_caidos()
     if wf is not None:
         caidas |= wf

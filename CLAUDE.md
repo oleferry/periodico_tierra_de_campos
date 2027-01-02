@@ -117,9 +117,10 @@ simultáneos se pisen). Nada es público hasta aprobarse.
   española responde). Desde el Action siempre sale `aviso: BOP no disponible`:
   no es un fallo pasajero, no reintentar a ciegas.
 - **Los portales de plenos (sedelectronica.es) tampoco responden a GitHub** desde
-  el 2026-12-13. Las actas se traen y se redactan en local con
-  `python -m scripts.traer_plenos`; luego, commit de `data/plenos.json` (lleva
-  nuestras crónicas, no el texto de las actas).
+  el 2026-12-13. Las actas se traen, redactan y publican en local con
+  `python -m scripts.traer_plenos --publicar` (tarea semanal de Windows, se crea
+  con `scripts/programar_plenos.ps1` **en un solo equipo**). `data/plenos.json`
+  lleva nuestras crónicas, no el texto de las actas.
 - **El bot NO se redespliega con `git push`**: su servicio de Railway no está
   conectado a GitHub. Hay que desplegarlo explícitamente. Tras desplegar aparece
   un conflicto 409 de long-polling mientras convive con la instancia vieja; se
